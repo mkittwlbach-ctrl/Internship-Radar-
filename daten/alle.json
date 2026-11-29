@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-29T12:20Z",
+  "stand": "2026-11-29T13:53Z",
   "datum": "2026-11-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 873,
+  "stellen_lissabon": 863,
   "kandidaten": 209,
   "neu": 0,
-  "weg": 11
+  "weg": 0
  },
  "stellen": [
   {
@@ -504,66 +504,6 @@
    "ort": "Portugal",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4964267101",
    "firma": "Powerdot"
-  },
-  {
-   "titel": "CW Community Program Manager (Maternity Cover)",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Community-Program-Manager--Maternity-Cover-_R1852-9",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior OutSystems Developer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Senior-OutSystems-Developer_R1650",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Senior-Security-Engineer_R1642-1",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Principal AI Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-AI-Engineer_R1765-1",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Principal Software Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-Software-Engineer_R1826",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Lead Salesforce Software Engineer",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Salesforce-Software-Engineer_R1050",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Cloud Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer_R1641",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Global Support L2",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Global-Support-L2_R1808",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Application Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer---Application-Security_R1655",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Lead Architect",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Architect_R1840",
-   "firma": "OutSystems"
   },
   {
    "titel": "Senior Solution Consultant",
@@ -3380,15 +3320,15 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Senior Software Engineer",
-   "ort": "Senior Software Engineer Location Lisboa, Portugal, 1050-227 Category Engineering Job Type Full time Job Id R-290748 We are looking for a Senior Software Engineer to design, develop, and maintain secure, scalable blockch",
-   "url": "https://careers.mastercard.com/us/en/job/R-290748/Senior-Software-Engineer",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Manager - Global Product Management",
    "ort": "Manager - Global Product Management Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-289065 Take on the role of Manager - Global Product Management to lead the evolution of Mastercard Intelligen",
    "url": "https://careers.mastercard.com/us/en/job/R-289065/Manager-Global-Product-Management",
+   "firma": "Mastercard"
+  },
+  {
+   "titel": "Senior Software Engineer",
+   "ort": "Senior Software Engineer Location Lisboa, Portugal, 1050-227 Category Engineering Job Type Full time Job Id R-290748 We are looking for a Senior Software Engineer to design, develop, and maintain secure, scalable blockch",
+   "url": "https://careers.mastercard.com/us/en/job/R-290748/Senior-Software-Engineer",
    "firma": "Mastercard"
   },
   {
@@ -3405,62 +3345,62 @@
   },
   {
    "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
    "firma": "Feedzai"
   },
   {
-   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Instructional Designer Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
    "firma": "Feedzai"
   },
   {
+   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Risk Experience Portugal View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
    "firma": "Feedzai"
   },
   {
@@ -4640,6 +4580,12 @@
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
+   "titel": "Head of Finance (Portugal)",
+   "ort": "Head of Finance (Portugal) Lisboa, 11, PRT, Corporate Functions Portugal Posting Start Date11/25/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Finance-%28Portugal%29/13947-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
    "titel": "Italian Bilingual Service Desk Agent (Talent Pool)",
    "ort": "Italian Bilingual Service Desk Agent (Talent Pool) Lisboa, 11, PRT, Portugal Posting Start Date1/27/26",
    "url": "https://www.jobs.global.fujitsu.com/job/Italian-Bilingual-Service-Desk-Agent-%28Talent-Pool%29/5152-en_US",
@@ -4661,12 +4607,6 @@
    "titel": "German Bilingual Service Desk Agent (Talent Pool)",
    "ort": "German Bilingual Service Desk Agent (Talent Pool) Lisboa, 11, PRT, Portugal Posting Start Date1/27/26",
    "url": "https://www.jobs.global.fujitsu.com/job/German-Bilingual-Service-Desk-Agent-%28Talent-Pool%29/5150-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "Head of Finance (Portugal)",
-   "ort": "Head of Finance (Portugal) Lisboa, 11, PRT, Corporate Functions Portugal Posting Start Date11/25/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Finance-%28Portugal%29/13947-en_US",
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
@@ -4808,69 +4748,69 @@
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Core Network Customer Technical Project Manager - IMS/VoLTE VNG - Cais Gaia, Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Core Network Customer Technical Project Manager - IMS/VoLTE VNG - Cais Gaia, Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/399068-en_GB+sap_btp",
+   "titel": "Senior RTL Engineer Fundão, Lisboa - Expo, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
+   "ort": "Senior RTL Engineer Fundão, Lisboa - Expo, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/539123-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Packet Core Technical Project Manager VNG - Cais Gaia, Lisboa - Colombo, Évora, Fundão, VNG - Lake Towers + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Packet Core Technical Project Manager VNG - Cais Gaia, Lisboa - Colombo, Évora, Fundão, VNG - Lake Towers + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "OSS Architect VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "ort": "OSS Architect VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "titel": "OSS Architect Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "ort": "OSS Architect Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/563471-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Data Harmonization Engineer (Life Sciences) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "ort": "Data Harmonization Engineer (Life Sciences) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/577818-en_US+sap_btp",
+   "titel": "Core Network Customer Technical Project Manager - IMS/VoLTE Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "Core Network Customer Technical Project Manager - IMS/VoLTE Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/399068-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Core CS Network Operations Engineer VNG - Cais Gaia, Évora, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Core CS Network Operations Engineer VNG - Cais Gaia, Évora, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "titel": "Packet Core Technical Project Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Colombo, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "Packet Core Technical Project Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Colombo, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Core CS Network Operations Engineer Évora, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "Core CS Network Operations Engineer Évora, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/529216-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Knowledge Graph Engineer (Life Sciences) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "ort": "Knowledge Graph Engineer (Life Sciences) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "titel": "Test Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Expo, Lisboa - Colombo + 1 Quality Engineering & Testing Permanent Experienced Professionals",
+   "ort": "Test Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Expo, Lisboa - Colombo + 1 Quality Engineering & Testing Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/528664-en_GB+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Data Harmonization Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Data Harmonization Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/577818-en_US+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Knowledge Graph Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Knowledge Graph Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/577846-en_US+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Costumer Technical Project Manager - Market Services VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Costumer Technical Project Manager - Market Services VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/568798-en_GB+sap_btp",
+   "titel": "Data Engineer VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Data Engineer VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/544059-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "IpTel - Technical Project Manager VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "IpTel - Technical Project Manager VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "titel": "IpTel - Technical Project Manager Fundão, VNG - Lake Towers, Lisboa - Expo, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "IpTel - Technical Project Manager Fundão, VNG - Lake Towers, Lisboa - Expo, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Packet Core CMG Integration Engineer VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Packet Core CMG Integration Engineer VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/567217-en_US+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Market Services - CTPM/ Test Manager VNG - Cais Gaia, Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Market Services - CTPM/ Test Manager VNG - Cais Gaia, Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/569181-en_GB+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Packet Core Integration Engineer (CMM) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Packet Core Integration Engineer (CMM) VNG - Cais Gaia, Évora, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/567157-en_US+sap_btp",
+   "titel": "Core Network Engineer (Mid‑Level) Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "ort": "Core Network Engineer (Mid‑Level) Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/453758-en_US+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {

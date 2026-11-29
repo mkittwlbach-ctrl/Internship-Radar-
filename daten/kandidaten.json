@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-29T12:20Z",
+  "stand": "2026-11-29T13:53Z",
   "datum": "2026-11-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 873,
+  "stellen_lissabon": 863,
   "kandidaten": 209,
   "neu": 0,
-  "weg": 11
+  "weg": 0
  },
  "stellen": [
   {
@@ -927,7 +927,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },

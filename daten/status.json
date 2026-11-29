@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-29T12:20Z",
+  "stand": "2026-11-29T13:53Z",
   "datum": "2026-11-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 873,
+  "stellen_lissabon": 863,
   "kandidaten": 209,
   "neu": 0,
-  "weg": 11
+  "weg": 0
  },
  "firmen": [
   {
@@ -54,13 +54,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -110,6 +103,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Compass Lexecon (FTI)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: ok"
   },
   {
    "name": "Ferring Pharmaceuticals (Lisbon Hub)",
@@ -166,6 +166,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
@@ -249,6 +256,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -424,13 +438,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 63,
-   "fehler": ""
-  },
-  {
-   "name": "Compass Lexecon (FTI)",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -865,13 +872,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 3,
-   "fehler": ""
-  },
-  {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 30,
    "fehler": ""
   },
   {
