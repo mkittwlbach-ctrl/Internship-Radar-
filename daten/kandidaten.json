@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-28T13:46Z",
-  "datum": "2026-11-28",
+  "stand": "2026-11-29T12:20Z",
+  "datum": "2026-11-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 152,
-  "leer": 20,
+  "ok": 149,
+  "leer": 23,
   "fehler": 5,
-  "stellen_lissabon": 872,
-  "kandidaten": 211,
-  "neu": 2,
-  "weg": 0
+  "stellen_lissabon": 873,
+  "kandidaten": 209,
+  "neu": 0,
+  "weg": 11
  },
  "stellen": [
   {
@@ -927,7 +927,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Advanced Product Manager - Digital Trust Portugal",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View J",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -1112,15 +1112,15 @@
    "firma": "Henkel Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1202,6 +1202,12 @@
    "firma": "Celfocus"
   },
   {
+   "titel": "Contacte-nos",
+   "ort": "MenuPortugal Open submenu (Serviços)Serviços Open submenu (Indústrias)Indústrias Open submenu (Insights)Insights Open submenu (Carreiras)Carreiras Contacte-nos",
+   "url": "https://www.cgi.com/portugal/pt-pt/contacte-nos",
+   "firma": "CGI Portugal"
+  },
+  {
    "titel": "About Strategy&",
    "ort": "Menu About Strategy& About Strategy& History Corporate responsibility Alumni Leadership Contact Strategy & Portugal",
    "url": "https://www.strategyand.pwc.com/pt/en/about-us.html",
@@ -1236,24 +1242,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Promotora Lamar Development aterra em Portugal com compra da Casa ValmorLer mais",
-   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Puxadores: a forma rápida e barata de dar identidade própria à tua casa Ler mais Cons",
-   "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/27/79262-promotora-lamar-development-aterra-em-portugal-com-compra-da-casa-valmor",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Casas à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Apartamentos e casas de luxo à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/luxury-homes-portugal",
-   "firma": "idealista"
   },
   {
    "titel": "Product Owner, Asset Management",

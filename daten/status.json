@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-28T13:46Z",
-  "datum": "2026-11-28",
+  "stand": "2026-11-29T12:20Z",
+  "datum": "2026-11-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 152,
-  "leer": 20,
+  "ok": 149,
+  "leer": 23,
   "fehler": 5,
-  "stellen_lissabon": 872,
-  "kandidaten": 211,
-  "neu": 2,
-  "weg": 0
+  "stellen_lissabon": 873,
+  "kandidaten": 209,
+  "neu": 0,
+  "weg": 11
  },
  "firmen": [
   {
@@ -19,13 +19,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "CGI Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.cgi.com/portugal/pt-pt/cgi-summer-internship\", waiting until \"domcontent"
   },
   {
    "name": "Inetum Portugal",
@@ -49,11 +42,25 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
    "name": "Airbus",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -140,6 +147,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -189,6 +203,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
@@ -228,13 +249,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
-   "fehler": ""
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -354,6 +368,13 @@
    "methode": "ashbyhq",
    "status": "ok",
    "treffer": 7,
+   "fehler": ""
+  },
+  {
+   "name": "CGI Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -738,7 +759,7 @@
    "name": "L'Oréal Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -746,13 +767,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {
@@ -878,7 +892,7 @@
    "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -939,13 +953,6 @@
   },
   {
    "name": "Remote",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -1123,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1229,13 +1236,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 9,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 3,
    "fehler": ""
   },
   {
