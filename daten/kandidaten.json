@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-30T14:10Z",
+  "stand": "2026-11-30T16:20Z",
   "datum": "2026-11-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
+  "ok": 149,
+  "leer": 23,
   "fehler": 5,
-  "stellen_lissabon": 848,
-  "kandidaten": 203,
-  "neu": 1,
-  "weg": 36
+  "stellen_lissabon": 851,
+  "kandidaten": 200,
+  "neu": 4,
+  "weg": 0
  },
  "stellen": [
   {
@@ -53,12 +53,6 @@
    "titel": "People Process Automation Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Performance Marketing Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/6c8ef2cf-b418-4534-ac4e-a2dd7651e027",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -278,6 +272,12 @@
    "firma": "Greenvolt"
   },
   {
+   "titel": "Asset & Lease Accounting Specialist",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/18C469B55F",
+   "firma": "Greenvolt"
+  },
+  {
    "titel": "Data Analyst",
    "ort": "Venda do Pinheiro Lisbon Portugal Venda do Pinheiro Portugal",
    "url": "https://apply.workable.com/j/2A2987F15D",
@@ -383,12 +383,6 @@
    "titel": "Sales Development Representative - UK & I",
    "ort": "Lisbon / London",
    "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Sales Development Representative - Nordics",
-   "ort": "Lisbon / Copenhagen",
-   "url": "https://jobs.ashbyhq.com/pleo/5b0f0144-e153-4468-a626-3baf79e2342c",
    "firma": "Pleo"
   },
   {
@@ -593,6 +587,12 @@
    "titel": "Account Executive UK",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/F6E0B95E28",
+   "firma": "Rydoo"
+  },
+  {
+   "titel": "Business Development Representative - German, Dutch or Nordic languages",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/1A057DA639",
    "firma": "Rydoo"
   },
   {
@@ -909,7 +909,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -918,18 +918,6 @@
    "ort": "Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote Head of AI Ops Portugal · Fully Remote Spontaneous Application – Categorie Protette",
    "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
    "firma": "Coverflex"
-  },
-  {
-   "titel": "Partnerships",
-   "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
-   "url": "https://goparity.com/partnerships/sustainable-employee-benefits",
-   "firma": "Goparity"
-  },
-  {
-   "titel": "Contacts",
-   "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
-   "url": "https://goparity.zendesk.com/hc/en-gb/articles/29813708946321-How-can-I-contact-Goparity",
-   "firma": "Goparity"
   },
   {
    "titel": "Operations Specialist",
@@ -992,22 +980,10 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Financial Due Diligence Analyst",
-   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "mail_outline Contact us",
    "ort": "list_alt Submit RFP mail_outline Contact us Portugal (EN) expand_more",
    "url": "https://kpmg.com/pt/en/contact/general-contact.html",
    "firma": "KPMG Portugal"
-  },
-  {
-   "titel": "Kearney Summer Associate 2027",
-   "ort": "Kearney Summer Associate 2027 Intern/Trainee Americas Atlanta, Bangkok, Boston, Chicago, Dallas, Dubai, Jakarta, Kuala Lumpur, Lisbon, Madrid, Mexico City, New York, San Francisco, Sao Paulo, Singapore, Tokyo, Toronto, W",
-   "url": "https://kearney.recsolu.com/jobs/WgAMJSQyGzVX_CtKOIvAGA?job_board_id=EPd41qlA4_03IncZMnWyRQ",
-   "firma": "Kearney"
   },
   {
    "titel": "Information Security Analyst - GRC",
@@ -1017,8 +993,14 @@
   },
   {
    "titel": "Digital Technologies Controller Trainee (F/M/X)",
-   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship",
+   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Digital-Technologies-Controller-Trainee-%28FMX%29/1377177557/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Communication Trainee (F/M/X)",
+   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
+   "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
    "firma": "Solvay"
   },
   {
@@ -1041,7 +1023,7 @@
   },
   {
    "titel": "Engagement Analyst , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/engagement-analyst/7684/103737663328",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },

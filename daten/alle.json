@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-30T14:10Z",
+  "stand": "2026-11-30T16:20Z",
   "datum": "2026-11-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
+  "ok": 149,
+  "leer": 23,
   "fehler": 5,
-  "stellen_lissabon": 848,
-  "kandidaten": 203,
-  "neu": 1,
-  "weg": 36
+  "stellen_lissabon": 851,
+  "kandidaten": 200,
+  "neu": 4,
+  "weg": 0
  },
  "stellen": [
   {
@@ -137,12 +137,6 @@
    "titel": "People Process Automation Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Performance Marketing Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/6c8ef2cf-b418-4534-ac4e-a2dd7651e027",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -830,6 +824,12 @@
    "firma": "Greenvolt"
   },
   {
+   "titel": "Asset & Lease Accounting Specialist",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/18C469B55F",
+   "firma": "Greenvolt"
+  },
+  {
    "titel": "Asset Manager",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/E35D5E8718",
@@ -1250,12 +1250,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Sales Development Representative - Nordics",
-   "ort": "Lisbon / Copenhagen",
-   "url": "https://jobs.ashbyhq.com/pleo/5b0f0144-e153-4468-a626-3baf79e2342c",
-   "firma": "Pleo"
-  },
-  {
    "titel": "Financial Crimes Framework & Innovations Manager",
    "ort": "London / Lisbon / Copenhagen / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
@@ -1305,7 +1299,7 @@
   },
   {
    "titel": "Talent Acquisition Partner (12 month Fixed Term Contract)",
-   "ort": "Lisbon / Madrid",
+   "ort": "Lisbon",
    "url": "https://jobs.ashbyhq.com/pleo/27b99d4e-0698-4486-b57c-98b810864619",
    "firma": "Pleo"
   },
@@ -2678,6 +2672,12 @@
    "firma": "Rydoo"
   },
   {
+   "titel": "Business Development Representative - German, Dutch or Nordic languages",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/1A057DA639",
+   "firma": "Rydoo"
+  },
+  {
    "titel": "Content Marketing Manager",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/4A99798AA4",
@@ -2962,13 +2962,13 @@
   {
    "titel": "Credit Experience Advisor",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044250003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044285003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "Credit Experience Advisor",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044285003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044250003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3314,15 +3314,15 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Manager - Global Product Management",
-   "ort": "Manager - Global Product Management Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-289065 Take on the role of Manager - Global Product Management to lead the evolution of Mastercard Intelligen",
-   "url": "https://careers.mastercard.com/us/en/job/R-289065/Manager-Global-Product-Management",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Senior Software Engineer",
    "ort": "Senior Software Engineer Location Lisboa, Portugal, 1050-227 Category Engineering Job Type Full time Job Id R-290748 We are looking for a Senior Software Engineer to design, develop, and maintain secure, scalable blockch",
    "url": "https://careers.mastercard.com/us/en/job/R-290748/Senior-Software-Engineer",
+   "firma": "Mastercard"
+  },
+  {
+   "titel": "Manager - Global Product Management",
+   "ort": "Manager - Global Product Management Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-289065 Take on the role of Manager - Global Product Management to lead the evolution of Mastercard Intelligen",
+   "url": "https://careers.mastercard.com/us/en/job/R-289065/Manager-Global-Product-Management",
    "firma": "Mastercard"
   },
   {
@@ -3338,62 +3338,62 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Instructional Designer Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
+   "titel": "Software Engineer - Customer Success Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
    "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
    "firma": "Feedzai"
   },
   {
-   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
+   "titel": "Instructional Designer Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
    "firma": "Feedzai"
   },
   {
    "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
    "firma": "Feedzai"
   },
   {
-   "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
+   "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
    "firma": "Feedzai"
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal V",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -3438,18 +3438,6 @@
    "ort": "Job openings Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote Head of AI Ops Portugal · Fully Remote Spontaneous Application – Categ",
    "url": "https://careers.coverflex.com/jobs",
    "firma": "Coverflex"
-  },
-  {
-   "titel": "Partnerships",
-   "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
-   "url": "https://goparity.com/partnerships/sustainable-employee-benefits",
-   "firma": "Goparity"
-  },
-  {
-   "titel": "Contacts",
-   "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
-   "url": "https://goparity.zendesk.com/hc/en-gb/articles/29813708946321-How-can-I-contact-Goparity",
-   "firma": "Goparity"
   },
   {
    "titel": "View Job Opportunities",
@@ -3566,6 +3554,12 @@
    "firma": "Bosch Portugal"
   },
   {
+   "titel": "Skip to main content",
+   "ort": "Skip to main content Life at Unilever Experienced Professionals Early Careers Events Locations Saved Jobs Talent Community EN Portugal A Bright, New Future In Portugal we've been helping people innovate in their fields.",
+   "url": "https://careers.unilever.com/en/portugal#content",
+   "firma": "Unilever Portugal"
+  },
+  {
    "titel": "Saltar para o conteúdo principal",
    "ort": "A tua carreira na Deloitte Portugal Procurar por área Procurar por nível de experiência Todas as oportunidades Idioma A minha conta",
    "url": "https://jobs.deloitte.pt/go/Trainees/4608455/#content",
@@ -3635,6 +3629,12 @@
    "titel": "Create Profile",
    "ort": "Sign in Create Profile English (UK) Portuguese (Portugal)",
    "url": "https://pwcportugal.csod.com/ats/careersite/createprofile.aspx?c=pwcportugal&site=4&lang=en-GB&returnurl=~%2Fux%2Fats%2Fcareersite%2F4%2Fhome%3Fc%3Dpwcportugal%26lang%3Den-GB",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "Accounts Payable and Cash Management Associate",
+   "ort": "Accounts Payable and Cash Management Associate Matosinhos, Portugal Posted on: 30/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/615?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -3764,12 +3764,6 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Financial Due Diligence Analyst",
-   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "Skip to main content",
    "ort": "Skip to main content list_alt Submit RFP mail_outline Contact us Portugal (EN) expand_more menu search",
    "url": "https://kpmg.com/pt/en/careers/internships.html#skipnav-target",
@@ -3786,12 +3780,6 @@
    "ort": "Portugal (Portuguese)",
    "url": "https://www.accenture.com/pt-pt/careers",
    "firma": "Accenture Portugal"
-  },
-  {
-   "titel": "Kearney Summer Associate 2027",
-   "ort": "Kearney Summer Associate 2027 Intern/Trainee Americas Atlanta, Bangkok, Boston, Chicago, Dallas, Dubai, Jakarta, Kuala Lumpur, Lisbon, Madrid, Mexico City, New York, San Francisco, Sao Paulo, Singapore, Tokyo, Toronto, W",
-   "url": "https://kearney.recsolu.com/jobs/WgAMJSQyGzVX_CtKOIvAGA?job_board_id=EPd41qlA4_03IncZMnWyRQ",
-   "firma": "Kearney"
   },
   {
    "titel": "Information Security Analyst - GRC",
@@ -3939,7 +3927,7 @@
   },
   {
    "titel": "View & Apply >",
-   "ort": "TECHNOLOGY Lead Full-Stack Engineer (NodeJS) - Lisbon Based Lisbon, Portugal View & Apply >",
+   "ort": "TECHNOLOGY Lead Full-Stack Engineer (NodeJS) - Lisbon or Berlin Based Lisbon, Portugal Berlin, Germany View & Apply >",
    "url": "https://www.1global.com/vacancy/955210D226",
    "firma": "1GLOBAL"
   },
@@ -3963,14 +3951,20 @@
   },
   {
    "titel": "Digital Technologies Controller Trainee (F/M/X)",
-   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship",
+   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Digital-Technologies-Controller-Trainee-%28FMX%29/1377177557/",
    "firma": "Solvay"
   },
   {
    "titel": "Talent Acquisition Trainee - French Speaker (F/M/X)",
-   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship",
+   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Talent-Acquisition-Trainee-French-Speaker-%28FMX%29/1377932957/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Communication Trainee (F/M/X)",
+   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
+   "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
    "firma": "Solvay"
   },
   {
@@ -4106,44 +4100,50 @@
    "firma": "Sixt"
   },
   {
+   "titel": "Director, Enterprise Learning and Capability Transformation , Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "url": "https://careers.astrazeneca.com/job/portugal/director-enterprise-learning-and-capability-transformation/7684/103994375648",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
+  },
+  {
    "titel": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/lisbon/senior-director-euit-finance-transformation-and-product-experience/7684/103820750848",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Franchise Lead - Amyloidosis , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-amyloidosis/7684/103827106784",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Franchise Lead - Cardiorenal , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-cardiorenal/7684/103827106768",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Franchise Lead - Severe Asthma , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-severe-asthma/7684/103820749680",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Engagement Analyst , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/engagement-analyst/7684/103737663328",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Senior Manager - GBS Process & Analytics Services Finance , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/senior-manager-gbs-process-and-analytics-services-finance/7684/103687673488",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Global HR Experience Lead, Onboarding , Portugal",
-   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
    "url": "https://careers.astrazeneca.com/job/portugal/global-hr-experience-lead-onboarding/7684/103467940992",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
@@ -4308,6 +4308,12 @@
    "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 28 Nov 2026 Supplier Quality Expert / Auditor Lisbon, Portugal Global Operations & Produc",
    "url": "https://careers.grunenthal.com/job/Various-Locations-Global-Regulatory-Strategist-%28mfd%29/1458465433/",
    "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
+   "titel": "Product Builder - Agentic Engineering Team",
+   "ort": "Product Builder - Agentic Engineering Team Teams: Product Management Locations: Porto Salvo, Portugal Display Date: Today Work Pattern Hybrid - Contract Type Full-time",
+   "url": "https://jobs.sap.com/en/jobs/744000164323231/product-builder-agentic-engineering-team/",
+   "firma": "SAP Portugal (Porto Salvo)"
   },
   {
    "titel": "Your Opportunities",
@@ -4508,6 +4514,12 @@
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
+   "titel": "Head of Finance (Portugal)",
+   "ort": "Head of Finance (Portugal) Lisboa, 11, PRT, Corporate Functions Portugal Posting Start Date11/25/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Finance-%28Portugal%29/13947-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
    "titel": "Italian Bilingual Service Desk Agent (Talent Pool)",
    "ort": "Italian Bilingual Service Desk Agent (Talent Pool) Lisboa, 11, PRT, Portugal Posting Start Date1/27/26",
    "url": "https://www.jobs.global.fujitsu.com/job/Italian-Bilingual-Service-Desk-Agent-%28Talent-Pool%29/5152-en_US",
@@ -4529,12 +4541,6 @@
    "titel": "German Bilingual Service Desk Agent (Talent Pool)",
    "ort": "German Bilingual Service Desk Agent (Talent Pool) Lisboa, 11, PRT, Portugal Posting Start Date1/27/26",
    "url": "https://www.jobs.global.fujitsu.com/job/German-Bilingual-Service-Desk-Agent-%28Talent-Pool%29/5150-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "Head of Finance (Portugal)",
-   "ort": "Head of Finance (Portugal) Lisboa, 11, PRT, Corporate Functions Portugal Posting Start Date11/25/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Finance-%28Portugal%29/13947-en_US",
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
@@ -4676,69 +4682,69 @@
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "IpTel - Technical Project Manager Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "IpTel - Technical Project Manager Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Costumer Technical Project Manager - Market Services Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Costumer Technical Project Manager - Market Services Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "titel": "Costumer Technical Project Manager - Market Services VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "Costumer Technical Project Manager - Market Services VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/568798-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Market Services - CTPM/ Test Manager Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Market Services - CTPM/ Test Manager Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "titel": "IpTel - Technical Project Manager VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "IpTel - Technical Project Manager VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Market Services - CTPM/ Test Manager VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "ort": "Market Services - CTPM/ Test Manager VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/569181-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
-   "ort": "Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "titel": "Quality Engineer VNG - Cais Gaia, Fundão, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "ort": "Quality Engineer VNG - Cais Gaia, Fundão, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/570347-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Data Engineer AWS Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "ort": "Data Engineer AWS Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/396902-en_GB+sap_btp",
+   "titel": "AI Engineer (Data Science / Data Engineering) Lisboa - Expo, Fundão, Évora, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
+   "ort": "AI Engineer (Data Science / Data Engineering) Lisboa - Expo, Fundão, Évora, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/570730-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Senior Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
-   "ort": "Senior Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "titel": "Senior Data Architect VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Senior Data Architect VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/544118-en_GB+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Senior Quality Engineer VNG - Cais Gaia, Fundão, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "ort": "Senior Quality Engineer VNG - Cais Gaia, Fundão, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/577092-en_US+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "AAA Design Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "AAA Design Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/567392-en_US+sap_btp",
+   "titel": "Data Engineer AWS VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Data Engineer AWS VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/396902-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Packet Core CMG Integration Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Packet Core CMG Integration Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/567217-en_US+sap_btp",
+   "titel": "Data Engineer VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "ort": "Data Engineer VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/544059-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "E2E Tester (IMS / PaCO / SDM) Évora, Lisboa - Colombo, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
-   "ort": "E2E Tester (IMS / PaCO / SDM) Évora, Lisboa - Colombo, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
+   "titel": "E2E Tester (IMS / PaCO / SDM) VNG - Cais Gaia, Lisboa - Colombo, Fundão, VNG - Lake Towers, Évora + 1 Products & Systems Engineering Permanent Experienced Professionals",
+   "ort": "E2E Tester (IMS / PaCO / SDM) VNG - Cais Gaia, Lisboa - Colombo, Fundão, VNG - Lake Towers, Évora + 1 Products & Systems Engineering Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/567214-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Core Network Engineer (Mid‑Level) Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "ort": "Core Network Engineer (Mid‑Level) Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "titel": "Core Network Engineer (Mid‑Level) VNG - Cais Gaia, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "ort": "Core Network Engineer (Mid‑Level) VNG - Cais Gaia, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
    "url": "https://www.capgemini.com/pt-en/jobs/453758-en_US+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Packet Core Designer Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "ort": "Packet Core Designer Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/567396-en_US+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
@@ -4977,73 +4983,73 @@
   },
   {
    "titel": "Bolzano 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Bolzano%2C%20Italy",
    "firma": "Holidu"
   },
   {
    "titel": "Cagliari 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Cagliari%2C%20Italy",
    "firma": "Holidu"
   },
   {
-   "titel": "Catania 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "titel": "Catania 2 open positions Explore",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Catania%2C%20Italy",
    "firma": "Holidu"
   },
   {
    "titel": "Lisbon 2 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Lisbon%2C%20Portugal",
    "firma": "Holidu"
   },
   {
    "titel": "Madrid 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Madrid%2C%20Spain",
    "firma": "Holidu"
   },
   {
    "titel": "Málaga 2 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Malaga%2C%20Spain",
    "firma": "Holidu"
   },
   {
    "titel": "Milan 3 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Milan%2C%20Italy",
    "firma": "Holidu"
   },
   {
    "titel": "Munich 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Munich%2C%20Germany",
    "firma": "Holidu"
   },
   {
    "titel": "Remote in Italy 2 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Remote%20in%20Italy",
    "firma": "Holidu"
   },
   {
    "titel": "Remote in Portugal 1 open position Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Remote%20in%20Portugal",
    "firma": "Holidu"
   },
   {
    "titel": "Valencia 2 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Valencia%2C%20Spain",
    "firma": "Holidu"
   },
   {
    "titel": "Zagreb 2 open positions Explore",
-   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 1 open position Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Explo",
+   "ort": "Bolzano 1 open position Explore Cagliari 1 open position Explore Catania 2 open positions Explore Lisbon 2 open positions Explore Madrid 1 open position Explore Málaga 2 open positions Explore Milan 3 open positions Expl",
    "url": "https://www.holidu.com/careers/list?location=Zagreb%2C%20Croatia",
    "firma": "Holidu"
   },
@@ -5082,6 +5088,18 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
+   "firma": "Lime"
+  },
+  {
+   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
+   "firma": "Lime"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
