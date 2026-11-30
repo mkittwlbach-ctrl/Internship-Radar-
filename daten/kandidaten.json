@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-29T13:53Z",
-  "datum": "2026-11-29",
+  "stand": "2026-11-30T14:10Z",
+  "datum": "2026-11-30",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 863,
-  "kandidaten": 209,
-  "neu": 0,
-  "weg": 0
+  "stellen_lissabon": 848,
+  "kandidaten": 203,
+  "neu": 1,
+  "weg": 36
  },
  "stellen": [
   {
@@ -278,12 +278,6 @@
    "firma": "Greenvolt"
   },
   {
-   "titel": "Asset Management Trainee",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/A3730040E4",
-   "firma": "Greenvolt"
-  },
-  {
    "titel": "Data Analyst",
    "ort": "Venda do Pinheiro Lisbon Portugal Venda do Pinheiro Portugal",
    "url": "https://apply.workable.com/j/2A2987F15D",
@@ -422,21 +416,9 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Technical Account Manager, Enterprise Support, Strategic Industries, Energy",
-   "ort": "Lisbon, PRT",
-   "url": "https://www.amazon.jobs/en/jobs/10472198/technical-account-manager-enterprise-support-strategic-industries-energy",
-   "firma": "Amazon / AWS Portugal"
-  },
-  {
    "titel": "Devoteam Cyber Trust  | Junior Cloud SecOps | Sustainable Construction Sector",
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000163722149",
-   "firma": "Devoteam Portugal"
-  },
-  {
-   "titel": "Digital Impulse | Product Owner",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000162327469",
    "firma": "Devoteam Portugal"
   },
   {
@@ -927,9 +909,15 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regio",
+   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
+  },
+  {
+   "titel": "Business Development Representative (BDR)",
+   "ort": "Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote Head of AI Ops Portugal · Fully Remote Spontaneous Application – Categorie Protette",
+   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
+   "firma": "Coverflex"
   },
   {
    "titel": "Partnerships",
@@ -1052,27 +1040,9 @@
    "firma": "Sixt"
   },
   {
-   "titel": "Associate Business Analyst - Global Business Services (GBS) Lisbon, Lisbon District, Portugal",
-   "ort": "Associate Business Analyst - Global Business Services (GBS) Lisbon, Lisbon District, Portugal VIEW ROLE",
-   "url": "https://careers.astrazeneca.com/job/lisbon/associate-business-analyst-global-business-services-gbs/7684/97917643360",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
    "titel": "Engagement Analyst , Portugal",
-   "ort": "Engagement Analyst , Portugal VIEW ROLE",
+   "ort": "Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosis , Portugal VIEW ROLE Franchise Lead - Cardiorenal , Portugal VIEW ROLE Franchis",
    "url": "https://careers.astrazeneca.com/job/portugal/engagement-analyst/7684/103737663328",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Scientific Communication & Medical Information Analyst , Portugal VIEW ROLE",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Scientific Communication & Medical Information Analyst , Portugal VIEW ROLE",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
@@ -1112,15 +1082,15 @@
    "firma": "Henkel Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1242,12 +1212,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Production Support Engineer Engineering Lisbon, Portugal View job Production Support Engineer Engineering India View job Senior",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

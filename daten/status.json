@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-29T13:53Z",
-  "datum": "2026-11-29",
+  "stand": "2026-11-30T14:10Z",
+  "datum": "2026-11-30",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 863,
-  "kandidaten": 209,
-  "neu": 0,
-  "weg": 0
+  "stellen_lissabon": 848,
+  "kandidaten": 203,
+  "neu": 1,
+  "weg": 36
  },
  "firmen": [
   {
@@ -54,6 +54,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -134,13 +141,6 @@
   },
   {
    "name": "Jungle AI",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Landing.jobs",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -259,17 +259,10 @@
    "fehler": ""
   },
   {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -290,7 +283,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 14,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -346,7 +339,7 @@
    "name": "Beyond Gravity",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -444,14 +437,14 @@
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "Critical TechWorks (BMW)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -514,7 +507,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 150,
+   "treffer": 147,
    "fehler": ""
   },
   {
@@ -563,7 +556,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 24,
+   "treffer": 23,
    "fehler": ""
   },
   {
@@ -766,7 +759,14 @@
    "name": "L'Oréal Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Landing.jobs",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -780,7 +780,7 @@
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -801,7 +801,7 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -871,7 +871,7 @@
    "name": "Organon",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1081,7 +1081,7 @@
    "name": "Tekever",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1179,7 +1179,7 @@
    "name": "Volkswagen Digital Solutions",
    "methode": "lever",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 16,
    "fehler": ""
   },
   {
