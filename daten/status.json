@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-11-30T16:20Z",
-  "datum": "2026-11-30",
+  "stand": "2026-12-01T21:46Z",
+  "datum": "2026-12-01",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 23,
-  "fehler": 5,
-  "stellen_lissabon": 851,
-  "kandidaten": 200,
-  "neu": 4,
-  "weg": 0
+  "leer": 21,
+  "fehler": 7,
+  "stellen_lissabon": 847,
+  "kandidaten": 203,
+  "neu": 42,
+  "weg": 87
  },
  "firmen": [
   {
@@ -21,11 +21,18 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Goparity",
+   "name": "CGI Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Browser: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://goparity.com/about/the-team\nCall log:\n  - navigating to \"https://goparity.com/about/the-team\", waitin"
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "Dott",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Browser: Error: Page.goto: net::ERR_TIMED_OUT at https://ridedott.com/careers\nCall log:\n  - navigating to \"https://ridedott.com/careers\", waiting until \"domcontentloa"
   },
   {
    "name": "Inetum Portugal",
@@ -49,18 +56,18 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
    "name": "Airbus",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -112,13 +119,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Compass Lexecon (FTI)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: ok"
-  },
-  {
    "name": "Ferring Pharmaceuticals (Lisbon Hub)",
    "methode": "browser",
    "status": "leer",
@@ -147,6 +147,20 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Landing.jobs",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -159,13 +173,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
@@ -193,7 +200,7 @@
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Zeoos",
@@ -203,17 +210,10 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
-   "treffer": 25,
+   "treffer": 27,
    "fehler": ""
   },
   {
@@ -249,6 +249,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -371,13 +378,6 @@
    "fehler": ""
   },
   {
-   "name": "CGI Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 3,
-   "fehler": ""
-  },
-  {
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
@@ -427,6 +427,13 @@
    "fehler": ""
   },
   {
+   "name": "Compass Lexecon (FTI)",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
@@ -437,7 +444,7 @@
    "name": "Critical TechWorks (BMW)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -451,7 +458,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -501,13 +508,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 147,
-   "fehler": ""
-  },
-  {
-   "name": "Dott",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -637,6 +637,13 @@
    "fehler": ""
   },
   {
+   "name": "Goparity",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Greenvolt",
    "methode": "workable",
    "status": "ok",
@@ -668,7 +675,7 @@
    "name": "Henkel Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -696,7 +703,7 @@
    "name": "Indie Campers",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -724,7 +731,7 @@
    "name": "Kearney",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -749,24 +756,10 @@
    "fehler": ""
   },
   {
-   "name": "Landing.jobs",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 4,
-   "fehler": ""
-  },
-  {
    "name": "Lighthouse",
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {
@@ -787,14 +780,14 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -829,7 +822,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 33,
+   "treffer": 32,
    "fehler": ""
   },
   {
@@ -843,7 +836,7 @@
    "name": "Novartis Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -865,6 +858,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 1,
+   "fehler": ""
+  },
+  {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 30,
    "fehler": ""
   },
   {
@@ -952,13 +952,6 @@
    "fehler": ""
   },
   {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Riskified",
    "methode": "browser",
    "status": "ok",
@@ -969,7 +962,7 @@
    "name": "Roche Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -990,7 +983,7 @@
    "name": "SAP Portugal (Porto Salvo)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1239,10 +1232,17 @@
    "fehler": ""
   },
   {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "proSapient",
    "methode": "workable",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 12,
    "fehler": ""
   },
   {

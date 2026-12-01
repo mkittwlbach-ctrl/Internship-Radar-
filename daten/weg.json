@@ -1,16 +1,626 @@
 {
  "meta": {
-  "stand": "2026-11-30T16:20Z",
-  "datum": "2026-11-30",
+  "stand": "2026-12-01T21:46Z",
+  "datum": "2026-12-01",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 23,
-  "fehler": 5,
-  "stellen_lissabon": 851,
-  "kandidaten": 200,
-  "neu": 4,
-  "weg": 0
+  "leer": 21,
+  "fehler": 7,
+  "stellen_lissabon": 847,
+  "kandidaten": 203,
+  "neu": 42,
+  "weg": 87
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://jobs.lever.co/emma-sleep/6c8ef2cf-b418-4534-ac4e-a2dd7651e027",
+   "erst": "2026-11-26",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Performance Marketing Intern",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8927953002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Logistics Analyst",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8927951002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations & Performance Analyst",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8927952002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Transport Operations Specialist",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://mbio.recruitee.com/o/ai-engineer-fmx",
+   "erst": "2026-11-26",
+   "firma": "Mercedes-Benz.io",
+   "titel": "AI Engineer (f/m/x)",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000163249010",
+   "erst": "2026-11-26",
+   "firma": "Natixis in Portugal",
+   "titel": "Business Analyst (French Speaker) | BPCE-SI",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/5b0f0144-e153-4468-a626-3baf79e2342c",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Sales Development Representative - Nordics",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/8a9edc9a-32f1-4bf0-b017-d12f691850fe",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Staff Software Engineer",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/ee1f47b7-d660-486f-9b9d-17b95f68b39c",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Staff Software Engineer",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200873003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200882003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst, Energy - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200887003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst, Home Loans - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200896003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst, Insurance - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200897003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst, Personal Loans - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200898003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Analyst, Real Estate - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200899003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Consultant - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200971003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Development Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8201281003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Development Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200900003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Development Specialists - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200935003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Transformation Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8201280003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Business Transformation Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200934003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Chief of Staff - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200902003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "COO-in-Training - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200933003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Corporate Finance Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8201278003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Corporate Finance Associate - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200950003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Corporate Finance Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8201277003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Entrepreneur in Residence (EIR) - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200903003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Founder's Associate - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200904003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Graduate Program, Finance - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200905003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Graduate Program, Management - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200907003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Graduate Program, Operations - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200908003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Graduate Program, Product - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200920003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Junior Executive - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200909003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Junior Executive - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200946003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "M&A Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200945003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "M&A Associate - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200944003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "M&A Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200932003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Management Consultant - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200931003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Manager, CEO's Office - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200930003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "MBA Graduate Program - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200929003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Operating Principal - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200911003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Operations Executive - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200912003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Operations Specialist - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200928003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Post-MBA Program - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200913003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Product Analyst - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200914003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Product Consultant- ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200919003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Sales Consultant - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200918003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Sales Executive - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200925003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Strategy Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200942003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Strategy Associate - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200924003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Strategy Consultant - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200941003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Strategy Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200923003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Analyst - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200915003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Analyst - ComparaJá",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200939003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Associate - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200938003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Developer - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200937003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Launcher - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8200936003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Venture Manager - ComparaJa",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-286300/Director-Product-Management-Digital-Credentials-Global-Product-Authentication-Lead",
+   "erst": "2026-11-26",
+   "firma": "Mastercard",
+   "titel": "Director, Product Management – Digital Credentials Global Product & Authentication Lead",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://join.criticaltechworks.com/jobs/6771610-star-protege",
+   "erst": "2026-11-26",
+   "firma": "Critical TechWorks (BMW)",
+   "titel": "Star Protégé",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/589?c=pwcportugal",
+   "erst": "2026-11-26",
+   "firma": "PwC Portugal",
+   "titel": "IT Strategy Consultant",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/573?c=pwcportugal",
+   "erst": "2026-11-26",
+   "firma": "PwC Portugal",
+   "titel": "IT Software Asset Manager",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/570?c=pwcportugal",
+   "erst": "2026-11-26",
+   "firma": "PwC Portugal",
+   "titel": "Business Secretary",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.henkel.com/careers/find-your-job-apply/2280188-2280188",
+   "erst": "2026-11-26",
+   "firma": "Henkel Portugal",
+   "titel": "Intern Trade Marketing—Portugal, Lisbon, Adhesive Technologies",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Finance-%28Portugal%29/13947-en_US",
+   "erst": "2026-11-26",
+   "firma": "Fujitsu Global Delivery Centre Portugal",
+   "titel": "Head of Finance (Portugal)",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "erst": "2026-11-26",
+   "firma": "DHL Portugal",
+   "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV334603ENGLOBALEXTERNAL/Est%C3%A1gio-Marketing-Sales-DHL-Express-Portugal",
+   "erst": "2026-11-26",
+   "firma": "DHL Portugal",
+   "titel": "Estágio Marketing & Sales - DHL Express Portugal",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV358323ENGLOBALEXTERNAL/EST%C3%81GIO-ENGINEERING-AND-INFRASTRUCTURE-DHL-EXPRESS-PORTUGAL",
+   "erst": "2026-11-26",
+   "firma": "DHL Portugal",
+   "titel": "ESTÁGIO_ ENGINEERING AND INFRASTRUCTURE - DHL EXPRESS PORTUGAL",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://careers.roche.com/global/en/job/202611-128977/Customer-Order-Specialist",
+   "erst": "2026-11-26",
+   "firma": "Roche Portugal",
+   "titel": "Customer Order Specialist",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Job%20Title",
+   "erst": "2026-11-26",
+   "firma": "Novartis Portugal",
+   "titel": "Job Title Sort ascending",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Business",
+   "erst": "2026-11-26",
+   "firma": "Novartis Portugal",
+   "titel": "Business",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Date%20Posted",
+   "erst": "2026-11-26",
+   "firma": "Novartis Portugal",
+   "titel": "Date Posted",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10093491-brand-manager",
+   "erst": "2026-11-26",
+   "firma": "Novartis Portugal",
+   "titel": "Brand Manager",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/9c7cdac5-888d-4e07-bb0c-b5ea99f663d2",
+   "erst": "2026-11-26",
+   "firma": "Sixt",
+   "titel": "Senior HR Controlling Analyst (m/f/d)",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
+   "erst": "2026-11-28",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "IpTel - Technical Project Manager Lisboa - Expo, VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.idealista.pt/news/financas/investimentos/2026/11/27/79262-promotora-lamar-development-aterra-em-portugal-com-compra-da-casa-valmor",
+   "erst": "2026-11-28",
+   "firma": "idealista",
+   "titel": "Promotora Lamar Development aterra em Portugal com compra da Casa ValmorLer mais",
+   "zuletzt": "2026-11-28"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/568798-en_GB+sap_btp",
+   "erst": "2026-11-29",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Costumer Technical Project Manager - Market Services VNG - Cais Gaia, Lisboa - Expo, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/569181-en_GB+sap_btp",
+   "erst": "2026-11-29",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Market Services - CTPM/ Test Manager VNG - Cais Gaia, Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570347-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/396902-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Engineer AWS Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/577092-en_US+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567392-en_US+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "AAA Design Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567396-en_US+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Packet Core Designer Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://jobs.sap.com/en/jobs/744000164323231/product-builder-agentic-engineering-team/",
+   "erst": "2026-11-30",
+   "firma": "SAP Portugal (Porto Salvo)",
+   "titel": "Product Builder - Agentic Engineering Team",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570730-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "AI Engineer (Data Science / Data Engineering) Lisboa - Expo, Fundão, Évora, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/544118-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Data Architect VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/544059-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Engineer VNG - Cais Gaia, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-11-30"
+  }
+ ]
 }
