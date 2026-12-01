@@ -4143,19 +4143,19 @@
   "erst": "2026-11-26",
   "firma": "CGI Portugal",
   "titel": "Contacte-nos",
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-01"
  },
  "https://www.cgi.com/portugal/pt-pt/portugal/careers": {
   "erst": "2026-11-26",
   "firma": "CGI Portugal",
   "titel": "Portugal Careers site",
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-01"
  },
  "https://www.cgi.com/en/careers": {
   "erst": "2026-11-26",
   "firma": "CGI Portugal",
   "titel": "Global careers site",
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-01"
  },
  "https://www.strategyand.pwc.com/pt/en/careers.html#": {
   "erst": "2026-11-26",
@@ -4371,13 +4371,13 @@
   "erst": "2026-11-26",
   "firma": "Lime",
   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-01"
  },
  "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3": {
   "erst": "2026-11-26",
   "firma": "Lime",
   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-01"
  },
  "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/sama-eliminates-repetitive-work-in-ai-data-labeling-with-launch-1103945": {
   "erst": "2026-11-26",
@@ -5133,6 +5133,30 @@
   "erst": "2026-12-01",
   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
   "titel": "Data Harmonization Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+  "zuletzt": "2026-12-01"
+ },
+ "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div": {
+  "erst": "2026-12-01",
+  "firma": "Bosch Portugal",
+  "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+  "zuletzt": "2026-12-01"
+ },
+ "https://jobs.bosch.com/pt/job/REF299333K-senior-ai-solution-developer-erp-f-m-div": {
+  "erst": "2026-12-01",
+  "firma": "Bosch Portugal",
+  "titel": "Senior AI Solution Developer - ERP (f/m/div.)",
+  "zuletzt": "2026-12-01"
+ },
+ "https://jobs.bosch.com/pt/job/REF299332X-senior-ai-solution-developer-crm-f-m-div": {
+  "erst": "2026-12-01",
+  "firma": "Bosch Portugal",
+  "titel": "Senior AI Solution Developer - CRM (f/m/div.)",
+  "zuletzt": "2026-12-01"
+ },
+ "https://jobs.bosch.com/pt/job/REF298034N-export-control-classification-engineer-f-m-div": {
+  "erst": "2026-12-01",
+  "firma": "Bosch Portugal",
+  "titel": "Export Control Classification Engineer (f/m/div.)",
   "zuletzt": "2026-12-01"
  }
 }

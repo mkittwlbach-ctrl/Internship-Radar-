@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-01T21:46Z",
+  "stand": "2026-12-01T23:19Z",
   "datum": "2026-12-01",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 21,
-  "fehler": 7,
-  "stellen_lissabon": 847,
-  "kandidaten": 203,
-  "neu": 42,
-  "weg": 87
+  "leer": 20,
+  "fehler": 8,
+  "stellen_lissabon": 855,
+  "kandidaten": 205,
+  "neu": 43,
+  "weg": 0
  },
  "stellen": [
   {
@@ -915,7 +915,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Engineering Manager - Risk Experience Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of",
+   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Instructional Designe",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -960,6 +960,12 @@
    "ort": "In Lisbon, our product and engineering teams are building the future of payments. It’s where innovation meets collaboration, all against the backdrop of stunning ocean views 🌊 and plenty of sunshine ☀️. Here, solving co",
    "url": "https://jobs.mollie.com/articles/from-rio-to-lisbon-and-back-to-mollie-alicia-zavalis-journey-of-courage-and-career-growth",
    "firma": "Mollie"
+  },
+  {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
+   "firma": "Bosch Portugal"
   },
   {
    "titel": "Consultant Incentivos",
@@ -1164,6 +1170,12 @@
    "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Senior Data Scientist SH Artificial Intelligence · Porto, Lisbon Celfocus Academy | Application Security Trainee SH Application Security",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
+  },
+  {
+   "titel": "Contacte-nos",
+   "ort": "MenuPortugal Open submenu (Serviços)Serviços Open submenu (Indústrias)Indústrias Open submenu (Insights)Insights Open submenu (Carreiras)Carreiras Contacte-nos",
+   "url": "https://www.cgi.com/portugal/pt-pt/contacte-nos",
+   "firma": "CGI Portugal"
   },
   {
    "titel": "About Strategy&",
