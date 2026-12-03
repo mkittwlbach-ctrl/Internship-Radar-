@@ -1,16 +1,360 @@
 {
  "meta": {
-  "stand": "2026-12-01T23:19Z",
-  "datum": "2026-12-01",
+  "stand": "2026-12-03T02:51Z",
+  "datum": "2026-12-03",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 20,
+  "ok": 148,
+  "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 855,
-  "kandidaten": 205,
-  "neu": 43,
-  "weg": 0
+  "stellen_lissabon": 819,
+  "kandidaten": 198,
+  "neu": 9,
+  "weg": 49
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://jobs.lever.co/emma-sleep/3e2b532b-93be-437f-a2d9-c0635f601671",
+   "erst": "2026-11-26",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Retail Real Estate Manager",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.lever.co/websummit/90406f14-e384-44ce-8280-aef592817fea",
+   "erst": "2026-11-26",
+   "firma": "Web Summit",
+   "titel": "Advertising Associate",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.lever.co/websummit/c6030d56-5357-4fea-a7b8-18dcbe08b3ea",
+   "erst": "2026-11-26",
+   "firma": "Web Summit",
+   "titel": "Advertising Associate",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000160609875",
+   "erst": "2026-11-26",
+   "firma": "Natixis in Portugal",
+   "titel": "IT Architect (French Speaker) | BPCE-SI",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000153239639",
+   "erst": "2026-11-26",
+   "firma": "Natixis in Portugal",
+   "titel": "Lead Software Engineer (French Speaker) | BPCE-SI",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/168fea22-f22f-4639-934a-d9568fa892f8",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Customer Success Manager II (Nordics, Danish Speaking)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/f7088170-f17d-4eb1-b6e8-cb947d2bb769",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Staff Analytics Engineer",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8180181-sap-sd-consultant",
+   "erst": "2026-11-26",
+   "firma": "Axians Digital Consulting Portugal",
+   "titel": "SAP SD Consultant",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8390657002",
+   "erst": "2026-11-26",
+   "firma": "iCapital",
+   "titel": "Technology Data Solutions Engineer - Vice President",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://apply.workable.com/j/9D053DCA9D",
+   "erst": "2026-11-26",
+   "firma": "proSapient",
+   "titel": "Client Services Associate - French Speaking - (July 2027 Start)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://apply.workable.com/j/CBD349CAEF",
+   "erst": "2026-11-26",
+   "firma": "proSapient",
+   "titel": "Graduate Associates (April 2027 Start)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://apply.workable.com/j/38BBB3279B",
+   "erst": "2026-11-26",
+   "firma": "proSapient",
+   "titel": "Graduate Associates (January 2027 Start)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://apply.workable.com/j/9204ACC8CC",
+   "erst": "2026-11-26",
+   "firma": "proSapient",
+   "titel": "Graduate Associates - German Speaking - (January 2027 Start)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-289065/Manager-Global-Product-Management",
+   "erst": "2026-11-26",
+   "firma": "Mastercard",
+   "titel": "Manager - Global Product Management",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-290748/Senior-Software-Engineer",
+   "erst": "2026-11-26",
+   "firma": "Mastercard",
+   "titel": "Senior Software Engineer",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.tekever.com/jobs/8768135-bid-writter",
+   "erst": "2026-11-26",
+   "firma": "Tekever",
+   "titel": "Bid Writter",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.coverflex.com/jobs/8703516-insurance-specialist",
+   "erst": "2026-11-26",
+   "firma": "Coverflex",
+   "titel": "Insurance Specialist",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF299331B-senior-ai-integration-lead-go-to-market-f-m-div",
+   "erst": "2026-11-26",
+   "firma": "Bosch Portugal",
+   "titel": "Senior AI Integration Lead Go-to-Market (f/m/div.)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.deloitte.pt/job/Lisboa-Manager-Assurance-Lisboa/1377324255/",
+   "erst": "2026-11-26",
+   "firma": "Deloitte Portugal",
+   "titel": "Manager Assurance | Lisboa",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.deloitte.pt/job/Lisboa-Tax-&-Legal-%C2%A0-Senior-Consultant-Pre%C3%A7os-de-Transfer%C3%AAncia/1376084355/",
+   "erst": "2026-11-26",
+   "firma": "Deloitte Portugal",
+   "titel": "Tax & Legal | Senior Consultant Preços de Transferência",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.deloitte.pt/job/Lisboa-Consultant-Incentivos/1370699955/",
+   "erst": "2026-11-26",
+   "firma": "Deloitte Portugal",
+   "titel": "Consultant Incentivos",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.deloitte.pt/job/Lisboa-Audit-&-Assurance-Senior-Consultant-Lisboa/1375518455/",
+   "erst": "2026-11-26",
+   "firma": "Deloitte Portugal",
+   "titel": "Audit & Assurance | Senior Consultant | Lisboa",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/d3e02920-c953-47ef-9a25-a3795ec82651",
+   "erst": "2026-11-26",
+   "firma": "Sixt",
+   "titel": "Collections Controller (m/f/d) - International Intermediary Business (B2P)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/global-hr-experience-lead-onboarding/7684/103467940992",
+   "erst": "2026-11-26",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Global HR Experience Lead, Onboarding , Portugal",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.roche.com/global/en/job/202611-128098/Sales-Account-Manager-Point-of-Care-South",
+   "erst": "2026-11-26",
+   "firma": "Roche Portugal",
+   "titel": "Sales Account Manager, Point of Care (South)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.valantic.com/job/Lisbon-Senior-Data-Engineer-Financial-Services-Data-Lake-%28all-genders%29/1372747655/",
+   "erst": "2026-11-26",
+   "firma": "valantic Portugal (valantic BT)",
+   "titel": "Senior Data Engineer - Financial Services Data Lake (all genders)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.celfocus.com/jobs/8470877-celfocus-academy-application-security-trainee",
+   "erst": "2026-11-26",
+   "firma": "Celfocus",
+   "titel": "Celfocus Academy | Application Security Trainee SH Application Security · Lisbon, Porto",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://kaizen.com/contacts-locations?loc=ch",
+   "erst": "2026-11-26",
+   "firma": "Kaizen Institute Portugal",
+   "titel": "Switzerland – Global Operations",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.forvismazars.com/pt/en/join-us/job-offers/manager-consulting-l-lisboa",
+   "erst": "2026-11-26",
+   "firma": "Forvis Mazars Portugal",
+   "titel": "Manager Consulting l Lisboa",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.forvismazars.com/pt/en/join-us/job-offers/auditor-industria-e-servicos-lisboa",
+   "erst": "2026-11-26",
+   "firma": "Forvis Mazars Portugal",
+   "titel": "Auditor (Indústria e Serviços) | Lisboa",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.holidu.com/careers/list?location=Madrid%2C%20Spain",
+   "erst": "2026-11-26",
+   "firma": "Holidu",
+   "titel": "Madrid 1 open position Explore",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF301947E-global-portfolio-manager-learning-development-f-m-div",
+   "erst": "2026-11-26",
+   "firma": "Bosch Portugal",
+   "titel": "Global Portfolio Manager – Learning & Development (f/m/div.)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-293203/Senior-Analyst-Market-Delivery",
+   "erst": "2026-11-27",
+   "firma": "Mastercard",
+   "titel": "Senior Analyst, Market Delivery",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/614?c=pwcportugal",
+   "erst": "2026-11-27",
+   "firma": "PwC Portugal",
+   "titel": "QA Engineer",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
+   "erst": "2026-11-27",
+   "firma": "DHL Portugal",
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-290013/Director-Product-Management",
+   "erst": "2026-11-28",
+   "firma": "Mastercard",
+   "titel": "Director, Product Management",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Financial-Controller-%28all-genders%29/1453520733/",
+   "erst": "2026-11-28",
+   "firma": "Beyond Gravity",
+   "titel": "Financial Controller (all genders)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Accounts-Payable-Specialist-%28all-genders%29/1447571133/",
+   "erst": "2026-11-30",
+   "firma": "Beyond Gravity",
+   "titel": "Accounts Payable Specialist (all genders)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://careers.unilever.com/en/portugal#content",
+   "erst": "2026-11-30",
+   "firma": "Unilever Portugal",
+   "titel": "Skip to main content",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://apply.workable.com/j/7034D65859",
+   "erst": "2026-12-01",
+   "firma": "proSapient",
+   "titel": "Senior Data Engineer",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/550?c=pwcportugal",
+   "erst": "2026-12-01",
+   "firma": "PwC Portugal",
+   "titel": "Junior HR Generalist",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/519411-en_GB+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Scientist (Generative AI) VNG - Cais Gaia, Fundão, Lisboa - Expo, Évora Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567134-en_GB+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "System Integration Specialist - CSP - Design - Policy NPC Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/603192-en_US+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Cybersecurity Assessment Specialist Lisboa - Colombo, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/577818-en_US+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Harmonization Engineer (Life Sciences) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
+   "erst": "2026-12-01",
+   "firma": "Bosch Portugal",
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF299333K-senior-ai-solution-developer-erp-f-m-div",
+   "erst": "2026-12-01",
+   "firma": "Bosch Portugal",
+   "titel": "Senior AI Solution Developer - ERP (f/m/div.)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF299332X-senior-ai-solution-developer-crm-f-m-div",
+   "erst": "2026-12-01",
+   "firma": "Bosch Portugal",
+   "titel": "Senior AI Solution Developer - CRM (f/m/div.)",
+   "zuletzt": "2026-12-01"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF298034N-export-control-classification-engineer-f-m-div",
+   "erst": "2026-12-01",
+   "firma": "Bosch Portugal",
+   "titel": "Export Control Classification Engineer (f/m/div.)",
+   "zuletzt": "2026-12-01"
+  }
+ ]
 }

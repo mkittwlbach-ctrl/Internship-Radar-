@@ -1,25 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-01T23:19Z",
-  "datum": "2026-12-01",
+  "stand": "2026-12-03T02:51Z",
+  "datum": "2026-12-03",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 20,
+  "ok": 148,
+  "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 855,
-  "kandidaten": 205,
-  "neu": 43,
-  "weg": 0
+  "stellen_lissabon": 819,
+  "kandidaten": 198,
+  "neu": 9,
+  "weg": 49
  },
  "firmen": [
-  {
-   "name": "Accenture Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -57,6 +50,13 @@
   },
   {
    "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
@@ -182,14 +182,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "SOMAÍ Pharmaceuticals",
+   "name": "OutSystems",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -210,10 +210,24 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
    "treffer": 27,
+   "fehler": ""
+  },
+  {
+   "name": "Accenture Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -269,7 +283,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -283,7 +297,7 @@
    "name": "Axians Digital Consulting Portugal",
    "methode": "teamtailor",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -325,7 +339,7 @@
    "name": "Beyond Gravity",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -353,7 +367,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -388,7 +402,7 @@
    "name": "Celfocus",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -416,14 +430,14 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 63,
+   "treffer": 67,
    "fehler": ""
   },
   {
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -444,7 +458,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -486,7 +500,7 @@
    "name": "Deloitte Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -542,7 +556,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 22,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -605,7 +619,7 @@
    "name": "Forvis Mazars Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -682,7 +696,7 @@
    "name": "Holidu",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 11,
    "fehler": ""
   },
   {
@@ -717,7 +731,7 @@
    "name": "Kaizen Institute Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -822,7 +836,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 32,
+   "treffer": 30,
    "fehler": ""
   },
   {
@@ -858,13 +872,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 1,
-   "fehler": ""
-  },
-  {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 30,
    "fehler": ""
   },
   {
@@ -913,7 +920,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 19,
    "fehler": ""
   },
   {
@@ -934,7 +941,7 @@
    "name": "PwC Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 24,
+   "treffer": 25,
    "fehler": ""
   },
   {
@@ -962,7 +969,7 @@
    "name": "Roche Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1074,7 +1081,7 @@
    "name": "Tekever",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1123,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1186,7 +1193,7 @@
    "name": "Web Summit",
    "methode": "lever",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -1232,24 +1239,17 @@
    "fehler": ""
   },
   {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "proSapient",
    "methode": "workable",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 7,
    "fehler": ""
   },
   {
    "name": "valantic Portugal (valantic BT)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 7,
    "fehler": ""
   }
  ],
