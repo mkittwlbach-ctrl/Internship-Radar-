@@ -1,24 +1,38 @@
 {
  "meta": {
-  "stand": "2026-12-03T02:51Z",
+  "stand": "2026-12-03T04:27Z",
   "datum": "2026-12-03",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 819,
-  "kandidaten": 198,
-  "neu": 9,
-  "weg": 49
+  "ok": 149,
+  "leer": 19,
+  "fehler": 9,
+  "stellen_lissabon": 816,
+  "kandidaten": 199,
+  "neu": 10,
+  "weg": 0
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Compass Lexecon (FTI)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Ferring Pharmaceuticals (Lisbon Hub)",
@@ -56,32 +70,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Schneider Electric Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
    "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -131,13 +124,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Compass Lexecon (FTI)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: ok"
   },
   {
    "name": "Finastra",
@@ -190,6 +176,13 @@
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -256,6 +249,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -591,7 +591,7 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -731,7 +731,7 @@
    "name": "Kaizen Institute Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {

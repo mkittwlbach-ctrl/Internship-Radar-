@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-03T02:51Z",
+  "stand": "2026-12-03T04:27Z",
   "datum": "2026-12-03",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 819,
-  "kandidaten": 198,
-  "neu": 9,
-  "weg": 49
+  "ok": 149,
+  "leer": 19,
+  "fehler": 9,
+  "stellen_lissabon": 816,
+  "kandidaten": 199,
+  "neu": 10,
+  "weg": 0
  },
  "stellen": [
   {
@@ -909,7 +909,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Engineering Manager - Risk Experience Portugal View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business Partner Netherlands View Job Software Engineer - Customer Su",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands View",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -1152,6 +1152,12 @@
    "ort": "Menu About Strategy& About Strategy& History Corporate responsibility Alumni Leadership Contact Strategy & Portugal",
    "url": "https://www.strategyand.pwc.com/pt/en/about-us/contact-us.html",
    "firma": "Strategy& Portugal (PwC)"
+  },
+  {
+   "titel": "Switzerland – Global Operations",
+   "ort": "AustriaBelgiumCroáciaRepública ChecaFinlândiaFrançaAlemanhaHungríaIrelandItáliaMaltaPaíses BaixosPolóniaPortugalRoméniaEspanhaSwitzerland – Global OperationsTurquiaUcrâniaReino Unido",
+   "url": "https://kaizen.com/contacts-locations?loc=ch",
+   "firma": "Kaizen Institute Portugal"
   },
   {
    "titel": "IRS: O prazo começou a contar",

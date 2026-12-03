@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-03T02:51Z",
+  "stand": "2026-12-03T04:27Z",
   "datum": "2026-12-03",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 819,
-  "kandidaten": 198,
-  "neu": 9,
-  "weg": 49
+  "ok": 149,
+  "leer": 19,
+  "fehler": 9,
+  "stellen_lissabon": 816,
+  "kandidaten": 199,
+  "neu": 10,
+  "weg": 0
  },
  "stellen": [
   {
@@ -54,6 +54,12 @@
    "ort": "Corporate Sustainability and Inclusion Trainee Lisboa, Portugal Posted on: 02/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
    "firma": "PwC Portugal"
+  },
+  {
+   "titel": "Switzerland – Global Operations",
+   "ort": "AustriaBelgiumCroáciaRepública ChecaFinlândiaFrançaAlemanhaHungríaIrelandItáliaMaltaPaíses BaixosPolóniaPortugalRoméniaEspanhaSwitzerland – Global OperationsTurquiaUcrâniaReino Unido",
+   "url": "https://kaizen.com/contacts-locations?loc=ch",
+   "firma": "Kaizen Institute Portugal"
   },
   {
    "titel": "Tax Consultant (Incentivos Fiscais e Financeiros)",
