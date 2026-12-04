@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-03T04:27Z",
-  "datum": "2026-12-03",
+  "stand": "2026-12-04T05:07Z",
+  "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
+  "ok": 150,
   "leer": 19,
-  "fehler": 9,
-  "stellen_lissabon": 816,
-  "kandidaten": 199,
+  "fehler": 8,
+  "stellen_lissabon": 836,
+  "kandidaten": 204,
   "neu": 10,
-  "weg": 0
+  "weg": 38
  },
  "firmen": [
   {
@@ -26,13 +26,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Compass Lexecon (FTI)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Ferring Pharmaceuticals (Lisbon Hub)",
@@ -126,6 +119,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Compass Lexecon (FTI)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -166,13 +166,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
@@ -269,7 +262,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -283,7 +276,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 9,
    "fehler": ""
   },
   {
@@ -346,7 +339,7 @@
    "name": "Bloq.it",
    "methode": "teamtailor",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -367,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -430,14 +423,14 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 67,
+   "treffer": 66,
    "fehler": ""
   },
   {
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -458,7 +451,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -507,7 +500,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 147,
+   "treffer": 144,
    "fehler": ""
   },
   {
@@ -556,7 +549,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 21,
+   "treffer": 24,
    "fehler": ""
   },
   {
@@ -591,14 +584,14 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 10,
    "fehler": ""
   },
   {
    "name": "Fever",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -654,7 +647,7 @@
    "name": "Greenvolt",
    "methode": "workable",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -731,7 +724,7 @@
    "name": "Kaizen Institute Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -801,7 +794,7 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -836,7 +829,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 30,
+   "treffer": 29,
    "fehler": ""
   },
   {
@@ -850,7 +843,7 @@
    "name": "Novartis Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -875,6 +868,13 @@
    "fehler": ""
   },
   {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 30,
+   "fehler": ""
+  },
+  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -885,7 +885,7 @@
    "name": "PagerDuty",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -941,7 +941,7 @@
    "name": "PwC Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 25,
+   "treffer": 24,
    "fehler": ""
   },
   {
@@ -1123,7 +1123,7 @@
    "name": "Unbabel",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -1151,7 +1151,7 @@
    "name": "Valtech Portugal",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -1179,7 +1179,7 @@
    "name": "Volkswagen Digital Solutions",
    "methode": "lever",
    "status": "ok",
-   "treffer": 16,
+   "treffer": 14,
    "fehler": ""
   },
   {

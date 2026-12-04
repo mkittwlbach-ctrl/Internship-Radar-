@@ -1,16 +1,283 @@
 {
  "meta": {
-  "stand": "2026-12-03T04:27Z",
-  "datum": "2026-12-03",
+  "stand": "2026-12-04T05:07Z",
+  "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
+  "ok": 150,
   "leer": 19,
-  "fehler": 9,
-  "stellen_lissabon": 816,
-  "kandidaten": 199,
+  "fehler": 8,
+  "stellen_lissabon": 836,
+  "kandidaten": 204,
   "neu": 10,
-  "weg": 0
+  "weg": 38
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://jobs.eu.lever.co/vwgds/58c58524-e6be-4fdc-81d7-313d1bca8da2",
+   "erst": "2026-11-26",
+   "firma": "Volkswagen Digital Solutions",
+   "titel": "SAP SuccessFactors Consultant - EC Payroll",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000163179261",
+   "erst": "2026-11-26",
+   "firma": "Natixis in Portugal",
+   "titel": "Junior Data Engineer | TE&S",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000136275878",
+   "erst": "2026-11-26",
+   "firma": "Devoteam Portugal",
+   "titel": "Distributed Cloud | Data Analyst",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000131706209",
+   "erst": "2026-11-26",
+   "firma": "Devoteam Portugal",
+   "titel": "Distributed Cloud | Analytics Engineer",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000102562545",
+   "erst": "2026-11-26",
+   "firma": "Devoteam Portugal",
+   "titel": "Distributed Cloud | Power BI Specialist",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983679101",
+   "erst": "2026-11-26",
+   "firma": "Fever",
+   "titel": "Legal Counsel - Commercial/General",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936117002",
+   "erst": "2026-11-26",
+   "firma": "iCapital",
+   "titel": "Market Data Analyst - Assistant Vice President",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044242003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Assessor/a de Crédito",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044267003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Comercial de Crédito",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044245003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "ComparaJá | Intermediação de Crédito",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044246003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Advisory",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044250003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Experience Advisor",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044285003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Experience Advisor",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044252003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Success Representative",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044251003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Success Representative",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044265003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Customer Credit",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044289003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Especialista em Gestão de Clientes e Soluções Financeiras",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044290003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Especialista em Intermediação",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044253003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Gestor/a de Crédito",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044264003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Gestor de Soluções e Valor do Cliente",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044262003",
+   "erst": "2026-11-26",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Personal Finance Advisor",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.coverflex.com/jobs/8397576-head-of-ai-ops",
+   "erst": "2026-11-26",
+   "firma": "Coverflex",
+   "titel": "Head of AI Ops",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.coverflex.com/jobs/7117813-spontaneous-application-categorie-protette-l-68-99",
+   "erst": "2026-11-26",
+   "firma": "Coverflex",
+   "titel": "Spontaneous Application – Categorie Protette (L. 68/99)",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.coverflex.com/jobs",
+   "erst": "2026-11-26",
+   "firma": "Coverflex",
+   "titel": "All jobs",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
+   "erst": "2026-11-26",
+   "firma": "PwC Portugal",
+   "titel": "Financial Due Diligence Analyst",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.amgen.com/en/job/lisbon/ai-security-engineer/87/100751912432",
+   "erst": "2026-11-26",
+   "firma": "Amgen Capability Center Portugal",
+   "titel": "Oct. 13, 2026 AI Security Engineer Portugal - Lisbon",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.amgen.com/en/job/lisbon/senior-associate-business-planning-and-analysis/87/103429689856",
+   "erst": "2026-11-26",
+   "firma": "Amgen Capability Center Portugal",
+   "titel": "Nov. 17, 2026 Senior Associate Business Planning & Analysis Portugal - Lisbon",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF171211S-dutch-market-remote-car-repair-assistance",
+   "erst": "2026-11-27",
+   "firma": "Bosch Portugal",
+   "titel": "Dutch Market | Remote Car Repair Assistance",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5017442101",
+   "erst": "2026-11-28",
+   "firma": "Valtech Portugal",
+   "titel": "Senior/Lead Project Manager",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/453758-en_US+sap_btp",
+   "erst": "2026-11-29",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Core Network Engineer (Mid‑Level) Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://jobs.eu.lever.co/vwgds/d22dbad2-0328-47ed-a604-766ebe29a508",
+   "erst": "2026-11-30",
+   "firma": "Volkswagen Digital Solutions",
+   "titel": "AI Integration Engineer - SAP",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
+   "erst": "2026-11-30",
+   "firma": "Coverflex",
+   "titel": "Business Development Representative (BDR)",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567214-en_GB+sap_btp",
+   "erst": "2026-11-30",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "E2E Tester (IMS / PaCO / SDM) Évora, Lisboa - Colombo, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/578?c=pwcportugal",
+   "erst": "2026-12-01",
+   "firma": "PwC Portugal",
+   "titel": "Administrative Support Assistant",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567126-en_GB+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Technical Project Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567157-en_US+sap_btp",
+   "erst": "2026-12-01",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Packet Core Integration Engineer (CMM) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570347-en_GB+sap_btp",
+   "erst": "2026-12-03",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Quality Engineer Fundão, VNG - Cais Gaia, Lisboa - Colombo Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-12-03"
+  },
+  {
+   "url": "https://kaizen.com/contacts-locations?loc=ch",
+   "erst": "2026-12-03",
+   "firma": "Kaizen Institute Portugal",
+   "titel": "Switzerland – Global Operations",
+   "zuletzt": "2026-12-03"
+  }
+ ]
 }

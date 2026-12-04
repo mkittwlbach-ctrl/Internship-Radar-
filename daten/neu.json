@@ -1,77 +1,77 @@
 {
  "meta": {
-  "stand": "2026-12-03T04:27Z",
-  "datum": "2026-12-03",
+  "stand": "2026-12-04T05:07Z",
+  "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
+  "ok": 150,
   "leer": 19,
-  "fehler": 9,
-  "stellen_lissabon": 816,
-  "kandidaten": 199,
+  "fehler": 8,
+  "stellen_lissabon": 836,
+  "kandidaten": 204,
   "neu": 10,
-  "weg": 0
+  "weg": 38
  },
  "stellen": [
   {
-   "titel": "Sales Development Representative - Dutch Speaking",
-   "ort": "Amsterdam / Lisbon / London / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
-   "firma": "Pleo"
+   "titel": "Business Operations Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/7d183cf9-96bc-4226-9868-1246ca2a8246",
+   "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "AI Analyst - ComparaJá",
+   "titel": "Order Management Intern (Transport Operations)",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/b0296cd2-0d30-48af-9426-a6c3f61ab42b",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Internal Communication & Design Trainee",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/2213EC7B8C",
+   "firma": "Greenvolt"
+  },
+  {
+   "titel": "Investor Relations - Analyst / Associate",
    "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8222238003",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959801002",
+   "firma": "iCapital"
+  },
+  {
+   "titel": "Comercial de Crédito",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8223404003",
    "firma": "ComparaJá (CEG)"
   },
   {
-   "titel": "AI Automation Analyst - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8222239003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "AI Commercial Automation Specialist - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8222241003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "AI Operations Associate - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8222240003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Sales Analyst, Merchant Solutions, Europe",
-   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
-   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
-   "firma": "Mastercard"
-  },
-  {
-   "titel": "Corporate Sustainability and Inclusion Trainee",
-   "ort": "Corporate Sustainability and Inclusion Trainee Lisboa, Portugal Posted on: 02/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
+   "titel": "Procurement Specialist",
+   "ort": "Procurement Specialist Lisboa, Portugal Posted on: 03/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Switzerland – Global Operations",
-   "ort": "AustriaBelgiumCroáciaRepública ChecaFinlândiaFrançaAlemanhaHungríaIrelandItáliaMaltaPaíses BaixosPolóniaPortugalRoméniaEspanhaSwitzerland – Global OperationsTurquiaUcrâniaReino Unido",
-   "url": "https://kaizen.com/contacts-locations?loc=ch",
-   "firma": "Kaizen Institute Portugal"
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
-   "titel": "Tax Consultant (Incentivos Fiscais e Financeiros)",
-   "ort": "Audit & Assurance Senior l Indústria e Serviços Digital Transformation, Automation & AI Solutions Tax Consultant (Incentivos Fiscais e Financeiros) Auditor Assistant (Indústria e Serviços) | Lisboa Accounting Senior | Li",
-   "url": "https://www.forvismazars.com/pt/en/join-us/job-offers/tax-consultant-incentivos-fiscais-e-financeiros",
-   "firma": "Forvis Mazars Portugal"
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
-   "titel": "Tax Consultant - IVA | Lisboa ou Porto",
-   "ort": "Audit & Assurance Senior l Indústria e Serviços Digital Transformation, Automation & AI Solutions Tax Consultant (Incentivos Fiscais e Financeiros) Auditor Assistant (Indústria e Serviços) | Lisboa Accounting Senior | Li",
-   "url": "https://www.forvismazars.com/pt/en/join-us/job-offers/tax-consultant-iva-lisboa-ou-porto",
-   "firma": "Forvis Mazars Portugal"
+   "titel": "Coordenação Operações (M/F)",
+   "ort": "Coordenação Operações (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394086ENGLOBALEXTERNAL/Coordena%C3%A7%C3%A3o-Opera%C3%A7%C3%B5es-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
+   "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "firma": "DHL Portugal"
   }
  ]
 }

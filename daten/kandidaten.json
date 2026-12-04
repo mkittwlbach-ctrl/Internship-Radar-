@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-03T04:27Z",
-  "datum": "2026-12-03",
+  "stand": "2026-12-04T05:07Z",
+  "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
+  "ok": 150,
   "leer": 19,
-  "fehler": 9,
-  "stellen_lissabon": 816,
-  "kandidaten": 199,
+  "fehler": 8,
+  "stellen_lissabon": 836,
+  "kandidaten": 204,
   "neu": 10,
-  "weg": 0
+  "weg": 38
  },
  "stellen": [
   {
@@ -32,6 +32,12 @@
    "firma": "Emma – The Sleep Company"
   },
   {
+   "titel": "Business Operations Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/7d183cf9-96bc-4226-9868-1246ca2a8246",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
    "titel": "E-commerce Website Operations Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/214d2360-7f3a-4f06-8f8a-716666ab6fb9",
@@ -47,6 +53,12 @@
    "titel": "Marketing Intern - (Dutch speaker)",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/6e97077b-ef37-4966-bfc5-f6636b4e9714",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Order Management Intern (Transport Operations)",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/b0296cd2-0d30-48af-9426-a6c3f61ab42b",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -284,6 +296,12 @@
    "firma": "Greenvolt"
   },
   {
+   "titel": "Internal Communication & Design Trainee",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/2213EC7B8C",
+   "firma": "Greenvolt"
+  },
+  {
    "titel": "Operational Asset Data & Reporting Analyst",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/7723A2C170",
@@ -482,12 +500,6 @@
    "firma": "Devoteam Portugal"
   },
   {
-   "titel": "Distributed Cloud | Data Analyst",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000136275878",
-   "firma": "Devoteam Portugal"
-  },
-  {
    "titel": "Digital Impulse | FinOps Transformation Consultant",
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000136032834",
@@ -614,6 +626,12 @@
    "firma": "iCapital"
   },
   {
+   "titel": "Investor Relations - Analyst / Associate",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959801002",
+   "firma": "iCapital"
+  },
+  {
    "titel": "AI Analyst - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8222238003",
@@ -700,7 +718,7 @@
   {
    "titel": "Comercial de Crédito",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8044267003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8223404003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -909,15 +927,9 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands View",
+   "ort": "Software Engineer - Customer Success Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
-  },
-  {
-   "titel": "Business Development Representative (BDR)",
-   "ort": "Business Development Representative (BDR) Team Italy · Italy · Fully Remote Head of AI Ops Portugal · Fully Remote Spontaneous Application – Categorie Protette (L. 68/99) Italy · Fully Remote",
-   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
-   "firma": "Coverflex"
   },
   {
    "titel": "Partnerships",
@@ -956,6 +968,12 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Procurement Specialist",
+   "ort": "Procurement Specialist Lisboa, Portugal Posted on: 03/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
    "titel": "Corporate Sustainability and Inclusion Trainee",
    "ort": "Corporate Sustainability and Inclusion Trainee Lisboa, Portugal Posted on: 02/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
@@ -983,12 +1001,6 @@
    "titel": "M&A Analyst",
    "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Financial Due Diligence Analyst",
-   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1046,20 +1058,32 @@
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
+  },
+  {
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
+  },
+  {
    "titel": "Nov. 24, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon",
-   "ort": "Nov. 24, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button",
+   "ort": "35 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Nov. 24, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Nov. 23, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/operations-performance-and-reporting-analyst/87/103726673296",
    "firma": "Amgen Capability Center Portugal"
   },
   {
-   "titel": "Nov. 27, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon",
-   "ort": "Nov. 27, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon Save Job Button",
+   "titel": "Dec. 04, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon",
+   "ort": "35 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Nov. 24, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Nov. 23, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/italian-speaking-business-operations-coordinator/87/103868230480",
    "firma": "Amgen Capability Center Portugal"
   },
   {
    "titel": "Oct. 15, 2026 CRM Operations Specialist Portugal - Lisbon",
-   "ort": "Oct. 15, 2026 CRM Operations Specialist Portugal - Lisbon Save Job Button",
+   "ort": "35 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Nov. 24, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Nov. 23, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/crm-operations-specialist/87/101999675024",
    "firma": "Amgen Capability Center Portugal"
   },
@@ -1076,21 +1100,33 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Telesales Executive - DHL Express Portugal",
    "ort": "Telesales Executive - DHL Express Portugal Location Lisbon, Lisboa, Portugal Full-time TELESALES EXECUTIVE (m/f). Procuras um novo desafio na DHL EXPRESS? Este anúncio poderá ser para ti! O Departamento de Marketing & Sa",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV363539ENGLOBALEXTERNAL/Telesales-Executive-DHL-Express-Portugal",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "Coordenação Operações (M/F)",
+   "ort": "Coordenação Operações (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394086ENGLOBALEXTERNAL/Coordena%C3%A7%C3%A3o-Opera%C3%A7%C3%B5es-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
+   "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
    "firma": "DHL Portugal"
   },
   {
@@ -1152,12 +1188,6 @@
    "ort": "Menu About Strategy& About Strategy& History Corporate responsibility Alumni Leadership Contact Strategy & Portugal",
    "url": "https://www.strategyand.pwc.com/pt/en/about-us/contact-us.html",
    "firma": "Strategy& Portugal (PwC)"
-  },
-  {
-   "titel": "Switzerland – Global Operations",
-   "ort": "AustriaBelgiumCroáciaRepública ChecaFinlândiaFrançaAlemanhaHungríaIrelandItáliaMaltaPaíses BaixosPolóniaPortugalRoméniaEspanhaSwitzerland – Global OperationsTurquiaUcrâniaReino Unido",
-   "url": "https://kaizen.com/contacts-locations?loc=ch",
-   "firma": "Kaizen Institute Portugal"
   },
   {
    "titel": "IRS: O prazo começou a contar",
