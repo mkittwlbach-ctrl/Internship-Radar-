@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-04T05:07Z",
+  "stand": "2026-12-04T05:41Z",
   "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
   "ok": 150,
-  "leer": 19,
-  "fehler": 8,
-  "stellen_lissabon": 836,
-  "kandidaten": 204,
-  "neu": 10,
-  "weg": 38
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 830,
+  "kandidaten": 208,
+  "neu": 12,
+  "weg": 0
  },
  "stellen": [
   {
@@ -44,6 +44,12 @@
    "firma": "ComparaJá (CEG)"
   },
   {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "Procurement Specialist",
    "ort": "Procurement Specialist Lisboa, Portugal Posted on: 03/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
@@ -72,6 +78,12 @@
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
    "firma": "DHL Portugal"
+  },
+  {
+   "titel": "Seixal compra antigo edifício para criar polo tecnológico em CorroiosLer mais",
+   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Aqua Splash: como trazer a cor do ano de 2027 para dentro de casa Ler mais Quanto tem",
+   "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79385-seixal-compra-antigo-edificio-para-criar-polo-tecnologico-em-corroios",
+   "firma": "idealista"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-04T05:07Z",
+  "stand": "2026-12-04T05:41Z",
   "datum": "2026-12-04",
   "fertig": true,
   "firmen": 177,
   "ok": 150,
-  "leer": 19,
-  "fehler": 8,
-  "stellen_lissabon": 836,
-  "kandidaten": 204,
-  "neu": 10,
-  "weg": 38
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 830,
+  "kandidaten": 208,
+  "neu": 12,
+  "weg": 0
  },
  "firmen": [
   {
@@ -26,13 +26,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -126,6 +119,13 @@
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://fticonsulting.wd108.myworkdayjobs.com/wday/cxs/fticonsulting/Compas | Browser: ok"
   },
   {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -168,6 +168,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
    "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
@@ -190,13 +197,6 @@
   },
   {
    "name": "Zeoos",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -262,7 +262,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -360,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -868,13 +868,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 30,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -1130,7 +1123,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1236,6 +1229,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 9,
+   "fehler": ""
+  },
+  {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 3,
    "fehler": ""
   },
   {
