@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-05T12:24Z",
+  "stand": "2026-12-05T13:56Z",
   "datum": "2026-12-05",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 834,
+  "leer": 21,
+  "fehler": 8,
+  "stellen_lissabon": 838,
   "kandidaten": 208,
-  "neu": 4,
-  "weg": 20
+  "neu": 5,
+  "weg": 0
  },
  "stellen": [
   {
@@ -18,6 +18,12 @@
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/64081bc8-8d6b-4e16-98bb-c7463e9f6758",
    "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
+   "firma": "Bosch Portugal"
   },
   {
    "titel": "Financial Due Diligence Analyst",

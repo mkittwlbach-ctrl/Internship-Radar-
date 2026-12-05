@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-05T12:24Z",
+  "stand": "2026-12-05T13:56Z",
   "datum": "2026-12-05",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 834,
+  "leer": 21,
+  "fehler": 8,
+  "stellen_lissabon": 838,
   "kandidaten": 208,
-  "neu": 4,
-  "weg": 20
+  "neu": 5,
+  "weg": 0
  },
  "stellen": [
   {
@@ -932,14 +932,8 @@
    "firma": "proSapient"
   },
   {
-   "titel": "Sales Analyst, Merchant Solutions, Europe",
-   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
-   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Po",
+   "ort": "Engineering Manager - Risk Experience Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner London,",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -983,6 +977,12 @@
    "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
   },
   {

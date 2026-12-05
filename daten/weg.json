@@ -1,157 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-05T12:24Z",
+  "stand": "2026-12-05T13:56Z",
   "datum": "2026-12-05",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 834,
+  "leer": 21,
+  "fehler": 8,
+  "stellen_lissabon": 838,
   "kandidaten": 208,
-  "neu": 4,
-  "weg": 20
+  "neu": 5,
+  "weg": 0
  },
- "stellen": [
-  {
-   "url": "https://jobs.lever.co/emma-sleep/859c3397-b890-41d8-896a-17aa67d5f68e",
-   "erst": "2026-11-26",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Accounts Receivable Accountant",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.lever.co/emma-sleep/5e6a52ae-ad92-4223-b6f2-90fadbf06364",
-   "erst": "2026-11-26",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Senior Data Product Manager- Marketing",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/toogoodtogo/42d4ebe1-85b3-4a56-a0e9-832ada9ace5f",
-   "erst": "2026-11-26",
-   "firma": "Too Good To Go",
-   "titel": "Business Development Manager - Lisbon",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000160947994",
-   "erst": "2026-11-26",
-   "firma": "Natixis in Portugal",
-   "titel": "GCP/Python Data Engineer (French Speaker) | BPCE-SI",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/pleo/fe3ce1d0-a0cf-4ba5-bf04-dd98d2ebb6b4",
-   "erst": "2026-11-26",
-   "firma": "Pleo",
-   "titel": "Talent Acquisition Partner",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000159115986",
-   "erst": "2026-11-26",
-   "firma": "Devoteam Portugal",
-   "titel": "Creative Tech | Engagement Lead",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://jobs.lever.co/farfetch/ae1915c7-ee98-4eb7-bf0d-4ac8fc79be1f",
-   "erst": "2026-11-26",
-   "firma": "Farfetch",
-   "titel": "Customer Service Advisor (English Speaker)",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://join.criticaltechworks.com/jobs/6990632-c-guru",
-   "erst": "2026-11-26",
-   "firma": "Critical TechWorks (BMW)",
-   "titel": "C++ Guru",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.1global.com/vacancy/6BC800CB60",
-   "erst": "2026-11-26",
-   "firma": "1GLOBAL",
-   "titel": "View & Apply >",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://careers.astrazeneca.com/job/portugal/engagement-analyst/7684/103737663328",
-   "erst": "2026-11-26",
-   "firma": "AstraZeneca (Global Hub Lisbon)",
-   "titel": "Engagement Analyst , Portugal",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://careers.mastercard.com/us/en/job/R-293920/Director-Fraud-Attack-Response-Insights-AP-EUR-EEMEA",
-   "erst": "2026-12-03",
-   "firma": "Mastercard",
-   "titel": "Director, Fraud Attack Response & Insights AP, EUR, EEMEA",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://careers.mastercard.com/us/en/job/R-296035/Senior-Managing-Consultant-Services-Business-Development",
-   "erst": "2026-12-03",
-   "firma": "Mastercard",
-   "titel": "Senior Managing Consultant, Services Business Development",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/581509-en_GB+sap_btp",
-   "erst": "2026-12-03",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "C-SON Optimization Engineer (Spanish Speaker) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
-   "erst": "2026-12-04",
-   "firma": "PwC Portugal",
-   "titel": "Procurement Specialist",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://careers.amgen.com/en/search-jobs/Lisbon#",
-   "erst": "2026-12-04",
-   "firma": "Amgen Capability Center Portugal",
-   "titel": "Show All",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/523687-en_US+sap_btp",
-   "erst": "2026-12-04",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Data Engineer (GCP) Lisboa - Expo, Fundão, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/227090-en_GB+sap_btp",
-   "erst": "2026-12-04",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Validation Engineer Lisboa - Expo, VNG - Lake Towers, Fundão Software Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/570730-en_GB+sap_btp",
-   "erst": "2026-12-04",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "AI Engineer (Data Science / Data Engineering) Évora, Lisboa - Expo, Fundão, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567396-en_US+sap_btp",
-   "erst": "2026-12-04",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Packet Core Designer Engineer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://careers.unilever.com/en/portugal#content",
-   "erst": "2026-12-04",
-   "firma": "Unilever Portugal",
-   "titel": "Skip to main content",
-   "zuletzt": "2026-12-04"
-  }
- ]
+ "stellen": []
 }
