@@ -1,89 +1,41 @@
 {
  "meta": {
-  "stand": "2026-12-04T05:41Z",
-  "datum": "2026-12-04",
+  "stand": "2026-12-05T12:24Z",
+  "datum": "2026-12-05",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 20,
+  "ok": 148,
+  "leer": 22,
   "fehler": 7,
-  "stellen_lissabon": 830,
+  "stellen_lissabon": 834,
   "kandidaten": 208,
-  "neu": 12,
-  "weg": 0
+  "neu": 4,
+  "weg": 20
  },
  "stellen": [
   {
-   "titel": "Business Operations Intern",
+   "titel": "Business Operations Intern - (Italian Speaker)",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/7d183cf9-96bc-4226-9868-1246ca2a8246",
+   "url": "https://jobs.lever.co/emma-sleep/64081bc8-8d6b-4e16-98bb-c7463e9f6758",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Order Management Intern (Transport Operations)",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/b0296cd2-0d30-48af-9426-a6c3f61ab42b",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Internal Communication & Design Trainee",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/2213EC7B8C",
-   "firma": "Greenvolt"
-  },
-  {
-   "titel": "Investor Relations - Analyst / Associate",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959801002",
-   "firma": "iCapital"
-  },
-  {
-   "titel": "Comercial de Crédito",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8223404003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Procurement Specialist",
-   "ort": "Procurement Specialist Lisboa, Portugal Posted on: 03/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
+   "titel": "Financial Due Diligence Analyst",
+   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
+   "titel": "Brand Management Internship",
+   "ort": "Brand Management Internship Location PACO DE ARCOS, LISBON, Portugal Category Brand Management/Marketing Job Id R000164042 Job Type Full time Internships Starting Pay / Salary Range: €1,200.00 / month Job LocationLISBON",
+   "url": "https://www.pgcareers.com/eu/en/job/R000164042/Brand-Management-Internship",
+   "firma": "Procter & Gamble Portugal"
   },
   {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
-   "titel": "Coordenação Operações (M/F)",
-   "ort": "Coordenação Operações (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394086ENGLOBALEXTERNAL/Coordena%C3%A7%C3%A3o-Opera%C3%A7%C3%B5es-M-F",
-   "firma": "DHL Portugal"
-  },
-  {
-   "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
-   "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
-   "firma": "DHL Portugal"
-  },
-  {
-   "titel": "Seixal compra antigo edifício para criar polo tecnológico em CorroiosLer mais",
-   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Aqua Splash: como trazer a cor do ano de 2027 para dentro de casa Ler mais Quanto tem",
-   "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79385-seixal-compra-antigo-edificio-para-criar-polo-tecnologico-em-corroios",
-   "firma": "idealista"
+   "titel": "Sales Representative",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
+   "firma": "Novartis Portugal"
   }
  ]
 }

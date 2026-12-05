@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-04T05:41Z",
-  "datum": "2026-12-04",
+  "stand": "2026-12-05T12:24Z",
+  "datum": "2026-12-05",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 20,
+  "ok": 148,
+  "leer": 22,
   "fehler": 7,
-  "stellen_lissabon": 830,
+  "stellen_lissabon": 834,
   "kandidaten": 208,
-  "neu": 12,
-  "weg": 0
+  "neu": 4,
+  "weg": 20
  },
  "stellen": [
   {
@@ -35,6 +35,12 @@
    "titel": "Business Operations Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/7d183cf9-96bc-4226-9868-1246ca2a8246",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Business Operations Intern - (Italian Speaker)",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/64081bc8-8d6b-4e16-98bb-c7463e9f6758",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -401,6 +407,12 @@
    "titel": "Fraud Analyst",
    "ort": "United Kingdom / Denmark / Germany / Portugal / Sweden / Spain",
    "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Digital Onboarding Associate - Lisbon / Madrid",
+   "ort": "Lisbon / Madrid",
+   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
    "firma": "Pleo"
   },
   {
@@ -927,7 +939,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Engineering Manager - Risk Experience Portugal View Job Advanced Product Manager - Digital Trust Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Bus",
+   "ort": "Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Po",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -974,12 +986,6 @@
    "firma": "Bosch Portugal"
   },
   {
-   "titel": "Procurement Specialist",
-   "ort": "Procurement Specialist Lisboa, Portugal Posted on: 03/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/575?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "Corporate Sustainability and Inclusion Trainee",
    "ort": "Corporate Sustainability and Inclusion Trainee Lisboa, Portugal Posted on: 02/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
@@ -1007,6 +1013,12 @@
    "titel": "M&A Analyst",
    "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "Financial Due Diligence Analyst",
+   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1058,20 +1070,14 @@
    "firma": "Sixt"
   },
   {
-   "titel": "Engagement Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
-   "url": "https://careers.astrazeneca.com/job/portugal/engagement-analyst/7684/103737663328",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
    "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transfor",
    "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Franchise Lead - Amyloidosi",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transfor",
    "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
@@ -1094,6 +1100,12 @@
    "firma": "Amgen Capability Center Portugal"
   },
   {
+   "titel": "Brand Management Internship",
+   "ort": "Brand Management Internship Location PACO DE ARCOS, LISBON, Portugal Category Brand Management/Marketing Job Id R000164042 Job Type Full time Internships Starting Pay / Salary Range: €1,200.00 / month Job LocationLISBON",
+   "url": "https://www.pgcareers.com/eu/en/job/R000164042/Brand-Management-Internship",
+   "firma": "Procter & Gamble Portugal"
+  },
+  {
    "titel": "Contacts",
    "ort": "Headquarters - EDP S.A. Avenida 24 de julho, 12 1249-300 Lisboa PORTUGAL Contacts Follow EDP",
    "url": "https://edp.com/node/104461/",
@@ -1106,15 +1118,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1146,6 +1158,12 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
+  },
+  {
+   "titel": "Sales Representative",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
+   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",
@@ -1224,24 +1242,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Seixal compra antigo edifício para criar polo tecnológico em CorroiosLer mais",
-   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Aqua Splash: como trazer a cor do ano de 2027 para dentro de casa Ler mais Quanto tem",
-   "url": "https://www.idealista.pt/news/imobiliario/habitacao/2026/12/03/79385-seixal-compra-antigo-edificio-para-criar-polo-tecnologico-em-corroios",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Casas à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Apartamentos e casas de luxo à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/luxury-homes-portugal",
-   "firma": "idealista"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
