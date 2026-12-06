@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-05T13:56Z",
-  "datum": "2026-12-05",
+  "stand": "2026-12-06T12:22Z",
+  "datum": "2026-12-06",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 838,
+  "stellen_lissabon": 840,
   "kandidaten": 208,
-  "neu": 5,
-  "weg": 0
+  "neu": 0,
+  "weg": 13
  },
  "stellen": [
   {
@@ -932,8 +932,14 @@
    "firma": "proSapient"
   },
   {
+   "titel": "Sales Analyst, Merchant Solutions, Europe",
+   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
+   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
+   "firma": "Mastercard"
+  },
+  {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Engineering Manager - Risk Experience Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner London,",
+   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business Partner Netherlands View Job Instructional Designer Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -977,12 +983,6 @@
    "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -1118,15 +1118,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1161,7 +1161,7 @@
   },
   {
    "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026 BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
   },

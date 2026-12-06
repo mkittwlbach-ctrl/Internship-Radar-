@@ -1,47 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-05T13:56Z",
-  "datum": "2026-12-05",
+  "stand": "2026-12-06T12:22Z",
+  "datum": "2026-12-06",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 838,
+  "stellen_lissabon": 840,
   "kandidaten": 208,
-  "neu": 5,
-  "weg": 0
+  "neu": 0,
+  "weg": 13
  },
- "stellen": [
-  {
-   "titel": "Business Operations Intern - (Italian Speaker)",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/64081bc8-8d6b-4e16-98bb-c7463e9f6758",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Financial Due Diligence Analyst",
-   "ort": "Financial Due Diligence Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/368?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Brand Management Internship",
-   "ort": "Brand Management Internship Location PACO DE ARCOS, LISBON, Portugal Category Brand Management/Marketing Job Id R000164042 Job Type Full time Internships Starting Pay / Salary Range: €1,200.00 / month Job LocationLISBON",
-   "url": "https://www.pgcareers.com/eu/en/job/R000164042/Brand-Management-Internship",
-   "firma": "Procter & Gamble Portugal"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  }
- ]
+ "stellen": []
 }
