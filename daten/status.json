@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-06T12:22Z",
+  "stand": "2026-12-06T14:03Z",
   "datum": "2026-12-06",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 13
+  "stellen_lissabon": 843,
+  "kandidaten": 209,
+  "neu": 1,
+  "weg": 0
  },
  "firmen": [
   {
@@ -367,7 +367,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 9,
    "fehler": ""
   },
   {

@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-06T12:22Z",
+  "stand": "2026-12-06T14:03Z",
   "datum": "2026-12-06",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 13
+  "stellen_lissabon": 843,
+  "kandidaten": 209,
+  "neu": 1,
+  "weg": 0
  },
  "stellen": [
   {
@@ -939,7 +939,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Head of GTM OS & Regional Business Partner Netherlands View Job Instructional Designer Portugal",
+   "ort": "Advanced Product Manager - Digital Trust Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -983,6 +983,12 @@
    "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
   },
   {

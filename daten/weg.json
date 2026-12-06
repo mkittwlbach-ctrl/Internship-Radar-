@@ -1,108 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-06T12:22Z",
+  "stand": "2026-12-06T14:03Z",
   "datum": "2026-12-06",
   "fertig": true,
   "firmen": 177,
   "ok": 148,
   "leer": 21,
   "fehler": 8,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 13
+  "stellen_lissabon": 843,
+  "kandidaten": 209,
+  "neu": 1,
+  "weg": 0
  },
- "stellen": [
-  {
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Global-Support-L2_R1808",
-   "erst": "2026-11-26",
-   "firma": "OutSystems",
-   "titel": "Global Support L2",
-   "zuletzt": "2026-12-04"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/539123-en_GB+sap_btp",
-   "erst": "2026-12-04",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Senior RTL Engineer Lisboa - Expo, Fundão, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://jobs.organon.com/us/en/job/R543757/Senior-Human-Resources-Specialist",
-   "erst": "2026-12-05",
-   "firma": "Organon",
-   "titel": "Senior Human Resources Specialist",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567214-en_GB+sap_btp",
-   "erst": "2026-12-05",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "E2E Tester (IMS / PaCO / SDM) Lisboa - Colombo, Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/528664-en_GB+sap_btp",
-   "erst": "2026-12-05",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Test Manager Lisboa - Expo, Lisboa - Colombo, Évora, Fundão, VNG - Lake Towers + 1 Quality Engineering & Testing Permanent Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
-   "erst": "2026-12-05",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Packet Core Technical Project Manager Lisboa - Colombo, Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567157-en_US+sap_btp",
-   "erst": "2026-12-05",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Packet Core Integration Engineer (CMM) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://careers.mastercard.com/us/en/job/R-293920/Director-Fraud-Attack-Response-Insights-AP-EUR-EEMEA",
-   "erst": "2026-12-05",
-   "firma": "Mastercard",
-   "titel": "Director, Fraud Attack Response & Insights AP, EUR, EEMEA",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF171211S-dutch-market-remote-car-repair-assistance",
-   "erst": "2026-12-05",
-   "firma": "Bosch Portugal",
-   "titel": "Dutch Market | Remote Car Repair Assistance",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF301947E-global-portfolio-manager-learning-development-f-m-div",
-   "erst": "2026-12-05",
-   "firma": "Bosch Portugal",
-   "titel": "Global Portfolio Manager – Learning & Development (f/m/div.)",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "erst": "2026-12-05",
-   "firma": "Bosch Portugal",
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://careers.unilever.com/en/portugal#content",
-   "erst": "2026-12-05",
-   "firma": "Unilever Portugal",
-   "titel": "Skip to main content",
-   "zuletzt": "2026-12-05"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/594889-en_GB+sap_btp",
-   "erst": "2026-12-05",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Analog IC Engineer - Semiconductors Fundão, Lisboa - Expo, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-05"
-  }
- ]
+ "stellen": []
 }
