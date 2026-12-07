@@ -1,38 +1,24 @@
 {
  "meta": {
-  "stand": "2026-12-06T14:03Z",
-  "datum": "2026-12-06",
+  "stand": "2026-12-07T13:59Z",
+  "datum": "2026-12-07",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 843,
-  "kandidaten": 209,
-  "neu": 1,
-  "weg": 0
+  "ok": 150,
+  "leer": 22,
+  "fehler": 5,
+  "stellen_lissabon": 834,
+  "kandidaten": 207,
+  "neu": 2,
+  "weg": 17
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -63,18 +49,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
+   "name": "Airbus",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Atlys",
@@ -126,6 +105,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -154,13 +140,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -175,11 +154,11 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Pfizer Portugal",
+   "name": "OutSystems",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
@@ -201,6 +180,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -259,6 +245,13 @@
    "fehler": ""
   },
   {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -269,7 +262,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -283,7 +276,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -367,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -514,7 +507,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 143,
+   "treffer": 142,
    "fehler": ""
   },
   {
@@ -563,7 +556,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 27,
+   "treffer": 26,
    "fehler": ""
   },
   {
@@ -777,6 +770,13 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -875,13 +875,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 27,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -893,6 +886,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 5,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -920,7 +920,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 18,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {

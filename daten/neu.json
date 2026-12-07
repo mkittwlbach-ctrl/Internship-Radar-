@@ -1,23 +1,29 @@
 {
  "meta": {
-  "stand": "2026-12-06T14:03Z",
-  "datum": "2026-12-06",
+  "stand": "2026-12-07T13:59Z",
+  "datum": "2026-12-07",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 843,
-  "kandidaten": 209,
-  "neu": 1,
-  "weg": 0
+  "ok": 150,
+  "leer": 22,
+  "fehler": 5,
+  "stellen_lissabon": 834,
+  "kandidaten": 207,
+  "neu": 2,
+  "weg": 17
  },
  "stellen": [
   {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "Revenue Analyst (CX)",
+   "ort": "Lisbon / Madrid",
+   "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Payments Operation Analyst",
+   "ort": "Lisbon",
+   "url": "https://jobs.ashbyhq.com/pleo/af0ae0e8-068e-454f-9164-785425696764",
+   "firma": "Pleo"
   }
  ]
 }
