@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-07T13:59Z",
+  "stand": "2026-12-07T16:30Z",
   "datum": "2026-12-07",
   "fertig": true,
   "firmen": 177,
   "ok": 150,
-  "leer": 22,
-  "fehler": 5,
-  "stellen_lissabon": 834,
-  "kandidaten": 207,
-  "neu": 2,
-  "weg": 17
+  "leer": 21,
+  "fehler": 6,
+  "stellen_lissabon": 837,
+  "kandidaten": 208,
+  "neu": 3,
+  "weg": 0
  },
  "firmen": [
   {
@@ -19,6 +19,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -42,11 +49,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Revolut",
+   "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Airbus",
@@ -54,6 +61,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -103,13 +117,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
   },
   {
    "name": "Finastra",
@@ -182,13 +189,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
-  },
-  {
    "name": "Zeoos",
    "methode": "browser",
    "status": "leer",
@@ -245,13 +245,6 @@
    "fehler": ""
   },
   {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -262,7 +255,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -360,7 +353,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -956,6 +949,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
    "fehler": ""
   },
   {

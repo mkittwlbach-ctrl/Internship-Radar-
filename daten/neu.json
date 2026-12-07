@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-07T13:59Z",
+  "stand": "2026-12-07T16:30Z",
   "datum": "2026-12-07",
   "fertig": true,
   "firmen": 177,
   "ok": 150,
-  "leer": 22,
-  "fehler": 5,
-  "stellen_lissabon": 834,
-  "kandidaten": 207,
-  "neu": 2,
-  "weg": 17
+  "leer": 21,
+  "fehler": 6,
+  "stellen_lissabon": 837,
+  "kandidaten": 208,
+  "neu": 3,
+  "weg": 0
  },
  "stellen": [
   {
@@ -24,6 +24,12 @@
    "ort": "Lisbon",
    "url": "https://jobs.ashbyhq.com/pleo/af0ae0e8-068e-454f-9164-785425696764",
    "firma": "Pleo"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
   }
  ]
 }
