@@ -1,18 +1,25 @@
 {
  "meta": {
-  "stand": "2026-12-07T16:30Z",
-  "datum": "2026-12-07",
+  "stand": "2026-12-08T14:47Z",
+  "datum": "2026-12-08",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 21,
-  "fehler": 6,
-  "stellen_lissabon": 837,
-  "kandidaten": 208,
-  "neu": 3,
-  "weg": 0
+  "ok": 151,
+  "leer": 18,
+  "fehler": 8,
+  "stellen_lissabon": 841,
+  "kandidaten": 209,
+  "neu": 4,
+  "weg": 21
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -49,18 +56,18 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
    "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Alvarez & Marsal Portugal",
@@ -161,13 +168,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
-  },
-  {
    "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
@@ -196,17 +196,10 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
-   "treffer": 27,
+   "treffer": 26,
    "fehler": ""
   },
   {
@@ -290,7 +283,7 @@
    "name": "BAT Portugal (British American Tobacco)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -353,14 +346,14 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 2,
    "fehler": ""
   },
   {
    "name": "Bounce",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -500,7 +493,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 142,
+   "treffer": 141,
    "fehler": ""
   },
   {
@@ -549,7 +542,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 26,
+   "treffer": 27,
    "fehler": ""
   },
   {
@@ -731,7 +724,7 @@
    "name": "Kearney",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -773,7 +766,7 @@
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -787,7 +780,7 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -868,6 +861,13 @@
    "fehler": ""
   },
   {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 24,
+   "fehler": ""
+  },
+  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -913,7 +913,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 21,
+   "treffer": 20,
    "fehler": ""
   },
   {
@@ -949,13 +949,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1081,7 +1074,7 @@
    "name": "Tekever",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1236,6 +1229,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 9,
+   "fehler": ""
+  },
+  {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
    "fehler": ""
   },
   {

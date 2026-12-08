@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-07T16:30Z",
-  "datum": "2026-12-07",
+  "stand": "2026-12-08T14:47Z",
+  "datum": "2026-12-08",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 21,
-  "fehler": 6,
-  "stellen_lissabon": 837,
-  "kandidaten": 208,
-  "neu": 3,
-  "weg": 0
+  "ok": 151,
+  "leer": 18,
+  "fehler": 8,
+  "stellen_lissabon": 841,
+  "kandidaten": 209,
+  "neu": 4,
+  "weg": 21
  },
  "stellen": [
   {
@@ -23,6 +23,12 @@
    "titel": "Market Launcher, Sales Internship",
    "ort": "Lisbon",
    "url": "https://jobs.ashbyhq.com/Bounce/3c4b35de-98aa-4012-8bb9-d3e6c4106af2",
+   "firma": "Bounce"
+  },
+  {
+   "titel": "Enterprise Account Manager",
+   "ort": "Portugal",
+   "url": "https://jobs.ashbyhq.com/Bounce/ec50bc2e-d0ea-4444-a2ae-83b2796306ce",
    "firma": "Bounce"
   },
   {
@@ -65,6 +71,12 @@
    "titel": "People Process Automation Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Production Excellence Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -416,12 +428,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Account Manager II (German Speaking)",
-   "ort": "Berlin / Lisbon",
-   "url": "https://jobs.ashbyhq.com/pleo/3501c4b5-c2d0-43cf-ad22-99a4c46d75ae",
-   "firma": "Pleo"
-  },
-  {
    "titel": "GTM Enablement Associate",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6",
@@ -497,12 +503,6 @@
    "titel": "Digital Impulse | Data Governance Analyst",
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000153716059",
-   "firma": "Devoteam Portugal"
-  },
-  {
-   "titel": "Nearshore Sector | Atlassian Consultant",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000149390289",
    "firma": "Devoteam Portugal"
   },
   {
@@ -938,14 +938,8 @@
    "firma": "proSapient"
   },
   {
-   "titel": "Sales Analyst, Merchant Solutions, Europe",
-   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
-   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Softw",
+   "ort": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -984,12 +978,6 @@
    "ort": "In Lisbon, our product and engineering teams are building the future of payments. It’s where innovation meets collaboration, all against the backdrop of stunning ocean views 🌊 and plenty of sunshine ☀️. Here, solving co",
    "url": "https://jobs.mollie.com/articles/from-rio-to-lisbon-and-back-to-mollie-alicia-zavalis-journey-of-courage-and-career-growth",
    "firma": "Mollie"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
   },
   {
    "titel": "Corporate Sustainability and Inclusion Trainee",
@@ -1034,12 +1022,6 @@
    "firma": "KPMG Portugal"
   },
   {
-   "titel": "Kearney Summer Associate 2027",
-   "ort": "Kearney Summer Associate 2027 Intern/Trainee Americas Atlanta, Bangkok, Boston, Chicago, Dallas, Dubai, Jakarta, Kuala Lumpur, Lisbon, Madrid, Mexico City, New York, San Francisco, Sao Paulo, Singapore, Tokyo, Toronto, W",
-   "url": "https://kearney.recsolu.com/jobs/WgAMJSQyGzVX_CtKOIvAGA?job_board_id=EPd41qlA4_03IncZMnWyRQ",
-   "firma": "Kearney"
-  },
-  {
    "titel": "Information Security Analyst - GRC",
    "ort": "Current Openings Information Security Analyst - GRC Lisbon, Portugal Workplace Experience Specialist - Lisbon Lisbon, Portugal",
    "url": "https://definedai.applytojob.com/apply/ehg6f87iAP/Information-Security-Analyst-GRC",
@@ -1058,8 +1040,14 @@
    "firma": "Solvay"
   },
   {
-   "titel": "Telesales Hunter - French Speaking",
-   "ort": "Sales View Telesales Hunter - French Speaking Full-time Lisbon, Portugal",
+   "titel": "B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
+   "ort": "Save job B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
+   "url": "https://careers.bat.com/en/job/lisbon/b2b-trade-marketing-intern/1045/47025293312",
+   "firma": "BAT Portugal (British American Tobacco)"
+  },
+  {
+   "titel": "Account Executive - French Speaking (m/f/d)",
+   "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
    "firma": "Sixt"
   },
@@ -1242,6 +1230,24 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Casas à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
+   "firma": "idealista"
+  },
+  {
+   "titel": "Apartamentos e casas de luxo à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/luxury-homes-portugal",
+   "firma": "idealista"
+  },
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

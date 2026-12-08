@@ -1,35 +1,41 @@
 {
  "meta": {
-  "stand": "2026-12-07T16:30Z",
-  "datum": "2026-12-07",
+  "stand": "2026-12-08T14:47Z",
+  "datum": "2026-12-08",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 21,
-  "fehler": 6,
-  "stellen_lissabon": 837,
-  "kandidaten": 208,
-  "neu": 3,
-  "weg": 0
+  "ok": 151,
+  "leer": 18,
+  "fehler": 8,
+  "stellen_lissabon": 841,
+  "kandidaten": 209,
+  "neu": 4,
+  "weg": 21
  },
  "stellen": [
   {
-   "titel": "Revenue Analyst (CX)",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
-   "firma": "Pleo"
+   "titel": "Enterprise Account Manager",
+   "ort": "Portugal",
+   "url": "https://jobs.ashbyhq.com/Bounce/ec50bc2e-d0ea-4444-a2ae-83b2796306ce",
+   "firma": "Bounce"
   },
   {
-   "titel": "Payments Operation Analyst",
-   "ort": "Lisbon",
-   "url": "https://jobs.ashbyhq.com/pleo/af0ae0e8-068e-454f-9164-785425696764",
-   "firma": "Pleo"
+   "titel": "Production Excellence Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
+   "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
+   "ort": "Save job B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
+   "url": "https://careers.bat.com/en/job/lisbon/b2b-trade-marketing-intern/1045/47025293312",
+   "firma": "BAT Portugal (British American Tobacco)"
+  },
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
   }
  ]
 }
