@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-09T17:11Z",
+  "stand": "2026-12-09T18:35Z",
   "datum": "2026-12-09",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 22,
-  "fehler": 6,
-  "stellen_lissabon": 834,
-  "kandidaten": 209,
+  "ok": 153,
+  "leer": 21,
+  "fehler": 3,
+  "stellen_lissabon": 841,
+  "kandidaten": 208,
   "neu": 7,
-  "weg": 32
+  "weg": 2
  },
  "stellen": [
   {
@@ -938,14 +938,8 @@
    "firma": "proSapient"
   },
   {
-   "titel": "Sales Analyst, Merchant Solutions, Europe",
-   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
-   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Advanced Product Manager - Digital Trust Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portu",
+   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Instructional Designer Portugal View Job Engineering Manager - Risk Experience Portugal View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -990,12 +984,6 @@
    "ort": "In Lisbon, our product and engineering teams are building the future of payments. It’s where innovation meets collaboration, all against the backdrop of stunning ocean views 🌊 and plenty of sunshine ☀️. Here, solving co",
    "url": "https://jobs.mollie.com/articles/from-rio-to-lisbon-and-back-to-mollie-alicia-zavalis-journey-of-courage-and-career-growth",
    "firma": "Mollie"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
   },
   {
    "titel": "Corporate Sustainability and Inclusion Trainee",
@@ -1058,15 +1046,15 @@
    "firma": "Sixt"
   },
   {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transfor",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
+   "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
+   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transfor",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
@@ -1110,12 +1098,6 @@
    "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
    "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
    "firma": "Henkel Portugal"
-  },
-  {
-   "titel": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
-   "ort": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
-   "url": "https://careers.danone.com/en-global/jobs/junior-legal-compliance-counsel-37059-en-us.html",
-   "firma": "Danone Portugal"
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
@@ -1242,6 +1224,18 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Casas à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
+   "firma": "idealista"
+  },
+  {
+   "titel": "Apartamentos e casas de luxo à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/luxury-homes-portugal",
+   "firma": "idealista"
   },
   {
    "titel": "Product Owner, Asset Management",

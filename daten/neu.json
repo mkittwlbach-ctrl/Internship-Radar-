@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-09T17:11Z",
+  "stand": "2026-12-09T18:35Z",
   "datum": "2026-12-09",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 22,
-  "fehler": 6,
-  "stellen_lissabon": 834,
-  "kandidaten": 209,
+  "ok": 153,
+  "leer": 21,
+  "fehler": 3,
+  "stellen_lissabon": 841,
+  "kandidaten": 208,
   "neu": 7,
-  "weg": 32
+  "weg": 2
  },
  "stellen": [
   {
@@ -44,16 +44,16 @@
    "firma": "Coverflex"
   },
   {
+   "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
+   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
+  },
+  {
    "titel": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
    "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
    "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
    "firma": "Henkel Portugal"
-  },
-  {
-   "titel": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
-   "ort": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
-   "url": "https://careers.danone.com/en-global/jobs/junior-legal-compliance-counsel-37059-en-us.html",
-   "firma": "Danone Portugal"
   }
  ]
 }
