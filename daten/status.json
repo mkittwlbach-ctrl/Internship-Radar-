@@ -1,25 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-08T16:06Z",
-  "datum": "2026-12-08",
+  "stand": "2026-12-09T17:11Z",
+  "datum": "2026-12-09",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 21,
-  "fehler": 7,
-  "stellen_lissabon": 837,
-  "kandidaten": 210,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 834,
+  "kandidaten": 209,
   "neu": 7,
-  "weg": 0
+  "weg": 32
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -49,7 +42,7 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Nestlé Portugal",
+   "name": "Revolut",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
@@ -61,6 +54,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Alvarez & Marsal Portugal",
@@ -147,14 +147,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
+   "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Mercadão",
+   "name": "Nestlé Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -297,7 +297,7 @@
    "name": "BAT Portugal (British American Tobacco)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -360,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -381,7 +381,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -437,7 +437,7 @@
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -472,7 +472,7 @@
    "name": "Danone Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -507,7 +507,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 141,
+   "treffer": 136,
    "fehler": ""
   },
   {
@@ -542,7 +542,7 @@
    "name": "Ebury",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -556,7 +556,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 27,
+   "treffer": 28,
    "fehler": ""
   },
   {
@@ -591,7 +591,7 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 11,
    "fehler": ""
   },
   {
@@ -668,7 +668,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 15,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -682,7 +682,7 @@
    "name": "Henkel Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -770,6 +770,13 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -787,7 +794,7 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -952,13 +959,6 @@
    "fehler": ""
   },
   {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
-   "fehler": ""
-  },
-  {
    "name": "Riskified",
    "methode": "browser",
    "status": "ok",
@@ -1039,7 +1039,7 @@
    "name": "Sixt",
    "methode": "browser",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 19,
    "fehler": ""
   },
   {
@@ -1151,7 +1151,7 @@
    "name": "Valtech Portugal",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -1165,7 +1165,7 @@
    "name": "Vodafone Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 3,
    "fehler": ""
   },
   {

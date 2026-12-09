@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-08T16:06Z",
-  "datum": "2026-12-08",
+  "stand": "2026-12-09T17:11Z",
+  "datum": "2026-12-09",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 21,
-  "fehler": 7,
-  "stellen_lissabon": 837,
-  "kandidaten": 210,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 834,
+  "kandidaten": 209,
   "neu": 7,
-  "weg": 0
+  "weg": 32
  },
  "stellen": [
   {
@@ -44,9 +44,9 @@
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "E-commerce Website Operations Intern",
+   "titel": "Global Quality Intern (Supplier & Customer Quality)",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/214d2360-7f3a-4f06-8f8a-716666ab6fb9",
+   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -59,12 +59,6 @@
    "titel": "Marketing Intern - (Dutch speaker)",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/6e97077b-ef37-4966-bfc5-f6636b4e9714",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Order Management Intern (Transport Operations)",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/b0296cd2-0d30-48af-9426-a6c3f61ab42b",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -308,6 +302,12 @@
    "firma": "Greenvolt"
   },
   {
+   "titel": "Financial Planning & Control Associate",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/6AE9766FD9",
+   "firma": "Greenvolt"
+  },
+  {
    "titel": "Internal Communication & Design Trainee",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/2213EC7B8C",
@@ -323,6 +323,12 @@
    "titel": "Operational Asset Data & Reporting Analyst",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/B8977AD215",
+   "firma": "Greenvolt"
+  },
+  {
+   "titel": "Procurement Analyst",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/E328463006",
    "firma": "Greenvolt"
   },
   {
@@ -452,6 +458,12 @@
    "firma": "Pleo"
   },
   {
+   "titel": "Procurement Trainee",
+   "ort": "Lisboa Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000166215689",
+   "firma": "Devoteam Portugal"
+  },
+  {
    "titel": "Devoteam Cyber Trust  | Junior Cloud SecOps | Sustainable Construction Sector",
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000163722149",
@@ -515,18 +527,6 @@
    "titel": "Marketing Intern Internship",
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000143344779",
-   "firma": "Devoteam Portugal"
-  },
-  {
-   "titel": "Digital Impulse | FinOps Transformation Consultant",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000136032834",
-   "firma": "Devoteam Portugal"
-  },
-  {
-   "titel": "Digital Impulse | AI Transformation Consultant",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000128443169",
    "firma": "Devoteam Portugal"
   },
   {
@@ -945,9 +945,15 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Advanced",
+   "ort": "Advanced Product Manager - Digital Trust Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portu",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
+  },
+  {
+   "titel": "Business Development Representative (BDR)",
+   "ort": "Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote",
+   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
+   "firma": "Coverflex"
   },
   {
    "titel": "Partnerships",
@@ -989,12 +995,6 @@
    "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -1046,33 +1046,15 @@
    "firma": "Defined.ai"
   },
   {
-   "titel": "Digital Technologies Controller Trainee (F/M/X)",
-   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
-   "url": "https://careers.solvay.com/job/Portugal-Lisbon-Digital-Technologies-Controller-Trainee-%28FMX%29/1377177557/",
-   "firma": "Solvay"
-  },
-  {
    "titel": "Communication Trainee (F/M/X)",
-   "ort": "Digital Technologies Controller Trainee (F/M/X) Portugal - Lisbon, PT Finance Internship Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship Communication Trainee (F/M/X)",
+   "ort": "Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship RPA Developer Trainee (H/M/X) Portugal - Lisbon, PT Information Technology Internship Communication Trainee (F/M/X) Por",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
    "firma": "Solvay"
-  },
-  {
-   "titel": "B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
-   "ort": "Save job B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
-   "url": "https://careers.bat.com/en/job/lisbon/b2b-trade-marketing-intern/1045/47025293312",
-   "firma": "BAT Portugal (British American Tobacco)"
   },
   {
    "titel": "Account Executive - French Speaking (m/f/d)",
    "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
-   "firma": "Sixt"
-  },
-  {
-   "titel": "Specialist Partner Business for Franchise Markets (m/f/d)",
-   "ort": "Branches & Operations View Specialist Partner Business for Franchise Markets (m/f/d) Full-time Lisbon, Portugal",
-   "url": "https://www.sixt.jobs/pt/jobs/5295cf08-2ef1-4dd3-952f-bcae4fc030ef",
    "firma": "Sixt"
   },
   {
@@ -1124,14 +1106,26 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
+   "titel": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
+   "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
+   "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
+   "firma": "Henkel Portugal"
+  },
+  {
+   "titel": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
+   "ort": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
+   "url": "https://careers.danone.com/en-global/jobs/junior-legal-compliance-counsel-37059-en-us.html",
+   "firma": "Danone Portugal"
+  },
+  {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "ort": "Senior IT Transformation Expert - Architecture (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence &",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026",
+   "ort": "Senior IT Transformation Expert - Architecture (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence &",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },

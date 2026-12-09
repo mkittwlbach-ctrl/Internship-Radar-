@@ -1,59 +1,59 @@
 {
  "meta": {
-  "stand": "2026-12-08T16:06Z",
-  "datum": "2026-12-08",
+  "stand": "2026-12-09T17:11Z",
+  "datum": "2026-12-09",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 21,
-  "fehler": 7,
-  "stellen_lissabon": 837,
-  "kandidaten": 210,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 834,
+  "kandidaten": 209,
   "neu": 7,
-  "weg": 0
+  "weg": 32
  },
  "stellen": [
   {
-   "titel": "Enterprise Account Manager",
-   "ort": "Portugal",
-   "url": "https://jobs.ashbyhq.com/Bounce/ec50bc2e-d0ea-4444-a2ae-83b2796306ce",
-   "firma": "Bounce"
-  },
-  {
-   "titel": "Production Excellence Intern",
+   "titel": "Global Quality Intern (Supplier & Customer Quality)",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
+   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Sales Analyst, Merchant Solutions, Europe",
-   "ort": "Sales Analyst, Merchant Solutions, Europe Location Portugal, P-1269-046 Category Sales Job Type Full time Job Id R-290930 We are looking for a Sales Analyst to support the growth of Mastercard's Merchant Solutions across",
-   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
-   "firma": "Mastercard"
+   "titel": "Financial Planning & Control Associate",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/6AE9766FD9",
+   "firma": "Greenvolt"
   },
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "Procurement Analyst",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/E328463006",
+   "firma": "Greenvolt"
   },
   {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "Procurement Trainee",
+   "ort": "Lisboa Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000166215689",
+   "firma": "Devoteam Portugal"
   },
   {
-   "titel": "B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
-   "ort": "Save job B2B / Trade Marketing Intern Location: Lisbon, Lisbon District",
-   "url": "https://careers.bat.com/en/job/lisbon/b2b-trade-marketing-intern/1045/47025293312",
-   "firma": "BAT Portugal (British American Tobacco)"
+   "titel": "Business Development Representative (BDR)",
+   "ort": "Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote",
+   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
+   "firma": "Coverflex"
   },
   {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
+   "titel": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
+   "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
+   "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
+   "firma": "Henkel Portugal"
+  },
+  {
+   "titel": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
+   "ort": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
+   "url": "https://careers.danone.com/en-global/jobs/junior-legal-compliance-counsel-37059-en-us.html",
+   "firma": "Danone Portugal"
   }
  ]
 }
