@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-10T18:45Z",
+  "stand": "2026-12-10T20:25Z",
   "datum": "2026-12-10",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 24,
-  "fehler": 4,
-  "stellen_lissabon": 850,
-  "kandidaten": 210,
-  "neu": 7,
-  "weg": 30
+  "ok": 153,
+  "leer": 18,
+  "fehler": 6,
+  "stellen_lissabon": 861,
+  "kandidaten": 213,
+  "neu": 9,
+  "weg": 0
  },
  "stellen": [
   {
@@ -38,6 +38,12 @@
    "firma": "Natixis in Portugal"
   },
   {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "Audit Assistant Associate - February 2027",
    "ort": "Audit Assistant Associate - February 2027 Matosinhos, Portugal Posted on: 10/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/522?c=pwcportugal",
@@ -54,6 +60,12 @@
    "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
+  },
+  {
+   "titel": "Herdade Cabo Espichel (com cerca de 440 hectares) está à vendaLer mais",
+   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Novo espaço \"híbrido e não convencional\" junta design e arte em Lisboa Ler mais Obras",
+   "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/10/79475-herdade-cabo-espichel-com-cerca-de-440-hectares-esta-a-venda",
+   "firma": "idealista"
   }
  ]
 }
