@@ -1,31 +1,227 @@
 {
  "meta": {
-  "stand": "2026-12-09T18:35Z",
-  "datum": "2026-12-09",
+  "stand": "2026-12-10T18:45Z",
+  "datum": "2026-12-10",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 21,
-  "fehler": 3,
-  "stellen_lissabon": 841,
-  "kandidaten": 208,
+  "ok": 149,
+  "leer": 24,
+  "fehler": 4,
+  "stellen_lissabon": 850,
+  "kandidaten": 210,
   "neu": 7,
-  "weg": 2
+  "weg": 30
  },
  "stellen": [
   {
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Senior-OutSystems-Developer_R1650",
+   "url": "https://jobs.ashbyhq.com/Bounce/5b35d9a7-4da5-4f41-88ac-916a7c6021bc",
    "erst": "2026-11-26",
-   "firma": "OutSystems",
-   "titel": "Senior OutSystems Developer",
-   "zuletzt": "2026-12-08"
+   "firma": "Bounce",
+   "titel": "Senior Product Manager, Demand Growth",
+   "zuletzt": "2026-12-09"
   },
   {
-   "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/",
+   "url": "https://jobs.eu.lever.co/efficioconsulting/52a4cb7c-3f4a-4f13-a7b5-4b9e682d328e",
+   "erst": "2026-11-26",
+   "firma": "Efficio Consulting",
+   "titel": "Data & AI Consultant",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://jobs.eu.lever.co/efficioconsulting/b42b1578-ecda-42c7-aaf2-91f33f7a8096",
+   "erst": "2026-11-26",
+   "firma": "Efficio Consulting",
+   "titel": "Data Analytics Consultant",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/609?c=pwcportugal",
+   "erst": "2026-11-26",
+   "firma": "PwC Portugal",
+   "titel": "Junior Backend .NET Engineer",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV363539ENGLOBALEXTERNAL/Telesales-Executive-DHL-Express-Portugal",
+   "erst": "2026-11-26",
+   "firma": "DHL Portugal",
+   "titel": "Telesales Executive - DHL Express Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-amyloidosis/7684/103827106784",
+   "erst": "2026-11-27",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Franchise Lead - Amyloidosis , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-cardiorenal/7684/103827106768",
+   "erst": "2026-11-27",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Franchise Lead - Cardiorenal , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/franchise-lead-severe-asthma/7684/103820749680",
+   "erst": "2026-11-27",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Franchise Lead - Severe Asthma , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/director-enterprise-learning-and-capability-transformation/7684/103994375648",
+   "erst": "2026-11-30",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Director, Enterprise Learning and Capability Transformation , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-293834/Senior-Specialist-Fraud-Attack-Response-Insights-Europe",
+   "erst": "2026-12-03",
+   "firma": "Mastercard",
+   "titel": "Senior Specialist, Fraud Attack Response & Insights - Europe",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
+   "erst": "2026-12-04",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "erst": "2026-12-04",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-293921/Lead-Data-Scientist-NBM-Program-Performance",
+   "erst": "2026-12-05",
+   "firma": "Mastercard",
+   "titel": "Lead Data Scientist, NBM Program Performance",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-295154/Director-Security-Research-Investigations-Expert",
+   "erst": "2026-12-05",
+   "firma": "Mastercard",
+   "titel": "Director Security Research & Investigations Expert",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-295153/Manager-Security-Evaluation-Expert",
+   "erst": "2026-12-05",
+   "firma": "Mastercard",
+   "titel": "Manager Security Evaluation Expert",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.astrazeneca.com/job/portugal/medical-healthcare-transformation-manager-respiratory-care/7684/104173502640",
+   "erst": "2026-12-05",
+   "firma": "AstraZeneca (Global Hub Lisbon)",
+   "titel": "Medical HealthCare Transformation Manager - Respiratory Care , Portugal",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.unilever.com/en/portugal#content",
    "erst": "2026-12-07",
-   "firma": "Revolut",
-   "titel": "Graduate Programme 2027: Software Engineer (Android) Office: Barcelona · Dubai · Krakow · Lisbon · London · Madrid Remote: Poland · Porto · Portugal · Spain · UAE · UK",
-   "zuletzt": "2026-12-08"
+   "firma": "Unilever Portugal",
+   "titel": "Skip to main content",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-290930/Sales-Analyst-Merchant-Solutions-Europe",
+   "erst": "2026-12-08",
+   "firma": "Mastercard",
+   "titel": "Sales Analyst, Merchant Solutions, Europe",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.danone.com/en-global/jobs/junior-legal-compliance-counsel-37059-en-us.html",
+   "erst": "2026-12-09",
+   "firma": "Danone Portugal",
+   "titel": "Legal, Compliance & Regulatory Affairs Junior Legal & Compliance Counsel Portugal Lisbon Hybrid",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Senior-IT-Transformation-Expert-Architecture-%28mfd%29-for-Vantage-Towers/1464752333/",
+   "erst": "2026-12-09",
+   "firma": "Vodafone Portugal",
+   "titel": "Senior IT Transformation Expert - Architecture (m/f/d) for Vantage Towers",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Packet Core Technical Project Manager Évora, Lisboa - Colombo, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/399068-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Core Network Customer Technical Project Manager - IMS/VoLTE Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/396902-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Engineer AWS Évora, VNG - Lake Towers, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "IpTel - Technical Project Manager Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/576467-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Data Modeller Évora, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/530829-en_US+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data & AI Senior Engineer VNG - Lake Towers, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/613251-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Site Engineering Manager Évora, Fundão, Lisboa - Colombo, Lisboa - Expo, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/73d983a0-432a-4029-9a52-8abb6584f249",
+   "erst": "2026-12-09",
+   "firma": "Pleo",
+   "titel": "Pricing Specialist",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-293920/Director-Fraud-Attack-Response-Insights-AP-EUR-EEMEA",
+   "erst": "2026-12-09",
+   "firma": "Mastercard",
+   "titel": "Director, Fraud Attack Response & Insights AP, EUR, EEMEA",
+   "zuletzt": "2026-12-09"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/528537-en_GB+sap_btp",
+   "erst": "2026-12-09",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Test Automation Engineer Évora, VNG - Cais Gaia, VNG - Lake Towers, Fundão, Lisboa - Colombo + 1 Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-12-09"
   }
  ]
 }

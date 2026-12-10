@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-09T18:35Z",
-  "datum": "2026-12-09",
+  "stand": "2026-12-10T18:45Z",
+  "datum": "2026-12-10",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 21,
-  "fehler": 3,
-  "stellen_lissabon": 841,
-  "kandidaten": 208,
+  "ok": 149,
+  "leer": 24,
+  "fehler": 4,
+  "stellen_lissabon": 850,
+  "kandidaten": 210,
   "neu": 7,
-  "weg": 2
+  "weg": 30
  },
  "firmen": [
   {
@@ -19,6 +19,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -40,6 +47,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -91,13 +105,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
-  },
-  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -147,6 +154,20 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
@@ -176,6 +197,13 @@
   },
   {
    "name": "Zeoos",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -224,13 +252,6 @@
    "fehler": ""
   },
   {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -255,7 +276,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 9,
    "fehler": ""
   },
   {
@@ -339,14 +360,14 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 8,
    "fehler": ""
   },
   {
    "name": "Bounce",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -360,7 +381,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -416,7 +437,7 @@
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -472,7 +493,7 @@
    "name": "Defined.ai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -528,14 +549,14 @@
    "name": "Efficio Consulting",
    "methode": "lever",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 6,
    "fehler": ""
   },
   {
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 28,
+   "treffer": 30,
    "fehler": ""
   },
   {
@@ -563,14 +584,14 @@
    "name": "Farfetch",
    "methode": "lever",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 3,
    "fehler": ""
   },
   {
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -647,7 +668,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 14,
    "fehler": ""
   },
   {
@@ -773,14 +794,14 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 2,
    "fehler": ""
   },
   {
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -815,7 +836,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 29,
+   "treffer": 34,
    "fehler": ""
   },
   {
@@ -854,13 +875,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 21,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -872,13 +886,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 5,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {
@@ -906,7 +913,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 21,
+   "treffer": 22,
    "fehler": ""
   },
   {
@@ -948,7 +955,7 @@
    "name": "Revolut",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -990,7 +997,7 @@
    "name": "Salsify",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -1102,7 +1109,7 @@
    "name": "Too Good To Go",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1116,14 +1123,14 @@
    "name": "Unbabel",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 14,
+   "treffer": 15,
    "fehler": ""
   },
   {
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1144,7 +1151,7 @@
    "name": "Valtech Portugal",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -1158,7 +1165,7 @@
    "name": "Vodafone Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -1229,13 +1236,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 9,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {

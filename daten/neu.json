@@ -1,59 +1,59 @@
 {
  "meta": {
-  "stand": "2026-12-09T18:35Z",
-  "datum": "2026-12-09",
+  "stand": "2026-12-10T18:45Z",
+  "datum": "2026-12-10",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 21,
-  "fehler": 3,
-  "stellen_lissabon": 841,
-  "kandidaten": 208,
+  "ok": 149,
+  "leer": 24,
+  "fehler": 4,
+  "stellen_lissabon": 850,
+  "kandidaten": 210,
   "neu": 7,
-  "weg": 2
+  "weg": 30
  },
  "stellen": [
   {
-   "titel": "Global Quality Intern (Supplier & Customer Quality)",
+   "titel": "Operations Account Manager",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
+   "url": "https://jobs.lever.co/emma-sleep/771f6635-446e-4a8e-b523-b73ffcb8a308",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Financial Planning & Control Associate",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/6AE9766FD9",
-   "firma": "Greenvolt"
+   "titel": "International Accounting Manager | Lisbon",
+   "ort": "Lisbon, Lisboa, Portugal Lisbon Portugal",
+   "url": "https://transperfect.com/o/international-accounting-manager-lisbon",
+   "firma": "Unbabel"
   },
   {
-   "titel": "Procurement Analyst",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/E328463006",
-   "firma": "Greenvolt"
+   "titel": "Functional Business Analyst (French Speaker) | Risk",
+   "ort": "Portugal  pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166499239",
+   "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Procurement Trainee",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000166215689",
-   "firma": "Devoteam Portugal"
+   "titel": "Junior Liquidity Metrics Analyst | Finance",
+   "ort": "Lisbon Lisbon pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166306188",
+   "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Business Development Representative (BDR)",
-   "ort": "Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote",
-   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
-   "firma": "Coverflex"
+   "titel": "Audit Assistant Associate - February 2027",
+   "ort": "Audit Assistant Associate - February 2027 Matosinhos, Portugal Posted on: 10/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/522?c=pwcportugal",
+   "firma": "PwC Portugal"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
-   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "ort": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal VIEW ROLE",
+   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
-   "titel": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
-   "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
-   "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
-   "firma": "Henkel Portugal"
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
+   "firma": "DHL Portugal"
   }
  ]
 }

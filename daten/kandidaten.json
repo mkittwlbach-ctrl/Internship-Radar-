@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-09T18:35Z",
-  "datum": "2026-12-09",
+  "stand": "2026-12-10T18:45Z",
+  "datum": "2026-12-10",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 21,
-  "fehler": 3,
-  "stellen_lissabon": 841,
-  "kandidaten": 208,
+  "ok": 149,
+  "leer": 24,
+  "fehler": 4,
+  "stellen_lissabon": 850,
+  "kandidaten": 210,
   "neu": 7,
-  "weg": 2
+  "weg": 30
  },
  "stellen": [
   {
@@ -44,12 +44,6 @@
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Global Quality Intern (Supplier & Customer Quality)",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
    "titel": "Junior Logistics Manager - South Europe",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/31ad0e4f-db8c-4f04-855f-776ac9b6370a",
@@ -62,6 +56,12 @@
    "firma": "Emma – The Sleep Company"
   },
   {
+   "titel": "Operations Account Manager",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/771f6635-446e-4a8e-b523-b73ffcb8a308",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
    "titel": "People Process Automation Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
@@ -71,6 +71,12 @@
    "titel": "Production Excellence Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Production Quality Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -224,6 +230,12 @@
    "firma": "Powerdot"
   },
   {
+   "titel": "International Accounting Manager | Lisbon",
+   "ort": "Lisbon, Lisboa, Portugal Lisbon Portugal",
+   "url": "https://transperfect.com/o/international-accounting-manager-lisbon",
+   "firma": "Unbabel"
+  },
+  {
    "titel": "Compliance & Privacy Analyst | Lisbon",
    "ort": "Lisbon, Lisboa, Portugal Lisbon Portugal",
    "url": "https://transperfect.com/o/compliance-privacy-analyst-lisbon",
@@ -338,22 +350,22 @@
    "firma": "Greenvolt"
   },
   {
-   "titel": "Data & AI Consultant",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.eu.lever.co/efficioconsulting/52a4cb7c-3f4a-4f13-a7b5-4b9e682d328e",
-   "firma": "Efficio Consulting"
-  },
-  {
-   "titel": "Data Analytics Consultant",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.eu.lever.co/efficioconsulting/b42b1578-ecda-42c7-aaf2-91f33f7a8096",
-   "firma": "Efficio Consulting"
-  },
-  {
    "titel": "Visiting Analyst Summer Internship - 2027",
    "ort": "Lisbon Lisboa Portugal",
    "url": "https://semapanext-1706002129.teamtailor.com/jobs/8625551-visiting-analyst-summer-internship-2027",
    "firma": "Semapa Next"
+  },
+  {
+   "titel": "Functional Business Analyst (French Speaker) | Risk",
+   "ort": "Portugal  pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166499239",
+   "firma": "Natixis in Portugal"
+  },
+  {
+   "titel": "Junior Liquidity Metrics Analyst | Finance",
+   "ort": "Lisbon Lisbon pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166306188",
+   "firma": "Natixis in Portugal"
   },
   {
    "titel": "Junior Financial Crime Officer | SG",
@@ -417,7 +429,7 @@
   },
   {
    "titel": "Fraud Analyst",
-   "ort": "United Kingdom / Denmark / Germany / Portugal / Sweden / Spain",
+   "ort": "United Kingdom / Denmark / Portugal / Spain",
    "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
    "firma": "Pleo"
   },
@@ -939,13 +951,13 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Instructional Designer Portugal View Job Engineering Manager - Risk Experience Portugal View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal",
+   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job A",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
   {
    "titel": "Business Development Representative (BDR)",
-   "ort": "Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Remote Insurance Specialist Team Portugal · Portugal · Fully Remote",
+   "ort": "Customer Success Manager Team Portugal · Portugal · Fully Remote Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Re",
    "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
    "firma": "Coverflex"
   },
@@ -984,6 +996,18 @@
    "ort": "In Lisbon, our product and engineering teams are building the future of payments. It’s where innovation meets collaboration, all against the backdrop of stunning ocean views 🌊 and plenty of sunshine ☀️. Here, solving co",
    "url": "https://jobs.mollie.com/articles/from-rio-to-lisbon-and-back-to-mollie-alicia-zavalis-journey-of-courage-and-career-growth",
    "firma": "Mollie"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Audit Assistant Associate - February 2027",
+   "ort": "Audit Assistant Associate - February 2027 Matosinhos, Portugal Posted on: 10/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/522?c=pwcportugal",
+   "firma": "PwC Portugal"
   },
   {
    "titel": "Corporate Sustainability and Inclusion Trainee",
@@ -1029,7 +1053,7 @@
   },
   {
    "titel": "Information Security Analyst - GRC",
-   "ort": "Current Openings Information Security Analyst - GRC Lisbon, Portugal Workplace Experience Specialist - Lisbon Lisbon, Portugal",
+   "ort": "Current Openings Financial Controller Lisbon, Portugal Information Security Analyst - GRC Lisbon, Portugal Workplace Experience Specialist - Lisbon Lisbon, Portugal",
    "url": "https://definedai.applytojob.com/apply/ehg6f87iAP/Information-Security-Analyst-GRC",
    "firma": "Defined.ai"
   },
@@ -1047,14 +1071,14 @@
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
-   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
+   "ort": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal VIEW ROLE",
+   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
-   "titel": "Scientific Communication & Medical Information Analyst , Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation , Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE Scientific Communication &",
-   "url": "https://careers.astrazeneca.com/job/portugal/scientific-communication-and-medical-information-analyst/7684/102772905744",
+   "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
+   "ort": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal VIEW ROLE",
+   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
@@ -1101,21 +1125,15 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior IT Transformation Expert - Architecture (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence &",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior IT Transformation Expert - Architecture (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 11 Nov 2026 Operations Intelligence &",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
-  },
-  {
-   "titel": "Telesales Executive - DHL Express Portugal",
-   "ort": "Telesales Executive - DHL Express Portugal Location Lisbon, Lisboa, Portugal Full-time TELESALES EXECUTIVE (m/f). Procuras um novo desafio na DHL EXPRESS? Este anúncio poderá ser para ti! O Departamento de Marketing & Sa",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV363539ENGLOBALEXTERNAL/Telesales-Executive-DHL-Express-Portugal",
-   "firma": "DHL Portugal"
   },
   {
    "titel": "Coordenação Operações (M/F)",
@@ -1127,6 +1145,12 @@
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
   },
   {
@@ -1224,18 +1248,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Casas à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Apartamentos e casas de luxo à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/luxury-homes-portugal",
-   "firma": "idealista"
   },
   {
    "titel": "Product Owner, Asset Management",
