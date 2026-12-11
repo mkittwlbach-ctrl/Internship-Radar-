@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-10T20:25Z",
-  "datum": "2026-12-10",
+  "stand": "2026-12-11T19:59Z",
+  "datum": "2026-12-11",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 18,
-  "fehler": 6,
-  "stellen_lissabon": 861,
-  "kandidaten": 213,
-  "neu": 9,
-  "weg": 0
+  "ok": 150,
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 848,
+  "kandidaten": 206,
+  "neu": 3,
+  "weg": 42
  },
  "firmen": [
   {
@@ -47,6 +47,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "ZEISS Portugal",
@@ -133,6 +140,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -176,6 +190,13 @@
   },
   {
    "name": "Zeoos",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -255,7 +276,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -311,7 +332,7 @@
    "name": "Beyond Gravity",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -332,14 +353,14 @@
    "name": "Bolt",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 0,
    "fehler": ""
   },
   {
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -402,7 +423,7 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 66,
+   "treffer": 67,
    "fehler": ""
   },
   {
@@ -535,7 +556,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 30,
+   "treffer": 32,
    "fehler": ""
   },
   {
@@ -647,7 +668,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 14,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -661,7 +682,7 @@
    "name": "Henkel Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -675,7 +696,7 @@
    "name": "Holidu",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 11,
    "fehler": ""
   },
   {
@@ -749,13 +770,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -780,7 +794,7 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -815,7 +829,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 34,
+   "treffer": 35,
    "fehler": ""
   },
   {
@@ -913,14 +927,14 @@
    "name": "Powerdot",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
    "name": "Procter & Gamble Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -942,13 +956,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1032,7 +1039,7 @@
    "name": "Sixt",
    "methode": "browser",
    "status": "ok",
-   "treffer": 19,
+   "treffer": 20,
    "fehler": ""
   },
   {
@@ -1123,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1172,7 +1179,7 @@
    "name": "Volkswagen Digital Solutions",
    "methode": "lever",
    "status": "ok",
-   "treffer": 15,
+   "treffer": 17,
    "fehler": ""
   },
   {
@@ -1228,21 +1235,14 @@
    "name": "iCapital",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 9,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 3,
+   "treffer": 10,
    "fehler": ""
   },
   {
    "name": "proSapient",
    "methode": "workable",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {

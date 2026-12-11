@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-10T20:25Z",
-  "datum": "2026-12-10",
+  "stand": "2026-12-11T19:59Z",
+  "datum": "2026-12-11",
   "fertig": true,
   "firmen": 177,
-  "ok": 153,
-  "leer": 18,
-  "fehler": 6,
-  "stellen_lissabon": 861,
-  "kandidaten": 213,
-  "neu": 9,
-  "weg": 0
+  "ok": 150,
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 848,
+  "kandidaten": 206,
+  "neu": 3,
+  "weg": 42
  },
  "stellen": [
   {
@@ -218,12 +218,6 @@
    "firma": "Cloudflare"
   },
   {
-   "titel": "Growth Coordinator",
-   "ort": "lisbon",
-   "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4986868101",
-   "firma": "Powerdot"
-  },
-  {
    "titel": "GTM Operations Coordinator",
    "ort": "lisbon",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4965321101",
@@ -428,12 +422,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Fraud Analyst",
-   "ort": "United Kingdom / Denmark / Portugal / Spain",
-   "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
-   "firma": "Pleo"
-  },
-  {
    "titel": "Digital Onboarding Associate - Lisbon / Madrid",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
@@ -461,12 +449,6 @@
    "titel": "Business Applications Specialist (Order to Cash)",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/8623378e-ec0e-4d0a-8532-67933bcdca36",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Payments Operation Analyst",
-   "ort": "Lisbon",
-   "url": "https://jobs.ashbyhq.com/pleo/af0ae0e8-068e-454f-9164-785425696764",
    "firma": "Pleo"
   },
   {
@@ -951,7 +933,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Advanced Security Engineer Portugal View Job Advanced Softwa",
+   "ort": "Engineering Manager - Risk Experience Portugal View Job Advanced Software Engineer - Customer Success São Paulo, Brazil View Job Advanced Security Engineer Portugal View Job Senior Software Engineer - Product Portugal Vi",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -998,16 +980,10 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "SOC L1 Analyst",
+   "ort": "SOC L1 Analyst Lisboa, Portugal Posted on: 11/12/2026 – Application Deadline: 20/12/2026",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/620?c=pwcportugal",
+   "firma": "PwC Portugal"
   },
   {
    "titel": "Audit Assistant Associate - February 2027",
@@ -1070,20 +1046,32 @@
    "firma": "Solvay"
   },
   {
+   "titel": "Intern Business Processes Analyst (All Genders)",
+   "ort": "Title Intern Business Processes Analyst (All Genders) Other Locations Lisbon, PT Business Unit Digital Transformation & Strategy Job Experience Level Career starters Job Category/Job Family Apprenticeship",
+   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Intern-Business-Processes-Analyst-%28All-Genders%29/1455149733/",
+   "firma": "Beyond Gravity"
+  },
+  {
    "titel": "Account Executive - French Speaking (m/f/d)",
    "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
    "firma": "Sixt"
   },
   {
+   "titel": "Content Delivery Associate Lisbon, Lisbon District, Portugal",
+   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
+   "url": "https://careers.astrazeneca.com/job/lisbon/content-delivery-associate/7684/104466333472",
+   "firma": "AstraZeneca (Global Hub Lisbon)"
+  },
+  {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal VIEW ROLE",
+   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
    "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal VIEW ROLE",
+   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
    "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
@@ -1106,12 +1094,6 @@
    "firma": "Amgen Capability Center Portugal"
   },
   {
-   "titel": "Brand Management Internship",
-   "ort": "Brand Management Internship Location PACO DE ARCOS, LISBON, Portugal Category Brand Management/Marketing Job Id R000164042 Job Type Full time Internships Starting Pay / Salary Range: €1,200.00 / month Job LocationLISBON",
-   "url": "https://www.pgcareers.com/eu/en/job/R000164042/Brand-Management-Internship",
-   "firma": "Procter & Gamble Portugal"
-  },
-  {
    "titel": "Contacts",
    "ort": "Headquarters - EDP S.A. Avenida 24 de julho, 12 1249-300 Lisboa PORTUGAL Contacts Follow EDP",
    "url": "https://edp.com/node/104461/",
@@ -1124,21 +1106,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
-   "ort": "Intern Sales Support—Portugal, Lisbon, Henkel Consumer Brands",
-   "url": "https://www.henkel.com/careers/find-your-job-apply/2297976-2297976",
-   "firma": "Henkel Portugal"
-  },
-  {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1173,7 +1149,7 @@
   },
   {
    "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026 BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
   },
@@ -1254,24 +1230,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Herdade Cabo Espichel (com cerca de 440 hectares) está à vendaLer mais",
-   "ort": "idealista news Artigos de atualidade sobre o mercado imobiliário e negócios. Artigos destacadosImobiliárioFinançasPara fériasDecoração Novo espaço \"híbrido e não convencional\" junta design e arte em Lisboa Ler mais Obras",
-   "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/10/79475-herdade-cabo-espichel-com-cerca-de-440-hectares-esta-a-venda",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Casas à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Apartamentos e casas de luxo à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/luxury-homes-portugal",
-   "firma": "idealista"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
