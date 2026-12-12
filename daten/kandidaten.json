@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-11T21:35Z",
-  "datum": "2026-12-11",
+  "stand": "2026-12-12T18:43Z",
+  "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
+  "ok": 147,
+  "leer": 25,
   "fehler": 5,
-  "stellen_lissabon": 848,
-  "kandidaten": 207,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 844,
+  "kandidaten": 206,
+  "neu": 1,
+  "weg": 17
  },
  "stellen": [
   {
@@ -933,7 +933,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Engineering Manager - Risk Experience Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Lisb",
+   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -983,6 +983,12 @@
    "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -1113,13 +1119,13 @@
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
@@ -1140,12 +1146,6 @@
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
    "firma": "DHL Portugal"
-  },
-  {
-   "titel": "Sales Account Manager - Cardiometabolic & Diabetes Care (Aveiro/Gaia/Porto)",
-   "ort": "Sales Account Manager - Cardiometabolic & Diabetes Care (Aveiro/Gaia/Porto) Location Lisbon, Portugal Category Sales & Marketing We are expanding our team: As a Sales Account Manager in Cardiometabolic & Diabetes Care, y",
-   "url": "https://careers.roche.com/global/en/job/202611-130018/Sales-Account-Manager-Cardiometabolic-Diabetes-Care-Aveiro-Gaia-Porto",
-   "firma": "Roche Portugal"
   },
   {
    "titel": "Formulário de contacto Vorwerk Portugal",
@@ -1188,12 +1188,6 @@
    "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Senior Data Scientist SH Artificial Intelligence · Porto, Lisbon Application Security Analyst SH Application Security · Lisbon, Porto App",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
-  },
-  {
-   "titel": "Contacte-nos",
-   "ort": "MenuPortugal Open submenu (Serviços)Serviços Open submenu (Indústrias)Indústrias Open submenu (Insights)Insights Open submenu (Carreiras)Carreiras Contacte-nos",
-   "url": "https://www.cgi.com/portugal/pt-pt/contacte-nos",
-   "firma": "CGI Portugal"
   },
   {
    "titel": "About Strategy&",

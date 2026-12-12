@@ -1,41 +1,23 @@
 {
  "meta": {
-  "stand": "2026-12-11T21:35Z",
-  "datum": "2026-12-11",
+  "stand": "2026-12-12T18:43Z",
+  "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
+  "ok": 147,
+  "leer": 25,
   "fehler": 5,
-  "stellen_lissabon": 848,
-  "kandidaten": 207,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 844,
+  "kandidaten": 206,
+  "neu": 1,
+  "weg": 17
  },
  "stellen": [
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
+   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "SOC L1 Analyst",
-   "ort": "SOC L1 Analyst Lisboa, Portugal Posted on: 11/12/2026 – Application Deadline: 20/12/2026",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/620?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Intern Business Processes Analyst (All Genders)",
-   "ort": "Title Intern Business Processes Analyst (All Genders) Other Locations Lisbon, PT Business Unit Digital Transformation & Strategy Job Experience Level Career starters Job Category/Job Family Apprenticeship",
-   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Intern-Business-Processes-Analyst-%28All-Genders%29/1455149733/",
-   "firma": "Beyond Gravity"
-  },
-  {
-   "titel": "Content Delivery Associate Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
-   "url": "https://careers.astrazeneca.com/job/lisbon/content-delivery-associate/7684/104466333472",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
   }
  ]
 }

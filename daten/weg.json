@@ -1,16 +1,136 @@
 {
  "meta": {
-  "stand": "2026-12-11T21:35Z",
-  "datum": "2026-12-11",
+  "stand": "2026-12-12T18:43Z",
+  "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
+  "ok": 147,
+  "leer": 25,
   "fehler": 5,
-  "stellen_lissabon": 848,
-  "kandidaten": 207,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 844,
+  "kandidaten": 206,
+  "neu": 1,
+  "weg": 17
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://careers.roche.com/global/en/job/202611-130018/Sales-Account-Manager-Cardiometabolic-Diabetes-Care-Aveiro-Gaia-Porto",
+   "erst": "2026-11-27",
+   "firma": "Roche Portugal",
+   "titel": "Sales Account Manager - Cardiometabolic & Diabetes Care (Aveiro/Gaia/Porto)",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/528664-en_GB+sap_btp",
+   "erst": "2026-12-10",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Test Manager Évora, Lisboa - Expo, Lisboa - Colombo, VNG - Lake Towers, Fundão + 1 Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/612060-en_US+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "AWS Data Engineering Accelerator Fundão, Lisboa - Expo, VNG - Cais Gaia, VNG - Lake Towers Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/612067-en_US+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Telecom AI Engineering Academy Fundão, Lisboa - Expo, VNG - Cais Gaia, VNG - Lake Towers Data & AI Permanent Students/Graduates​",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/612267-en_US+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Life Sciences AI Engineering Academy Fundão, Lisboa - Expo, VNG - Cais Gaia, VNG - Lake Towers Data & AI Permanent Students/Graduates​",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/614607-en_US+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Network Datacenter Engineer - Cisco ACI & Nexus Lisboa Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "IpTel - Technical Project Manager Lisboa - Expo, Fundão, VNG - Lake Towers, VNG - Cais Gaia, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/570730-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "AI Engineer (Data Science / Data Engineering) Évora, Lisboa - Expo, Fundão, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/227090-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Validation Engineer Lisboa - Expo, VNG - Lake Towers, Fundão Software Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/523687-en_US+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Engineer (GCP) Lisboa - Expo, Fundão, VNG - Cais Gaia Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Packet Core Technical Project Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Colombo, VNG - Cais Gaia + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/594889-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Analog IC Engineer - Semiconductors Lisboa - Expo, Fundão, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/584942-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Senior Physical Design Engineer Lisboa - Expo, VNG - Cais Gaia, Fundão Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567126-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Technical Project Manager Évora, VNG - Lake Towers, Fundão, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567134-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "System Integration Specialist - CSP - Design - Policy NPC Évora, VNG - Lake Towers, Fundão, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/396902-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Engineer AWS Évora, VNG - Lake Towers, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/567214-en_GB+sap_btp",
+   "erst": "2026-12-11",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "E2E Tester (IMS / PaCO / SDM) Évora, VNG - Lake Towers, Fundão, Lisboa - Colombo, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-11"
+  }
+ ]
 }
