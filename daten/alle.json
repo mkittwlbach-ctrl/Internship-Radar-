@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-12T18:43Z",
+  "stand": "2026-12-12T20:18Z",
   "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
   "ok": 147,
-  "leer": 25,
-  "fehler": 5,
-  "stellen_lissabon": 844,
-  "kandidaten": 206,
-  "neu": 1,
-  "weg": 17
+  "leer": 23,
+  "fehler": 7,
+  "stellen_lissabon": 847,
+  "kandidaten": 207,
+  "neu": 2,
+  "weg": 0
  },
  "stellen": [
   {
@@ -3392,75 +3392,75 @@
    "firma": "Mastercard"
   },
   {
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
    "firma": "Feedzai"
   },
   {
+   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
    "firma": "Feedzai"
   },
   {
-   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
   {
-   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
+   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
    "firma": "Feedzai"
   },
   {
    "titel": "Instructional Designer Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Software Engineer - Customer Success Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
    "firma": "Feedzai"
   },
   {
@@ -4486,43 +4486,43 @@
   {
    "titel": "Reporting Operator Lissabon, Portugal Mehr erfahren",
    "ort": "Reporting Operator Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/reporting-operator/48c5b138-8042-4983-a139-2d1bf5593558",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/48c5b138-8042-4983-a139-2d1bf5593558",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Asset Unit Reporting Specialist Lissabon, Portugal Mehr erfahren",
    "ort": "Asset Unit Reporting Specialist Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/asset-unit-reporting-specialist/e72b8592-7cb9-4af7-b7e2-d85266eaf4f0",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/e72b8592-7cb9-4af7-b7e2-d85266eaf4f0",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
    "ort": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/legal-procurement-specialist/8ba8433e-87e1-47f4-843f-629cd309a1b3",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/8ba8433e-87e1-47f4-843f-629cd309a1b3",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Compliance Officer- Assurance Lissabon, Portugal Mehr erfahren",
    "ort": "Compliance Officer- Assurance Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/compliance-officer-assurance/5f360cbb-fbfd-49d8-b356-59afbef7aeeb",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/5f360cbb-fbfd-49d8-b356-59afbef7aeeb",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Compliance Officer - Policy System & Employee Compliance Lissabon, Portugal Mehr erfahren",
    "ort": "Compliance Officer - Policy System & Employee Compliance Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/compliance-officer-policy-system-employee-compliance/940bd2cc-881d-4d02-ba38-45135542394a",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/940bd2cc-881d-4d02-ba38-45135542394a",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Fund Accountant Lissabon, Portugal Mehr erfahren",
    "ort": "Fund Accountant Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/fund-accountant/563f94cd-8173-4aa4-8491-9034bbf298eb",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/563f94cd-8173-4aa4-8491-9034bbf298eb",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
    "titel": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
    "ort": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/business-office-specialist/96a19b52-43e4-46f9-ac4c-6db8774a9349",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/96a19b52-43e4-46f9-ac4c-6db8774a9349",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
@@ -4622,15 +4622,15 @@
    "firma": "DHL Portugal"
   },
   {
-   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
-   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
-   "firma": "DHL Portugal"
-  },
-  {
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
   },
   {
@@ -4842,6 +4842,24 @@
    "ort": "Global - English Australia - English Austria - German Belgium - English Brazil - Portuguese Canada - English Canada - French France - French Germany - German India - English Italy - Italian Japan - Japanese Netherlands -",
    "url": "https://www.avanade.com/pt-pt/career",
    "firma": "Avanade Portugal"
+  },
+  {
+   "titel": "Contacte-nos",
+   "ort": "MenuPortugal Open submenu (Serviços)Serviços Open submenu (Indústrias)Indústrias Open submenu (Insights)Insights Open submenu (Carreiras)Carreiras Contacte-nos",
+   "url": "https://www.cgi.com/portugal/pt-pt/contacte-nos",
+   "firma": "CGI Portugal"
+  },
+  {
+   "titel": "Portugal Careers site",
+   "ort": "Close submenuCarreiras Portugal Careers site Global careers site Estudantes e Recém-Licenciados | CGI Connect",
+   "url": "https://www.cgi.com/portugal/pt-pt/portugal/careers",
+   "firma": "CGI Portugal"
+  },
+  {
+   "titel": "Global careers site",
+   "ort": "Close submenuCarreiras Portugal Careers site Global careers site Estudantes e Recém-Licenciados | CGI Connect",
+   "url": "https://www.cgi.com/en/careers",
+   "firma": "CGI Portugal"
   },
   {
    "titel": "English",

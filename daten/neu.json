@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-12T18:43Z",
+  "stand": "2026-12-12T20:18Z",
   "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
   "ok": 147,
-  "leer": 25,
-  "fehler": 5,
-  "stellen_lissabon": 844,
-  "kandidaten": 206,
-  "neu": 1,
-  "weg": 17
+  "leer": 23,
+  "fehler": 7,
+  "stellen_lissabon": 847,
+  "kandidaten": 207,
+  "neu": 2,
+  "weg": 0
  },
  "stellen": [
   {
@@ -18,6 +18,12 @@
    "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
    "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
    "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
+   "ort": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/8ba8433e-87e1-47f4-843f-629cd309a1b3",
+   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   }
  ]
 }

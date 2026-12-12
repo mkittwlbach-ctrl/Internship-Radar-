@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-12T18:43Z",
+  "stand": "2026-12-12T20:18Z",
   "datum": "2026-12-12",
   "fertig": true,
   "firmen": 177,
   "ok": 147,
-  "leer": 25,
-  "fehler": 5,
-  "stellen_lissabon": 844,
-  "kandidaten": 206,
-  "neu": 1,
-  "weg": 17
+  "leer": 23,
+  "fehler": 7,
+  "stellen_lissabon": 847,
+  "kandidaten": 207,
+  "neu": 2,
+  "weg": 0
  },
  "stellen": [
   {
@@ -933,7 +933,7 @@
   },
   {
    "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Engineering Manager - Risk Experience Portugal View Job Senior Software Engineer - Product Portugal View Job Engineering Manager - Perfo",
+   "ort": "Advanced Security Engineer Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job Head of GTM OS & Regional",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
    "firma": "Feedzai"
   },
@@ -1114,7 +1114,7 @@
   {
    "titel": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
    "ort": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/legal-procurement-specialist/8ba8433e-87e1-47f4-843f-629cd309a1b3",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/8ba8433e-87e1-47f4-843f-629cd309a1b3",
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
@@ -1136,15 +1136,15 @@
    "firma": "DHL Portugal"
   },
   {
-   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
-   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
-   "firma": "DHL Portugal"
-  },
-  {
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
   },
   {
@@ -1188,6 +1188,12 @@
    "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Senior Data Scientist SH Artificial Intelligence · Porto, Lisbon Application Security Analyst SH Application Security · Lisbon, Porto App",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
+  },
+  {
+   "titel": "Contacte-nos",
+   "ort": "MenuPortugal Open submenu (Serviços)Serviços Open submenu (Indústrias)Indústrias Open submenu (Insights)Insights Open submenu (Carreiras)Carreiras Contacte-nos",
+   "url": "https://www.cgi.com/portugal/pt-pt/contacte-nos",
+   "firma": "CGI Portugal"
   },
   {
    "titel": "About Strategy&",
