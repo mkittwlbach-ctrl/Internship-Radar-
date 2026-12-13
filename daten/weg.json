@@ -1,136 +1,24 @@
 {
  "meta": {
-  "stand": "2026-12-13T18:11Z",
+  "stand": "2026-12-13T19:39Z",
   "datum": "2026-12-13",
   "fertig": true,
   "firmen": 177,
   "ok": 152,
-  "leer": 18,
-  "fehler": 7,
-  "stellen_lissabon": 858,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 17
+  "leer": 19,
+  "fehler": 6,
+  "stellen_lissabon": 849,
+  "kandidaten": 205,
+  "neu": 41,
+  "weg": 1
  },
  "stellen": [
   {
-   "url": "https://www.pfizer.com/about/careers/job/4968120?langcode=en",
-   "erst": "2026-11-29",
-   "firma": "Pfizer Portugal",
-   "titel": "Director, Vaccines Real-World Evidence Scientist / Epidemiologist",
-   "zuletzt": "2026-12-11"
-  },
-  {
-   "url": "https://www.idealista.pt/news/financas/investimentos/2026/12/10/79475-herdade-cabo-espichel-com-cerca-de-440-hectares-esta-a-venda",
+   "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/",
    "erst": "2026-12-10",
-   "firma": "idealista",
-   "titel": "Herdade Cabo Espichel (com cerca de 440 hectares) está à vendaLer mais",
+   "firma": "Revolut",
+   "titel": "Graduate Programme 2027: Software Engineer (Android) Office: Barcelona · Dubai · Krakow · Lisbon · London · Madrid Remote: Poland · Porto · Portugal · Spain · UAE · UK",
    "zuletzt": "2026-12-10"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/530829-en_US+sap_btp",
-   "erst": "2026-12-11",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Data & AI Senior Engineer VNG - Lake Towers, Fundão, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF171211S-dutch-market-remote-car-repair-assistance",
-   "erst": "2026-12-12",
-   "firma": "Bosch Portugal",
-   "titel": "Dutch Market | Remote Car Repair Assistance",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF301947E-global-portfolio-manager-learning-development-f-m-div",
-   "erst": "2026-12-12",
-   "firma": "Bosch Portugal",
-   "titel": "Global Portfolio Manager – Learning & Development (f/m/div.)",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "erst": "2026-12-12",
-   "firma": "Bosch Portugal",
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/563471-en_GB+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "OSS Architect Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/433658-en_US+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Infrastructure System Administrator Lisboa - Expo, Lisboa - Colombo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/563060-en_GB+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "PACO Solution Architect / Solution Designer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/581509-en_GB+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "C-SON Optimization Engineer (Spanish Speaker) Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/48c5b138-8042-4983-a139-2d1bf5593558",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Reporting Operator Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/e72b8592-7cb9-4af7-b7e2-d85266eaf4f0",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Asset Unit Reporting Specialist Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/8ba8433e-87e1-47f4-843f-629cd309a1b3",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Legal Procurement Specialist Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/5f360cbb-fbfd-49d8-b356-59afbef7aeeb",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Compliance Officer- Assurance Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/940bd2cc-881d-4d02-ba38-45135542394a",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Compliance Officer - Policy System & Employee Compliance Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/563f94cd-8173-4aa4-8491-9034bbf298eb",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Fund Accountant Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
-  },
-  {
-   "url": "https://ohws.prospective.ch/public/v1/jobs/96a19b52-43e4-46f9-ac4c-6db8774a9349",
-   "erst": "2026-12-12",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-12"
   }
  ]
 }

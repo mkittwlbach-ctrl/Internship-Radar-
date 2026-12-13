@@ -1,16 +1,263 @@
 {
  "meta": {
-  "stand": "2026-12-13T18:11Z",
+  "stand": "2026-12-13T19:39Z",
   "datum": "2026-12-13",
   "fertig": true,
   "firmen": 177,
   "ok": 152,
-  "leer": 18,
-  "fehler": 7,
-  "stellen_lissabon": 858,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 17
+  "leer": 19,
+  "fehler": 6,
+  "stellen_lissabon": 849,
+  "kandidaten": 205,
+  "neu": 41,
+  "weg": 1
  },
- "stellen": []
+ "stellen": [
+  {
+   "titel": "AI Analyst - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233746003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "AI Automation Analyst - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233745003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "AI Commercial Automation Specialist - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233716003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "AI Operations Associate - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233717003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233768003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst, Energy - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233767003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst, Home Loans - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233766003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst, Insurance - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233765003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst, Personal Loans - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233764003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Analyst, Real Estate - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233763003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Consultant - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233762003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Development Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233744003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Development Specialists - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233761003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Business Transformation Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233742003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Comercial de Crédito",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233681003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Corporate Finance Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233739003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Corporate Finance Associate - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233738003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Founder's Associate - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233759003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Graduate Program, Finance - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233758003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Graduate Program, Management - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233757003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Graduate Program, Operations - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233756003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Graduate Program, Product - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233755003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Junior Executive - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233735003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Junior Executive - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233754003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "M&A Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233734003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "M&A Associate - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233733003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Management Consultant - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233731003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "MBA Graduate Program - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233729003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Operations Executive - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233753003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Operations Specialist - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233752003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Product Analyst - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233751003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Product Consultant- ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233750003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Sales Consultant - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233749003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Sales Executive - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233748003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Strategy Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233726003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Strategy Associate - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233725003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Strategy Consultant - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233724003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Venture Analyst - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233722003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Venture Analyst - ComparaJá",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233747003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Venture Associate - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233721003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Venture Launcher - ComparaJa",
+   "ort": "Lisbon, Portugal",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233719003",
+   "firma": "ComparaJá (CEG)"
+  }
+ ]
 }

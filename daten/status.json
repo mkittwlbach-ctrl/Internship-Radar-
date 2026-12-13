@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-13T18:11Z",
+  "stand": "2026-12-13T19:39Z",
   "datum": "2026-12-13",
   "fertig": true,
   "firmen": 177,
   "ok": 152,
-  "leer": 18,
-  "fehler": 7,
-  "stellen_lissabon": 858,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 17
+  "leer": 19,
+  "fehler": 6,
+  "stellen_lissabon": 849,
+  "kandidaten": 205,
+  "neu": 41,
+  "weg": 1
  },
  "firmen": [
   {
@@ -47,13 +47,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "ZEISS Portugal",
@@ -183,6 +176,13 @@
   },
   {
    "name": "Zeoos",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -346,7 +346,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -367,7 +367,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -952,6 +952,13 @@
    "fehler": ""
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Riskified",
    "methode": "browser",
    "status": "ok",
@@ -1123,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1229,13 +1236,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 10,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {
