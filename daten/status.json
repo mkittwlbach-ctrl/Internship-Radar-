@@ -1,24 +1,38 @@
 {
  "meta": {
-  "stand": "2026-12-14T19:51Z",
+  "stand": "2026-12-14T21:48Z",
   "datum": "2026-12-14",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
-  "fehler": 5,
-  "stellen_lissabon": 844,
-  "kandidaten": 203,
-  "neu": 4,
-  "weg": 99
+  "ok": 151,
+  "leer": 19,
+  "fehler": 7,
+  "stellen_lissabon": 840,
+  "kandidaten": 201,
+  "neu": 3,
+  "weg": 1
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -42,25 +56,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Atlys",
@@ -112,13 +112,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
-  },
-  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -168,14 +161,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
+   "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "SOMAÍ Pharmaceuticals",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -187,13 +180,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -249,6 +235,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -360,7 +353,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -801,7 +794,7 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -872,6 +865,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 1,
+   "fehler": ""
+  },
+  {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 18,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {

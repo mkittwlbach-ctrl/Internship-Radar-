@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-14T19:51Z",
+  "stand": "2026-12-14T21:48Z",
   "datum": "2026-12-14",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
-  "fehler": 5,
-  "stellen_lissabon": 844,
-  "kandidaten": 203,
-  "neu": 4,
-  "weg": 99
+  "ok": 151,
+  "leer": 19,
+  "fehler": 7,
+  "stellen_lissabon": 840,
+  "kandidaten": 201,
+  "neu": 3,
+  "weg": 1
  },
  "stellen": [
   {
@@ -24,12 +24,6 @@
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982838002",
    "firma": "iCapital"
-  },
-  {
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "ort": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 11/25/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "firma": "Bosch Portugal"
   },
   {
    "titel": "Junior Data Science & AI Consultant",
