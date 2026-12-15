@@ -1,35 +1,95 @@
 {
  "meta": {
-  "stand": "2026-12-14T21:48Z",
-  "datum": "2026-12-14",
+  "stand": "2026-12-15T23:37Z",
+  "datum": "2026-12-15",
   "fertig": true,
   "firmen": 177,
-  "ok": 151,
-  "leer": 19,
-  "fehler": 7,
-  "stellen_lissabon": 840,
-  "kandidaten": 201,
-  "neu": 3,
-  "weg": 1
+  "ok": 148,
+  "leer": 24,
+  "fehler": 5,
+  "stellen_lissabon": 845,
+  "kandidaten": 207,
+  "neu": 13,
+  "weg": 37
  },
  "stellen": [
   {
-   "titel": "Nearshore Sector | Whoz Business Analyst and Administrator",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000166999629",
-   "firma": "Devoteam Portugal"
+   "titel": "Growth Strategy Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
+   "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Office Coordinator - Analyst / Associate",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982838002",
-   "firma": "iCapital"
+   "titel": "Junior Reporting Officer | SG",
+   "ort": "Portugal  pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109",
+   "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Junior Data Science & AI Consultant",
-   "ort": "Junior Data Science & AI Consultant Matosinhos, Portugal Posted on: 14/12/2026 – Application Deadline: 31/01/2027",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/623?c=pwcportugal",
+   "titel": "Business Application Specialist (Customer Success & Support)",
+   "ort": "Portugal / Spain",
+   "url": "https://jobs.ashbyhq.com/pleo/cb00186d-e9cd-478c-b316-8f2e130209f1",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Business Application Specialist (Customer Success & Support)",
+   "ort": "Lisbon / Madrid",
+   "url": "https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Assistente Comercial de Energia",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793413003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Consultor Comercial de Energia - Contact Center",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793411003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Consultor de Energia",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793414003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Energy Sales Advisor",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793415003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Inside Sales | Energy",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788350003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Sales Assistant | Energy",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788351003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Audit Assistant Associate - October 2027",
+   "ort": "Audit Assistant Associate - October 2027 Matosinhos, Portugal Posted on: 15/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/625?c=pwcportugal",
    "firma": "PwC Portugal"
+  },
+  {
+   "titel": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
+   "ort": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/542759-en_GB+sap_btp",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   }
  ]
 }

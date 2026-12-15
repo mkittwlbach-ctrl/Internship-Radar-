@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-14T21:48Z",
-  "datum": "2026-12-14",
+  "stand": "2026-12-15T23:37Z",
+  "datum": "2026-12-15",
   "fertig": true,
   "firmen": 177,
-  "ok": 151,
-  "leer": 19,
-  "fehler": 7,
-  "stellen_lissabon": 840,
-  "kandidaten": 201,
-  "neu": 3,
-  "weg": 1
+  "ok": 148,
+  "leer": 24,
+  "fehler": 5,
+  "stellen_lissabon": 845,
+  "kandidaten": 207,
+  "neu": 13,
+  "weg": 37
  },
  "stellen": [
   {
@@ -32,27 +32,21 @@
    "firma": "Bounce"
   },
   {
+   "titel": "Growth Strategy Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
    "titel": "Junior Logistics Manager - South Europe",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/31ad0e4f-db8c-4f04-855f-776ac9b6370a",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Marketing Intern - (Dutch speaker)",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/6e97077b-ef37-4966-bfc5-f6636b4e9714",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
    "titel": "Operations Account Manager",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/771f6635-446e-4a8e-b523-b73ffcb8a308",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "People Process Automation Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -65,12 +59,6 @@
    "titel": "Production Quality Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Retail Marketing Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/75d2cff9-ef92-4c86-a601-b0832251e454",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -320,6 +308,12 @@
    "firma": "Semapa Next"
   },
   {
+   "titel": "Junior Reporting Officer | SG",
+   "ort": "Portugal  pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109",
+   "firma": "Natixis in Portugal"
+  },
+  {
    "titel": "Functional Business Analyst (French Speaker) | Risk",
    "ort": "Portugal  pt",
    "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166499239",
@@ -386,18 +380,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Digital Onboarding Associate - Lisbon / Madrid",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Billing Operations Analyst (Maternity Cover)",
-   "ort": "Lisbon",
-   "url": "https://jobs.ashbyhq.com/pleo/dbfe3f31-f3d2-4db8-972d-2d55d8564703",
-   "firma": "Pleo"
-  },
-  {
    "titel": "GTM Enablement Associate",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6",
@@ -413,6 +395,18 @@
    "titel": "Business Applications Specialist (Order to Cash)",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/8623378e-ec0e-4d0a-8532-67933bcdca36",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Business Application Specialist (Customer Success & Support)",
+   "ort": "Portugal / Spain",
+   "url": "https://jobs.ashbyhq.com/pleo/cb00186d-e9cd-478c-b316-8f2e130209f1",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Business Application Specialist (Customer Success & Support)",
+   "ort": "Lisbon / Madrid",
+   "url": "https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5",
    "firma": "Pleo"
   },
   {
@@ -644,6 +638,12 @@
    "firma": "ComparaJá (CEG)"
   },
   {
+   "titel": "Assistente Comercial de Energia",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793413003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
    "titel": "Business Analyst - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233768003",
@@ -710,6 +710,18 @@
    "firma": "ComparaJá (CEG)"
   },
   {
+   "titel": "Consultor Comercial de Energia - Contact Center",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793411003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Consultor de Energia",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793414003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
    "titel": "Corporate Finance Analyst - ComparaJa",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233739003",
@@ -719,6 +731,12 @@
    "titel": "Corporate Finance Associate - ComparaJa",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233738003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Energy Sales Advisor",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793415003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -749,6 +767,12 @@
    "titel": "Graduate Program, Product - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233755003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Inside Sales | Energy",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788350003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -809,6 +833,12 @@
    "titel": "Product Consultant- ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233750003",
+   "firma": "ComparaJá (CEG)"
+  },
+  {
+   "titel": "Sales Assistant | Energy",
+   "ort": "Lisboa",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788351003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -908,12 +938,6 @@
    "firma": "proSapient"
   },
   {
-   "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job Software Engineer - Customer Success Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Business Development Representative (BDR)",
    "ort": "Customer Success Manager Team Portugal · Portugal · Fully Remote Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Re",
    "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
@@ -956,9 +980,21 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Junior Data Science & AI Consultant",
-   "ort": "Junior Data Science & AI Consultant Matosinhos, Portugal Posted on: 14/12/2026 – Application Deadline: 31/01/2027",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/623?c=pwcportugal",
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Audit Assistant Associate - October 2027",
+   "ort": "Audit Assistant Associate - October 2027 Matosinhos, Portugal Posted on: 15/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/625?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1017,15 +1053,9 @@
   },
   {
    "titel": "Communication Trainee (F/M/X)",
-   "ort": "Talent Acquisition Trainee - French Speaker (F/M/X) Portugal - Lisbon, PT Human Resources Internship RPA Developer Trainee (H/M/X) Portugal - Lisbon, PT Information Technology Internship Communication Trainee (F/M/X) Por",
+   "ort": "RPA Developer Trainee (H/M/X) Portugal - Lisbon, PT Information Technology Internship Communication Trainee (F/M/X) Portugal - Lisbon, PT Administration Internship",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
    "firma": "Solvay"
-  },
-  {
-   "titel": "Intern Business Processes Analyst (All Genders)",
-   "ort": "Title Intern Business Processes Analyst (All Genders) Other Locations Lisbon, PT Business Unit Digital Transformation & Strategy Job Experience Level Career starters Job Category/Job Family Apprenticeship",
-   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Intern-Business-Processes-Analyst-%28All-Genders%29/1455149733/",
-   "firma": "Beyond Gravity"
   },
   {
    "titel": "Account Executive - French Speaking (m/f/d)",
@@ -1035,19 +1065,19 @@
   },
   {
    "titel": "Content Delivery Associate Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
+   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
    "url": "https://careers.astrazeneca.com/job/lisbon/content-delivery-associate/7684/104466333472",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
+   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
    "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905744",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
    "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal VIEW ROLE Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon Distri",
+   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
    "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
@@ -1119,7 +1149,7 @@
   },
   {
    "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026 BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
   },
@@ -1127,6 +1157,12 @@
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
+  },
+  {
+   "titel": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
+   "ort": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
+   "url": "https://www.capgemini.com/pt-en/jobs/542759-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
