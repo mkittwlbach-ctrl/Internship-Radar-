@@ -1,15 +1,15 @@
 {
  "meta": {
-  "stand": "2026-12-16T14:47Z",
+  "stand": "2026-12-16T15:44Z",
   "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 22,
-  "fehler": 6,
-  "stellen_lissabon": 852,
-  "kandidaten": 210,
-  "neu": 6,
+  "leer": 23,
+  "fehler": 5,
+  "stellen_lissabon": 840,
+  "kandidaten": 208,
+  "neu": 5,
   "weg": 0
  },
  "stellen": [
@@ -546,42 +546,6 @@
    "ort": "Portugal",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4964267101",
    "firma": "Powerdot"
-  },
-  {
-   "titel": "Principal AI Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-AI-Engineer_R1765-1",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Principal Software Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-Software-Engineer_R1826",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Lead Salesforce Software Engineer",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Salesforce-Software-Engineer_R1050",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Cloud Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer_R1641",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Application Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer---Application-Security_R1655",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Lead Architect",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Architect_R1840",
-   "firma": "OutSystems"
   },
   {
    "titel": "Senior Solution Consultant",
@@ -2726,12 +2690,6 @@
    "firma": "Alter Solutions Portugal"
   },
   {
-   "titel": "Account Executive UK",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/F6E0B95E28",
-   "firma": "Rydoo"
-  },
-  {
    "titel": "AI Transformation Engineer",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/6A5436E05D",
@@ -3344,6 +3302,12 @@
    "firma": "Upwork"
   },
   {
+   "titel": "Principal Customer Success Manager",
+   "ort": "Lisbon",
+   "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6288920004",
+   "firma": "PagerDuty"
+  },
+  {
    "titel": "Senior AI/ML Engineer",
    "ort": "Lisbon",
    "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6144823004",
@@ -3428,74 +3392,80 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Manager Security Evaluation Expert",
-   "ort": "Manager Security Evaluation Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295153 Become part of our team as a Manager Security Evaluation Expert, ensuring payment products and platform",
-   "url": "https://careers.mastercard.com/us/en/job/R-295153/Manager-Security-Evaluation-Expert",
+   "titel": "Lead Data Scientist, NBM Program Performance",
+   "ort": "Lead Data Scientist, NBM Program Performance Location Portugal, P-1269-046 Category AI & Data Job Type Full time Job Id R-293921 We are looking for a Lead Data Scientist to drive the NBM Program Performance team, develop",
+   "url": "https://careers.mastercard.com/us/en/job/R-293921/Lead-Data-Scientist-NBM-Program-Performance",
    "firma": "Mastercard"
   },
   {
-   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Instructional Designer Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
+   "titel": "Instructional Designer Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414412",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Netherlands View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414408",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Senior Software Engineer - Product Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner Lisbon, Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Software Engineer - Customer Success Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Advanced Software Engineer - Customer Success São Paulo, Brazil View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8121243",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Head of GTM OS & Regional Business Partner London, England, United Kingdom View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8414352",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Head of GTM OS & Regional Business Partner Netherlands View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Engineering Manager - Performance & Reliability Portugal View Job Head of GTM OS",
+   "ort": "Advanced Security Engineer Portugal View Job Instructional Designer Portugal View Job Head of GTM OS & Regional Business Partner Berlin, Berlin, Germany View Job Head of GTM OS & Regional Business Partner Netherlands Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
@@ -3521,6 +3491,12 @@
    "titel": "Insurance Specialist",
    "ort": "Customer Success Manager Team Portugal · Portugal · Fully Remote Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Re",
    "url": "https://careers.coverflex.com/jobs/8703516-insurance-specialist",
+   "firma": "Coverflex"
+  },
+  {
+   "titel": "Platform Security Engineer",
+   "ort": "Customer Success Manager Team Portugal · Portugal · Fully Remote Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Re",
+   "url": "https://careers.coverflex.com/jobs/8478694-platform-security-engineer",
    "firma": "Coverflex"
   },
   {
@@ -3632,52 +3608,10 @@
    "firma": "Bosch Portugal"
   },
   {
-   "titel": "Production Manager (f/m/div.)",
-   "ort": "Production Manager (f/m/div.) Áreas de trabalho Marketing Locais da Bosch Lisboa Híbrido Vaga publicada 12/04/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF292161D-production-manager-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Senior AI Solution Developer - CRM (f/m/div.)",
-   "ort": "Senior AI Solution Developer - CRM (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF299332X-senior-ai-solution-developer-crm-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Senior AI Solution Developer - ERP (f/m/div.)",
-   "ort": "Senior AI Solution Developer - ERP (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF299333K-senior-ai-solution-developer-erp-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Senior AI Integration Lead Go-to-Market (f/m/div.)",
-   "ort": "Senior AI Integration Lead Go-to-Market (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF299331B-senior-ai-integration-lead-go-to-market-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Export Control Officer for Portugal and Spain (f/m/div.)",
-   "ort": "Export Control Officer for Portugal and Spain (f/m/div.) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302454F-export-control-officer-for-portugal-and-spain-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Dutch Market | Remote Car Repair Assistance",
-   "ort": "Dutch Market | Remote Car Repair Assistance Áreas de trabalho Serviço ao cliente Locais da Bosch Lisboa remoto Vaga publicada 11/27/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF171211S-dutch-market-remote-car-repair-assistance",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Global Portfolio Manager – Learning & Development (f/m/div.)",
-   "ort": "Global Portfolio Manager – Learning & Development (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 11/26/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF301947E-global-portfolio-manager-learning-development-f-m-div",
-   "firma": "Bosch Portugal"
+   "titel": "Skip to main content",
+   "ort": "Skip to main content Life at Unilever Experienced Professionals Early Careers Events Locations Saved Jobs Talent Community EN Portugal A Bright, New Future In Portugal we've been helping people innovate in their fields.",
+   "url": "https://careers.unilever.com/en/portugal#content",
+   "firma": "Unilever Portugal"
   },
   {
    "titel": "Saltar para o conteúdo principal",
@@ -4161,7 +4095,7 @@
   },
   {
    "titel": "Coordinator Replacement (m/f/d) - French Speaker",
-   "ort": "Customer Service View Coordinator Replacement (m/f/d) - French Speaker Full-time Lisbon, Portugal",
+   "ort": "View Coordinator Replacement (m/f/d) - French Speaker Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/4aefb2a7-61a9-4fe6-8311-a076243fe2de",
    "firma": "Sixt"
   },
@@ -4356,12 +4290,6 @@
    "ort": "Supplier Quality Expert / Auditor Lisbon, Portugal Global Operations & Production 24 Nov 2026",
    "url": "https://careers.grunenthal.com/job/Lisbon-Supplier-Quality-Expert-Auditor/1451378133/",
    "firma": "Grünenthal (Lisbon Hub)"
-  },
-  {
-   "titel": "Senior BTP Integration Consultant",
-   "ort": "Senior BTP Integration Consultant Teams: Consulting Locations: Porto Salvo, Portugal Display Date: Today Work Pattern Hybrid - Employment Type Full-time",
-   "url": "https://jobs.sap.com/en/jobs/744000167412222/senior-btp-integration-consultant/",
-   "firma": "SAP Portugal (Porto Salvo)"
   },
   {
    "titel": "Your Opportunities",
@@ -4562,15 +4490,9 @@
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Digital Cloud Solution Architect - Azure (Spanish Speaking) Portugal, Lisbon, Lisbon + 1 more Posted an hour ago",
-   "ort": "Digital Cloud Solution Architect - Azure (Spanish Speaking) Portugal, Lisbon, Lisbon + 1 more Posted an hour ago",
+   "titel": "Digital Cloud Solution Architect - Azure (Spanish Speaking) Portugal, Lisbon, Lisbon + 1 more Posted 2 hours ago",
+   "ort": "Digital Cloud Solution Architect - Azure (Spanish Speaking) Portugal, Lisbon, Lisbon + 1 more Posted 2 hours ago",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139161?lc=Lisbon%2C+Lisboa%2C+Portugal",
-   "firma": "Microsoft Portugal"
-  },
-  {
-   "titel": "https://careers.microsoft.com/v2/global/en/corporate-pay/portugal-corporate-pay.html",
-   "ort": "Find additional benefits and pay information here: https://careers.microsoft.com/v2/global/en/corporate-pay/portugal-corporate-pay.html",
-   "url": "https://careers.microsoft.com/v2/global/en/corporate-pay/portugal-corporate-pay.html",
    "firma": "Microsoft Portugal"
   },
   {
@@ -4722,6 +4644,12 @@
    "ort": "Job Title Sort ascending Business Location Site Date Posted Marketing Assistant Oncology Regular, Full time General Management Portugal Sintra Dec 16, 2026 Data, Analytics & Platforms Manager -Temporary Temporary (Fixed",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
+  },
+  {
+   "titel": "Director, Real-World Evidence Scientist / Epidemiologist for MED Oncology",
+   "ort": "Director, Real-World Evidence Scientist / Epidemiologist for MED Oncology Medical Regular Full time Taiwan - Taichung Taiwan - Kaohsiung Romania - Bucharest France - Paris Portugal - Lisbon Japan - Tokyo Poland - Warsaw",
+   "url": "https://www.pfizer.com/about/careers/job/4968742?langcode=en",
+   "firma": "Pfizer Portugal"
   },
   {
    "titel": "Contact us",

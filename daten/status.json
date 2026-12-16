@@ -1,15 +1,15 @@
 {
  "meta": {
-  "stand": "2026-12-16T14:47Z",
+  "stand": "2026-12-16T15:44Z",
   "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
   "ok": 149,
-  "leer": 22,
-  "fehler": 6,
-  "stellen_lissabon": 852,
-  "kandidaten": 210,
-  "neu": 6,
+  "leer": 23,
+  "fehler": 5,
+  "stellen_lissabon": 840,
+  "kandidaten": 208,
+  "neu": 5,
   "weg": 0
  },
  "firmen": [
@@ -19,13 +19,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Finastra",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -42,18 +35,18 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Revolut",
+   "name": "Lime",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
+   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.li.me/careers\", waiting until \"domcontentloaded\"\n"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Airbus",
@@ -61,6 +54,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -119,6 +119,13 @@
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
   },
   {
+   "name": "Finastra",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "HiJiffy",
    "methode": "browser",
    "status": "leer",
@@ -134,13 +141,6 @@
   },
   {
    "name": "Landing.jobs",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Lime",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -168,14 +168,21 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Pfizer Portugal",
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
+   "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "SOMAÍ Pharmaceuticals",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -187,13 +194,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -249,13 +249,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
-   "fehler": ""
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -367,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -444,7 +437,7 @@
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -598,7 +591,7 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -808,7 +801,7 @@
    "name": "Microsoft Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -875,13 +868,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 18,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -892,7 +878,14 @@
    "name": "PagerDuty",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -959,6 +952,13 @@
    "fehler": ""
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Riskified",
    "methode": "browser",
    "status": "ok",
@@ -983,14 +983,14 @@
    "name": "Rydoo",
    "methode": "workable",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "SAP Portugal (Porto Salvo)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
