@@ -1,276 +1,59 @@
 {
  "meta": {
-  "stand": "2026-12-15T23:37Z",
-  "datum": "2026-12-15",
+  "stand": "2026-12-16T00:52Z",
+  "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
-  "fehler": 5,
-  "stellen_lissabon": 845,
-  "kandidaten": 207,
-  "neu": 13,
-  "weg": 37
+  "ok": 150,
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 838,
+  "kandidaten": 208,
+  "neu": 0,
+  "weg": 6
  },
  "stellen": [
   {
-   "url": "https://jobs.lever.co/emma-sleep/6e97077b-ef37-4966-bfc5-f6636b4e9714",
-   "erst": "2026-11-26",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Marketing Intern - (Dutch speaker)",
-   "zuletzt": "2026-12-14"
+   "url": "https://jobs.bosch.com/pt/job/REF292161D-production-manager-f-m-div",
+   "erst": "2026-12-05",
+   "firma": "Bosch Portugal",
+   "titel": "Production Manager (f/m/div.)",
+   "zuletzt": "2026-12-15"
   },
   {
-   "url": "https://jobs.lever.co/emma-sleep/ed8efcfe-efe9-436a-877f-16a42265911d",
-   "erst": "2026-11-26",
-   "firma": "Emma – The Sleep Company",
-   "titel": "People Process Automation Intern",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://jobs.lever.co/emma-sleep/75d2cff9-ef92-4c86-a601-b0832251e454",
-   "erst": "2026-11-26",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Retail Marketing Intern",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://mbio.recruitee.com/o/engineering-manager-fmx",
-   "erst": "2026-11-26",
-   "firma": "Mercedes-Benz.io",
-   "titel": "Engineering Manager (f/m/x)",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://apply.workable.com/j/E35D5E8718",
-   "erst": "2026-11-26",
-   "firma": "Greenvolt",
-   "titel": "Asset Manager",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://apply.workable.com/j/B7EEC4EC3A",
-   "erst": "2026-11-26",
-   "firma": "Greenvolt",
-   "titel": "Asset Manager",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "erst": "2026-11-26",
-   "firma": "Pleo",
-   "titel": "Digital Onboarding Specialist I - Lisbon / Madrid",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/pleo/dbfe3f31-f3d2-4db8-972d-2d55d8564703",
-   "erst": "2026-11-26",
-   "firma": "Pleo",
-   "titel": "Billing Operations Analyst (Maternity Cover)",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.salsify.com/careers/current-listings?gh_jid=8923427002",
-   "erst": "2026-11-26",
-   "firma": "Salsify",
-   "titel": "Engineering Manager - Platform Engineering",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8566346002",
-   "erst": "2026-11-26",
-   "firma": "iCapital",
-   "titel": "Program Manager and Process Analyst - Vice President",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7978882",
-   "erst": "2026-11-26",
-   "firma": "Feedzai",
-   "titel": "Advanced Product Manager - Digital Trust Portugal View Job",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/598?c=pwcportugal",
-   "erst": "2026-11-26",
-   "firma": "PwC Portugal",
-   "titel": "Public Policy - Senior Consultant",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.1global.com/vacancy/CF524A4218",
-   "erst": "2026-11-26",
-   "firma": "1GLOBAL",
-   "titel": "View & Apply >",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.solvay.com/job/Portugal-Lisbon-Talent-Acquisition-Trainee-French-Speaker-%28FMX%29/1377932957/",
-   "erst": "2026-11-26",
-   "firma": "Solvay",
-   "titel": "Talent Acquisition Trainee - French Speaker (F/M/X)",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.amgen.com/en/job/lisbon/senior-associate-endpoint-security-engineer/87/102757857696",
-   "erst": "2026-11-26",
-   "firma": "Amgen Capability Center Portugal",
-   "titel": "Nov. 04, 2026 Senior Associate Endpoint Security Engineer Portugal - Lisbon",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.grunenthal.com/job/Aachen%2C-Lisbon-Global-Freight-Forwarding-&-Logistics-Manager-%28mfd%29/1429932833/",
-   "erst": "2026-11-26",
-   "firma": "Grünenthal (Lisbon Hub)",
-   "titel": "Global Freight Forwarding & Logistics Manager (m/f/d)",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://apply.workable.com/j/740D05212F",
-   "erst": "2026-11-30",
-   "firma": "Greenvolt",
-   "titel": "Cybersecurity Specialist",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://jobs.lever.co/emma-sleep/276e2072-d228-4e93-9e21-bc46f3475df3",
-   "erst": "2026-12-09",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Senior CRO Specialist",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.astrazeneca.com/job/lisbon/director-enterprise-learning-and-capability-transformation/7684/103994375648",
-   "erst": "2026-12-10",
-   "firma": "AstraZeneca (Global Hub Lisbon)",
-   "titel": "Director, Enterprise Learning and Capability Transformation Lisbon, Lisbon District, Portugal",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://careers.beyondgravity.com/BeyondGravity/job/Lisbon-Intern-Business-Processes-Analyst-%28All-Genders%29/1455149733/",
+   "url": "https://jobs.bosch.com/pt/job/REF299332X-senior-ai-solution-developer-crm-f-m-div",
    "erst": "2026-12-11",
-   "firma": "Beyond Gravity",
-   "titel": "Intern Business Processes Analyst (All Genders)",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567138-en_GB+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Technical Project Manager - CSP Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567198-en_GB+sap_btp",
-   "erst": "2026-12-12",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Test Manager / Technical Project Manager Évora, Lisboa - Colombo, Fundão, VNG - Lake Towers, VNG - Cais Gaia + 1 Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/570170-en_GB+sap_btp",
-   "erst": "2026-12-13",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "IpTel - Technical Project Manager Lisboa - Expo, VNG - Cais Gaia, Fundão, VNG - Lake Towers, Évora Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567214-en_GB+sap_btp",
-   "erst": "2026-12-13",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "E2E Tester (IMS / PaCO / SDM) Évora, VNG - Cais Gaia, Lisboa - Colombo, Fundão, VNG - Lake Towers + 1 Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567157-en_US+sap_btp",
-   "erst": "2026-12-13",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Packet Core Integration Engineer (CMM) Évora, VNG - Cais Gaia, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://jobs.bosch.com/pt/job/REF171211S-dutch-market-remote-car-repair-assistance",
-   "erst": "2026-12-14",
    "firma": "Bosch Portugal",
-   "titel": "Dutch Market | Remote Car Repair Assistance",
-   "zuletzt": "2026-12-14"
+   "titel": "Senior AI Solution Developer - CRM (f/m/div.)",
+   "zuletzt": "2026-12-15"
   },
   {
-   "url": "https://jobs.bosch.com/pt/job/REF301947E-global-portfolio-manager-learning-development-f-m-div",
-   "erst": "2026-12-14",
+   "url": "https://jobs.bosch.com/pt/job/REF299333K-senior-ai-solution-developer-erp-f-m-div",
+   "erst": "2026-12-11",
    "firma": "Bosch Portugal",
-   "titel": "Global Portfolio Manager – Learning & Development (f/m/div.)",
-   "zuletzt": "2026-12-14"
+   "titel": "Senior AI Solution Developer - ERP (f/m/div.)",
+   "zuletzt": "2026-12-15"
   },
   {
-   "url": "https://jobs.bosch.com/pt/job/REF298891Y-corporate-office-sustainability-environment-health-and-safety-own-operations-expert-f-m-div",
-   "erst": "2026-12-14",
+   "url": "https://jobs.bosch.com/pt/job/REF299331B-senior-ai-integration-lead-go-to-market-f-m-div",
+   "erst": "2026-12-11",
    "firma": "Bosch Portugal",
-   "titel": "Corporate Office Sustainability, Environment, Health and Safety - Own Operations Expert (f/m/div)",
-   "zuletzt": "2026-12-14"
+   "titel": "Senior AI Integration Lead Go-to-Market (f/m/div.)",
+   "zuletzt": "2026-12-15"
   },
   {
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/623?c=pwcportugal",
-   "erst": "2026-12-14",
-   "firma": "PwC Portugal",
-   "titel": "Junior Data Science & AI Consultant",
-   "zuletzt": "2026-12-14"
+   "url": "https://jobs.bosch.com/pt/job/REF302454F-export-control-officer-for-portugal-and-spain-f-m-div",
+   "erst": "2026-12-11",
+   "firma": "Bosch Portugal",
+   "titel": "Export Control Officer for Portugal and Spain (f/m/div.)",
+   "zuletzt": "2026-12-15"
   },
   {
-   "url": "https://www.capgemini.com/pt-en/jobs/346375-en_US+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Subject Matter Expert CSM ServiceNow Lisboa - Colombo, VNG - Lake Towers Software Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/611287-en_US+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Junior Geographic Information Systems (GIS) Technician - Fiber Access Network Lisboa - Colombo, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567126-en_GB+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Technical Project Manager Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/338971-en_US+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Microsoft Dynamics 365 Developer Lisboa - Colombo, VNG - Lake Towers Software Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/567134-en_GB+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "System Integration Specialist - CSP - Design - Policy NPC Évora, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/453758-en_US+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Core Network Engineer (Mid‑Level) VNG - Cais Gaia, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/530829-en_US+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Data & AI Senior Engineer VNG - Cais Gaia, Fundão, VNG - Lake Towers, Lisboa - Expo Data & AI Permanent Experienced Professionals",
-   "zuletzt": "2026-12-14"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/jobs/581509-en_GB+sap_btp",
-   "erst": "2026-12-14",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "C-SON Optimization Engineer (Spanish Speaker) Évora, VNG - Cais Gaia, Fundão, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
-   "zuletzt": "2026-12-14"
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "erst": "2026-12-11",
+   "firma": "Bosch Portugal",
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "zuletzt": "2026-12-15"
   }
  ]
 }

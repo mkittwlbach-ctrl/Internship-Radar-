@@ -1,95 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-15T23:37Z",
-  "datum": "2026-12-15",
+  "stand": "2026-12-16T00:52Z",
+  "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
-  "fehler": 5,
-  "stellen_lissabon": 845,
-  "kandidaten": 207,
-  "neu": 13,
-  "weg": 37
+  "ok": 150,
+  "leer": 20,
+  "fehler": 7,
+  "stellen_lissabon": 838,
+  "kandidaten": 208,
+  "neu": 0,
+  "weg": 6
  },
- "stellen": [
-  {
-   "titel": "Growth Strategy Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Junior Reporting Officer | SG",
-   "ort": "Portugal  pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109",
-   "firma": "Natixis in Portugal"
-  },
-  {
-   "titel": "Business Application Specialist (Customer Success & Support)",
-   "ort": "Portugal / Spain",
-   "url": "https://jobs.ashbyhq.com/pleo/cb00186d-e9cd-478c-b316-8f2e130209f1",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Business Application Specialist (Customer Success & Support)",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Assistente Comercial de Energia",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793413003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Consultor Comercial de Energia - Contact Center",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793411003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Consultor de Energia",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793414003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Energy Sales Advisor",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793415003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Inside Sales | Energy",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788350003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Sales Assistant | Energy",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788351003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Audit Assistant Associate - October 2027",
-   "ort": "Audit Assistant Associate - October 2027 Matosinhos, Portugal Posted on: 15/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/625?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
-   "ort": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/542759-en_GB+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  }
- ]
+ "stellen": []
 }
