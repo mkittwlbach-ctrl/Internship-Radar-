@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-16T00:52Z",
+  "stand": "2026-12-16T14:47Z",
   "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 20,
-  "fehler": 7,
-  "stellen_lissabon": 838,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 6
+  "ok": 149,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 852,
+  "kandidaten": 210,
+  "neu": 6,
+  "weg": 0
  },
  "stellen": [
   {
@@ -44,6 +44,12 @@
    "firma": "Emma – The Sleep Company"
   },
   {
+   "titel": "Junior Marketing Manager - France",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/34f070e7-e652-4c92-9513-e12c38ff3eb4",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
    "titel": "Operations Account Manager",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/771f6635-446e-4a8e-b523-b73ffcb8a308",
@@ -53,6 +59,12 @@
    "titel": "Production Excellence Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Production Process Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -408,6 +420,12 @@
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/2ae24646-244d-47af-84be-975c184a1db5",
    "firma": "Pleo"
+  },
+  {
+   "titel": "Partner Operations Specialist",
+   "ort": "Lisboa Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167446409",
+   "firma": "Devoteam Portugal"
   },
   {
    "titel": "Nearshore Sector | Whoz Business Analyst and Administrator",
@@ -980,9 +998,21 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
    "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
    "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -1028,12 +1058,6 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "M&A Analyst",
-   "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "mail_outline Contact us",
    "ort": "list_alt Submit RFP mail_outline Contact us Portugal (EN) expand_more",
    "url": "https://kpmg.com/pt/en/contact/general-contact.html",
@@ -1041,7 +1065,7 @@
   },
   {
    "titel": "Information Security Analyst - GRC",
-   "ort": "Current Openings Financial Controller Lisbon, Portugal Information Security Analyst - GRC Lisbon, Portugal Workplace Experience Specialist - Lisbon Lisbon, Portugal",
+   "ort": "Current Openings Financial Controller Lisbon, Portugal Information Security Analyst - GRC Lisbon, Portugal",
    "url": "https://definedai.applytojob.com/apply/ehg6f87iAP/Information-Security-Analyst-GRC",
    "firma": "Defined.ai"
   },
@@ -1124,15 +1148,21 @@
    "firma": "DHL Portugal"
   },
   {
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
+   "firma": "DHL Portugal"
+  },
+  {
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
    "firma": "DHL Portugal"
   },
   {
-   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
-   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
+   "titel": "Field Sales Specialist | Ocean Freight",
+   "ort": "Field Sales Specialist | Ocean Freight Location Lisbon, Lisboa, Portugal Full-time A DHL Global Forwarding Portugal está a reforçar a sua equipa Comercial na zona de Lisboa. Procuramos um(a) Field Sales Specialist com só",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV359443ENGLOBALEXTERNAL/Field-Sales-Specialist-Ocean-Freight",
    "firma": "DHL Portugal"
   },
   {
@@ -1143,7 +1173,7 @@
   },
   {
    "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted BPA Lead Regular, Full time Finance Portugal Sintra Dec 03, 2026 Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Marketing Assistant Oncology Regular, Full time General Management Portugal Sintra Dec 16, 2026 Data, Analytics & Platforms Manager -Temporary Temporary (Fixed",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
   },
@@ -1151,12 +1181,6 @@
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
-   "ort": "Client Partner - Industry & Manufacturing VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/542759-en_GB+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
@@ -1173,13 +1197,13 @@
   },
   {
    "titel": "Application Security Analyst SH Application Security · Lisbon, Porto",
-   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Senior Data Scientist SH Artificial Intelligence · Porto, Lisbon Application Security Analyst SH Application Security · Lisbon, Porto App",
+   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst SH Application Security · Lisbon, Porto Application Security | Curricular Internship SH Application Security",
    "url": "https://careers.celfocus.com/jobs/8450993-application-security-analyst",
    "firma": "Celfocus"
   },
   {
    "titel": "Application Security | Curricular Internship SH Application Security · Lisbon, Porto",
-   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Senior Data Scientist SH Artificial Intelligence · Porto, Lisbon Application Security Analyst SH Application Security · Lisbon, Porto App",
+   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst SH Application Security · Lisbon, Porto Application Security | Curricular Internship SH Application Security",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
   },
@@ -1230,18 +1254,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Casas à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
-   "firma": "idealista"
-  },
-  {
-   "titel": "Apartamentos e casas de luxo à venda em Portugal",
-   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
-   "url": "https://www.idealista.pt/luxury-homes-portugal",
-   "firma": "idealista"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

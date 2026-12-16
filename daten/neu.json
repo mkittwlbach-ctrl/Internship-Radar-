@@ -1,16 +1,53 @@
 {
  "meta": {
-  "stand": "2026-12-16T00:52Z",
+  "stand": "2026-12-16T14:47Z",
   "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 20,
-  "fehler": 7,
-  "stellen_lissabon": 838,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 6
+  "ok": 149,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 852,
+  "kandidaten": 210,
+  "neu": 6,
+  "weg": 0
  },
- "stellen": []
+ "stellen": [
+  {
+   "titel": "Junior Marketing Manager - France",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/34f070e7-e652-4c92-9513-e12c38ff3eb4",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Production Process Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "Partner Operations Specialist",
+   "ort": "Lisboa Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167446409",
+   "firma": "Devoteam Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Field Sales Specialist | Ocean Freight",
+   "ort": "Field Sales Specialist | Ocean Freight Location Lisbon, Lisboa, Portugal Full-time A DHL Global Forwarding Portugal está a reforçar a sua equipa Comercial na zona de Lisboa. Procuramos um(a) Field Sales Specialist com só",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV359443ENGLOBALEXTERNAL/Field-Sales-Specialist-Ocean-Freight",
+   "firma": "DHL Portugal"
+  }
+ ]
 }

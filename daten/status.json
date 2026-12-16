@@ -1,25 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-16T00:52Z",
+  "stand": "2026-12-16T14:47Z",
   "datum": "2026-12-16",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 20,
-  "fehler": 7,
-  "stellen_lissabon": 838,
-  "kandidaten": 208,
-  "neu": 0,
-  "weg": 6
+  "ok": 149,
+  "leer": 22,
+  "fehler": 6,
+  "stellen_lissabon": 852,
+  "kandidaten": 210,
+  "neu": 6,
+  "weg": 0
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -28,11 +21,11 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "name": "Finastra",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
+   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -56,11 +49,18 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "ZEISS Portugal",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Atlys",
@@ -112,11 +112,11 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Finastra",
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
   },
   {
    "name": "HiJiffy",
@@ -168,21 +168,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
-  },
-  {
-   "name": "SOMAÍ Pharmaceuticals",
+   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -196,7 +189,21 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
+  },
+  {
    "name": "Zeoos",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -206,7 +213,7 @@
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
-   "treffer": 25,
+   "treffer": 24,
    "fehler": ""
   },
   {
@@ -360,7 +367,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 11,
    "fehler": ""
   },
   {
@@ -395,7 +402,7 @@
    "name": "Celfocus",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -423,7 +430,7 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 73,
+   "treffer": 74,
    "fehler": ""
   },
   {
@@ -458,7 +465,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -493,7 +500,7 @@
    "name": "Defined.ai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -507,7 +514,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 140,
+   "treffer": 142,
    "fehler": ""
   },
   {
@@ -668,7 +675,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 15,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -801,7 +808,7 @@
    "name": "Microsoft Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -843,7 +850,7 @@
    "name": "Novartis Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -864,7 +871,14 @@
    "name": "Organon",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 18,
    "fehler": ""
   },
   {
@@ -879,13 +893,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 5,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -983,7 +990,7 @@
    "name": "SAP Portugal (Porto Salvo)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1123,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1229,13 +1236,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 11,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {
