@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-16T15:44Z",
-  "datum": "2026-12-16",
+  "stand": "2026-12-17T10:17Z",
+  "datum": "2026-12-17",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 150,
+  "leer": 22,
   "fehler": 5,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 5,
-  "weg": 0
+  "stellen_lissabon": 834,
+  "kandidaten": 207,
+  "neu": 4,
+  "weg": 56
  },
  "firmen": [
   {
@@ -35,18 +35,18 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Lime",
+   "name": "Revolut",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.li.me/careers\", waiting until \"domcontentloaded\"\n"
+   "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "ZEISS Portugal",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "Airbus",
@@ -54,13 +54,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -182,18 +175,18 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "Stratesys Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Stratesys Portugal",
+   "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -252,6 +245,13 @@
    "fehler": ""
   },
   {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -262,7 +262,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -276,7 +276,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -360,7 +360,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -395,7 +395,7 @@
    "name": "Celfocus",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -458,7 +458,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -507,7 +507,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 142,
+   "treffer": 143,
    "fehler": ""
   },
   {
@@ -549,14 +549,14 @@
    "name": "Efficio Consulting",
    "methode": "lever",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 28,
+   "treffer": 26,
    "fehler": ""
   },
   {
@@ -770,6 +770,13 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -801,7 +808,7 @@
    "name": "Microsoft Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -913,7 +920,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 22,
+   "treffer": 20,
    "fehler": ""
   },
   {
@@ -946,13 +953,6 @@
   },
   {
    "name": "Remote",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1179,7 +1179,7 @@
    "name": "Volkswagen Digital Solutions",
    "methode": "lever",
    "status": "ok",
-   "treffer": 18,
+   "treffer": 15,
    "fehler": ""
   },
   {

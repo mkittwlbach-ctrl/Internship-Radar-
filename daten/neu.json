@@ -1,47 +1,41 @@
 {
  "meta": {
-  "stand": "2026-12-16T15:44Z",
-  "datum": "2026-12-16",
+  "stand": "2026-12-17T10:17Z",
+  "datum": "2026-12-17",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 150,
+  "leer": 22,
   "fehler": 5,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 5,
-  "weg": 0
+  "stellen_lissabon": 834,
+  "kandidaten": 207,
+  "neu": 4,
+  "weg": 56
  },
  "stellen": [
   {
-   "titel": "Junior Marketing Manager - France",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/34f070e7-e652-4c92-9513-e12c38ff3eb4",
-   "firma": "Emma – The Sleep Company"
+   "titel": "Junior Liquidity Metrics Analyst | Finance",
+   "ort": "Moscavide Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167612369",
+   "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Production Process Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400",
-   "firma": "Emma – The Sleep Company"
+   "titel": "IT Intern | Natixis Trainee Program 2027 S1",
+   "ort": "Moscavide Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739",
+   "firma": "Natixis in Portugal"
   },
   {
    "titel": "Partner Operations Specialist",
    "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167446409",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167629106",
    "firma": "Devoteam Portugal"
   },
   {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Field Sales Specialist | Ocean Freight",
-   "ort": "Field Sales Specialist | Ocean Freight Location Lisbon, Lisboa, Portugal Full-time A DHL Global Forwarding Portugal está a reforçar a sua equipa Comercial na zona de Lisboa. Procuramos um(a) Field Sales Specialist com só",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV359443ENGLOBALEXTERNAL/Field-Sales-Specialist-Ocean-Freight",
-   "firma": "DHL Portugal"
+   "titel": "Cloud, Application & AI Security Analyst (m/f/d)",
+   "ort": "TECH & Engineering View Cloud, Application & AI Security Analyst (m/f/d) Fixed-term contract Lisbon, Portugal",
+   "url": "https://www.sixt.jobs/pt/jobs/872a8cb5-9201-4821-9d11-1fcd7a2bdacf",
+   "firma": "Sixt"
   }
  ]
 }

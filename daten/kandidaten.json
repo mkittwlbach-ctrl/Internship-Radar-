@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-16T15:44Z",
-  "datum": "2026-12-16",
+  "stand": "2026-12-17T10:17Z",
+  "datum": "2026-12-17",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 150,
+  "leer": 22,
   "fehler": 5,
-  "stellen_lissabon": 840,
-  "kandidaten": 208,
-  "neu": 5,
-  "weg": 0
+  "stellen_lissabon": 834,
+  "kandidaten": 207,
+  "neu": 4,
+  "weg": 56
  },
  "stellen": [
   {
@@ -320,6 +320,18 @@
    "firma": "Semapa Next"
   },
   {
+   "titel": "Junior Liquidity Metrics Analyst | Finance",
+   "ort": "Moscavide Lisboa pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167612369",
+   "firma": "Natixis in Portugal"
+  },
+  {
+   "titel": "IT Intern | Natixis Trainee Program 2027 S1",
+   "ort": "Moscavide Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739",
+   "firma": "Natixis in Portugal"
+  },
+  {
    "titel": "Junior Reporting Officer | SG",
    "ort": "Portugal  pt",
    "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167122109",
@@ -329,12 +341,6 @@
    "titel": "Functional Business Analyst (French Speaker) | Risk",
    "ort": "Portugal  pt",
    "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166499239",
-   "firma": "Natixis in Portugal"
-  },
-  {
-   "titel": "Junior Liquidity Metrics Analyst | Finance",
-   "ort": "Lisbon Lisbon pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166306188",
    "firma": "Natixis in Portugal"
   },
   {
@@ -353,12 +359,6 @@
    "titel": "Support Functions Intern | Natixis Trainee Program 2027 S1",
    "ort": "Lisbon Lisbon pt",
    "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699259",
-   "firma": "Natixis in Portugal"
-  },
-  {
-   "titel": "IT Intern | Natixis Trainee Program 2027 S1",
-   "ort": "Lisbon Lisbon pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699229",
    "firma": "Natixis in Portugal"
   },
   {
@@ -392,12 +392,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "GTM Enablement Associate",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/288ae3a8-269f-49f7-abd3-462a1e3485f6",
-   "firma": "Pleo"
-  },
-  {
    "titel": "Revenue Analyst (CX)",
    "ort": "Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
@@ -424,7 +418,7 @@
   {
    "titel": "Partner Operations Specialist",
    "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167446409",
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167629106",
    "firma": "Devoteam Portugal"
   },
   {
@@ -1046,6 +1040,12 @@
    "firma": "PwC Portugal"
   },
   {
+   "titel": "M&A Analyst",
+   "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
    "titel": "mail_outline Contact us",
    "ort": "list_alt Submit RFP mail_outline Contact us Portugal (EN) expand_more",
    "url": "https://kpmg.com/pt/en/contact/general-contact.html",
@@ -1064,6 +1064,12 @@
    "firma": "Solvay"
   },
   {
+   "titel": "Cloud, Application & AI Security Analyst (m/f/d)",
+   "ort": "TECH & Engineering View Cloud, Application & AI Security Analyst (m/f/d) Fixed-term contract Lisbon, Portugal",
+   "url": "https://www.sixt.jobs/pt/jobs/872a8cb5-9201-4821-9d11-1fcd7a2bdacf",
+   "firma": "Sixt"
+  },
+  {
    "titel": "Account Executive - French Speaking (m/f/d)",
    "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
@@ -1071,37 +1077,25 @@
   },
   {
    "titel": "Content Delivery Associate Lisbon, Lisbon District, Portugal",
-   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
+   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbo",
    "url": "https://careers.astrazeneca.com/job/lisbon/content-delivery-associate/7684/104466333472",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
   {
-   "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
-   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905744",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
-   "titel": "Scientific Communication & Medical Information Analyst Lisbon, Lisbon District, Portugal",
-   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Medical HealthCare Transformation Manager - Respiratory Care Lisbon, Lisbon Distr",
-   "url": "https://careers.astrazeneca.com/job/lisbon/scientific-communication-and-medical-information-analyst/7684/102772905728",
-   "firma": "AstraZeneca (Global Hub Lisbon)"
-  },
-  {
    "titel": "Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon",
-   "ort": "Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button",
+   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/operations-performance-and-reporting-analyst/87/103726673296",
    "firma": "Amgen Capability Center Portugal"
   },
   {
    "titel": "Dec. 14, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon",
-   "ort": "Dec. 14, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon Save Job Button",
+   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/italian-speaking-business-operations-coordinator/87/103868230480",
    "firma": "Amgen Capability Center Portugal"
   },
   {
    "titel": "Dec. 14, 2026 CRM Operations Specialist Portugal - Lisbon",
-   "ort": "Dec. 14, 2026 CRM Operations Specialist Portugal - Lisbon Save Job Button",
+   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
    "url": "https://careers.amgen.com/en/job/lisbon/crm-operations-specialist/87/101999675024",
    "firma": "Amgen Capability Center Portugal"
   },
@@ -1118,15 +1112,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1136,15 +1130,15 @@
    "firma": "DHL Portugal"
   },
   {
-   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
-   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
-   "firma": "DHL Portugal"
-  },
-  {
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
+   "firma": "DHL Portugal"
+  },
+  {
+   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
+   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
   },
   {
@@ -1161,7 +1155,7 @@
   },
   {
    "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Marketing Assistant Oncology Regular, Full time General Management Portugal Sintra Dec 16, 2026 Data, Analytics & Platforms Manager -Temporary Temporary (Fixed",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026 Marketing Assistant Oncology Regular, Full time General Manageme",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
    "firma": "Novartis Portugal"
   },
@@ -1185,13 +1179,13 @@
   },
   {
    "titel": "Application Security Analyst SH Application Security · Lisbon, Porto",
-   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst SH Application Security · Lisbon, Porto Application Security | Curricular Internship SH Application Security",
+   "ort": "Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst S",
    "url": "https://careers.celfocus.com/jobs/8450993-application-security-analyst",
    "firma": "Celfocus"
   },
   {
    "titel": "Application Security | Curricular Internship SH Application Security · Lisbon, Porto",
-   "ort": "Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst SH Application Security · Lisbon, Porto Application Security | Curricular Internship SH Application Security",
+   "ort": "Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst S",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
   },
