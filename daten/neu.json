@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-17T10:17Z",
+  "stand": "2026-12-17T11:21Z",
   "datum": "2026-12-17",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 22,
-  "fehler": 5,
-  "stellen_lissabon": 834,
+  "ok": 148,
+  "leer": 26,
+  "fehler": 3,
+  "stellen_lissabon": 835,
   "kandidaten": 207,
-  "neu": 4,
-  "weg": 56
+  "neu": 5,
+  "weg": 0
  },
  "stellen": [
   {
@@ -30,6 +30,12 @@
    "ort": "Lisboa Lisboa pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000167629106",
    "firma": "Devoteam Portugal"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
   },
   {
    "titel": "Cloud, Application & AI Security Analyst (m/f/d)",

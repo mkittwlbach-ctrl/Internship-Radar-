@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-17T10:17Z",
+  "stand": "2026-12-17T11:21Z",
   "datum": "2026-12-17",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 22,
-  "fehler": 5,
-  "stellen_lissabon": 834,
+  "ok": 148,
+  "leer": 26,
+  "fehler": 3,
+  "stellen_lissabon": 835,
   "kandidaten": 207,
-  "neu": 4,
-  "weg": 56
+  "neu": 5,
+  "weg": 0
  },
  "stellen": [
   {
@@ -998,6 +998,12 @@
    "firma": "Bosch Portugal"
   },
   {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "Audit Assistant Associate - October 2027",
    "ort": "Audit Assistant Associate - October 2027 Matosinhos, Portugal Posted on: 15/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/625?c=pwcportugal",
@@ -1083,19 +1089,19 @@
   },
   {
    "titel": "Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon",
-   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
+   "ort": "Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button",
    "url": "https://careers.amgen.com/en/job/lisbon/operations-performance-and-reporting-analyst/87/103726673296",
    "firma": "Amgen Capability Center Portugal"
   },
   {
    "titel": "Dec. 14, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon",
-   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
+   "ort": "Dec. 14, 2026 Italian Speaking Business Operations Coordinator Portugal - Lisbon Save Job Button",
    "url": "https://careers.amgen.com/en/job/lisbon/italian-speaking-business-operations-coordinator/87/103868230480",
    "firma": "Amgen Capability Center Portugal"
   },
   {
    "titel": "Dec. 14, 2026 CRM Operations Specialist Portugal - Lisbon",
-   "ort": "38 Results for Lisbon Aug. 13, 2026 Corporate Audit Manager Portugal - Lisbon Save Job Button Dec. 14, 2026 Operations Performance & Reporting Analyst Portugal - Lisbon Save Job Button Dec. 14, 2026 Cloud Security Engine",
+   "ort": "Dec. 14, 2026 CRM Operations Specialist Portugal - Lisbon Save Job Button",
    "url": "https://careers.amgen.com/en/job/lisbon/crm-operations-specialist/87/101999675024",
    "firma": "Amgen Capability Center Portugal"
   },
@@ -1133,12 +1139,6 @@
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
    "ort": "COORDENAÇÃO OPERAÇÕES (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
    "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV387110ENGLOBALEXTERNAL/COORDENA%C3%87%C3%83O-OPERA%C3%87%C3%95ES-M-F",
-   "firma": "DHL Portugal"
-  },
-  {
-   "titel": "CUSTOMS CONTACT - DHL EXPRESS",
-   "ort": "CUSTOMS CONTACT - DHL EXPRESS Location Lisbon, Lisboa, Portugal Full-time O Customs Contact é responsável pelo contacto junto do cliente transmitindo e solicitando informação / documentação referente a todos os envios ex",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392083ENGLOBALEXTERNAL/CUSTOMS-CONTACT-DHL-EXPRESS",
    "firma": "DHL Portugal"
   },
   {
