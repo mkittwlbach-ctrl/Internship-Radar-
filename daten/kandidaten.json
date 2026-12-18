@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-17T11:21Z",
-  "datum": "2026-12-17",
+  "stand": "2026-12-18T09:58Z",
+  "datum": "2026-12-18",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 26,
-  "fehler": 3,
-  "stellen_lissabon": 835,
-  "kandidaten": 207,
-  "neu": 5,
-  "weg": 0
+  "ok": 145,
+  "leer": 24,
+  "fehler": 8,
+  "stellen_lissabon": 832,
+  "kandidaten": 208,
+  "neu": 6,
+  "weg": 26
  },
  "stellen": [
   {
@@ -71,6 +71,12 @@
    "titel": "Production Quality Intern",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
+   "titel": "UX Design Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -321,8 +327,20 @@
   },
   {
    "titel": "Junior Liquidity Metrics Analyst | Finance",
-   "ort": "Moscavide Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167612369",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110",
+   "firma": "Natixis in Portugal"
+  },
+  {
+   "titel": "Internal Auditor - Banking & CIB",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167716526",
+   "firma": "Natixis in Portugal"
+  },
+  {
+   "titel": "Internal Auditor - Quantitative Finance",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167719369",
    "firma": "Natixis in Portugal"
   },
   {
@@ -503,12 +521,6 @@
    "titel": "Devoteam Cyber Trust | Cybersecurity Analyst",
    "ort": "Lisboa  pt",
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000123731106",
-   "firma": "Devoteam Portugal"
-  },
-  {
-   "titel": "Telecom Sector | Quality Assurance Analyst",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000115463507",
    "firma": "Devoteam Portugal"
   },
   {
@@ -944,12 +956,6 @@
    "firma": "proSapient"
   },
   {
-   "titel": "Business Development Representative (BDR)",
-   "ort": "Customer Success Manager Team Portugal · Portugal · Fully Remote Sr. Merchant Partnerships & Affiliates Strategy & Corporate · Europe · Fully Remote Business Development Representative (BDR) Team Italy · Italy · Fully Re",
-   "url": "https://careers.coverflex.com/jobs/8812580-business-development-representative-bdr",
-   "firma": "Coverflex"
-  },
-  {
    "titel": "Partnerships",
    "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
    "url": "https://goparity.com/partnerships/sustainable-employee-benefits",
@@ -986,6 +992,12 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
+   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
    "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
    "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
@@ -1002,6 +1014,12 @@
    "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
    "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Corporate Sustainability and Inclusion Trainee (Curricular Internship)",
+   "ort": "Corporate Sustainability and Inclusion Trainee (Curricular Internship) Lisboa, Portugal Posted on: 17/12/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
+   "firma": "PwC Portugal"
   },
   {
    "titel": "Audit Assistant Associate - October 2027",
@@ -1022,12 +1040,6 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Corporate Sustainability and Inclusion Trainee",
-   "ort": "Corporate Sustainability and Inclusion Trainee Lisboa, Portugal Posted on: 02/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "Regulatory Assistant Associate",
    "ort": "Regulatory Assistant Associate Matosinhos, Portugal Posted on: 19/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/605?c=pwcportugal",
@@ -1043,12 +1055,6 @@
    "titel": "Public Policy Analyst (Junior) - January 2027",
    "ort": "Public Policy Analyst (Junior) - January 2027 Matosinhos, Portugal Posted on: 11/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/596?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "M&A Analyst",
-   "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1076,6 +1082,12 @@
    "firma": "Sixt"
   },
   {
+   "titel": "Agent IT Helpdesk International Franchise",
+   "ort": "View Agent IT Helpdesk International Franchise Full-time Lisbon, Portugal",
+   "url": "https://www.sixt.jobs/pt/jobs/860c45d4-cfe7-4177-912b-8ef681f31c99",
+   "firma": "Sixt"
+  },
+  {
    "titel": "Account Executive - French Speaking (m/f/d)",
    "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
@@ -1083,7 +1095,7 @@
   },
   {
    "titel": "Content Delivery Associate Lisbon, Lisbon District, Portugal",
-   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Business Analyst Lisbon, Lisbon District, Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbo",
+   "ort": "Content Delivery Associate Lisbon, Lisbon District, Portugal VIEW ROLE Senior Director EUIT, Finance Transformation and Product Experience Lisbon, Lisbon District, Portugal VIEW ROLE",
    "url": "https://careers.astrazeneca.com/job/lisbon/content-delivery-associate/7684/104466333472",
    "firma": "AstraZeneca (Global Hub Lisbon)"
   },
@@ -1119,13 +1131,13 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Archit",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Archit",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
@@ -1154,27 +1166,21 @@
    "firma": "Vorwerk Portugal"
   },
   {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 04, 2026 Marketing Assistant Oncology Regular, Full time General Manageme",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  },
-  {
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
-   "titel": "Sales Executive (all genders)",
-   "ort": "Sales Executive (all genders) Lisbon, PT Nov 27, 2026",
-   "url": "https://jobs.valantic.com/job/Lisbon-Sales-Executive-%28all-genders%29/1153083155/",
+   "titel": "SAP MM Consultant (all genders)",
+   "ort": "SAP MM Consultant (all genders) Lisbon, PT +1 more… Dec 18, 2026",
+   "url": "https://jobs.valantic.com/job/Lisbon-SAP-MM-Consultant-%28all-genders%29/1373584755/",
    "firma": "valantic Portugal (valantic BT)"
   },
   {
-   "titel": "SAP MM Consultant (all genders)",
-   "ort": "SAP MM Consultant (all genders) Lisbon, PT +1 more… Nov 19, 2026",
-   "url": "https://jobs.valantic.com/job/Lisbon-SAP-MM-Consultant-%28all-genders%29/1373584755/",
+   "titel": "Sales Executive (all genders)",
+   "ort": "Sales Executive (all genders) Lisbon, PT Nov 27, 2026",
+   "url": "https://jobs.valantic.com/job/Lisbon-Sales-Executive-%28all-genders%29/1153083155/",
    "firma": "valantic Portugal (valantic BT)"
   },
   {

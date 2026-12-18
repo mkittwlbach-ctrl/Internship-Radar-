@@ -1,46 +1,52 @@
 {
  "meta": {
-  "stand": "2026-12-17T11:21Z",
-  "datum": "2026-12-17",
+  "stand": "2026-12-18T09:58Z",
+  "datum": "2026-12-18",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 26,
-  "fehler": 3,
-  "stellen_lissabon": 835,
-  "kandidaten": 207,
-  "neu": 5,
-  "weg": 0
+  "ok": 145,
+  "leer": 24,
+  "fehler": 8,
+  "stellen_lissabon": 832,
+  "kandidaten": 208,
+  "neu": 6,
+  "weg": 26
  },
  "stellen": [
   {
+   "titel": "UX Design Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123",
+   "firma": "Emma – The Sleep Company"
+  },
+  {
    "titel": "Junior Liquidity Metrics Analyst | Finance",
-   "ort": "Moscavide Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167612369",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167819110",
    "firma": "Natixis in Portugal"
   },
   {
-   "titel": "IT Intern | Natixis Trainee Program 2027 S1",
-   "ort": "Moscavide Lisbon District pt",
-   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167610739",
+   "titel": "Internal Auditor - Banking & CIB",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167716526",
    "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Partner Operations Specialist",
-   "ort": "Lisboa Lisboa pt",
-   "url": "https://jobs.smartrecruiters.com/Devoteam/744000167629106",
-   "firma": "Devoteam Portugal"
+   "titel": "Internal Auditor - Quantitative Finance",
+   "ort": "Lisbon Lisbon District pt",
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167719369",
+   "firma": "Natixis in Portugal"
   },
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
+   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
-   "titel": "Cloud, Application & AI Security Analyst (m/f/d)",
-   "ort": "TECH & Engineering View Cloud, Application & AI Security Analyst (m/f/d) Fixed-term contract Lisbon, Portugal",
-   "url": "https://www.sixt.jobs/pt/jobs/872a8cb5-9201-4821-9d11-1fcd7a2bdacf",
+   "titel": "Agent IT Helpdesk International Franchise",
+   "ort": "View Agent IT Helpdesk International Franchise Full-time Lisbon, Portugal",
+   "url": "https://www.sixt.jobs/pt/jobs/860c45d4-cfe7-4177-912b-8ef681f31c99",
    "firma": "Sixt"
   }
  ]
