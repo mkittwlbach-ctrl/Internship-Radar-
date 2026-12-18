@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-18T09:58Z",
+  "stand": "2026-12-18T10:54Z",
   "datum": "2026-12-18",
   "fertig": true,
   "firmen": 177,
-  "ok": 145,
-  "leer": 24,
-  "fehler": 8,
-  "stellen_lissabon": 832,
-  "kandidaten": 208,
-  "neu": 6,
-  "weg": 26
+  "ok": 147,
+  "leer": 21,
+  "fehler": 9,
+  "stellen_lissabon": 829,
+  "kandidaten": 206,
+  "neu": 7,
+  "weg": 2
  },
  "stellen": [
   {
@@ -42,6 +42,12 @@
    "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
    "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "M&A Analyst",
+   "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
+   "firma": "PwC Portugal"
   },
   {
    "titel": "Agent IT Helpdesk International Franchise",

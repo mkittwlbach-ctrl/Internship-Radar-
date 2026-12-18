@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-18T09:58Z",
+  "stand": "2026-12-18T10:54Z",
   "datum": "2026-12-18",
   "fertig": true,
   "firmen": 177,
-  "ok": 145,
-  "leer": 24,
-  "fehler": 8,
-  "stellen_lissabon": 832,
-  "kandidaten": 208,
-  "neu": 6,
-  "weg": 26
+  "ok": 147,
+  "leer": 21,
+  "fehler": 9,
+  "stellen_lissabon": 829,
+  "kandidaten": 206,
+  "neu": 7,
+  "weg": 2
  },
  "stellen": [
   {
@@ -998,24 +998,6 @@
    "firma": "Bosch Portugal"
   },
   {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "Corporate Sustainability and Inclusion Trainee (Curricular Internship)",
    "ort": "Corporate Sustainability and Inclusion Trainee (Curricular Internship) Lisboa, Portugal Posted on: 17/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/616?c=pwcportugal",
@@ -1055,6 +1037,12 @@
    "titel": "Public Policy Analyst (Junior) - January 2027",
    "ort": "Public Policy Analyst (Junior) - January 2027 Matosinhos, Portugal Posted on: 11/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/596?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "M&A Analyst",
+   "ort": "M&A Analyst Matosinhos, Portugal Posted on: 06/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1131,13 +1119,13 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Archit",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Archit",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
