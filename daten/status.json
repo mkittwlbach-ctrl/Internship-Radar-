@@ -1,31 +1,31 @@
 {
  "meta": {
-  "stand": "2026-12-18T10:54Z",
-  "datum": "2026-12-18",
+  "stand": "2026-12-19T09:33Z",
+  "datum": "2026-12-19",
   "fertig": true,
   "firmen": 177,
-  "ok": 147,
-  "leer": 21,
-  "fehler": 9,
-  "stellen_lissabon": 829,
-  "kandidaten": 206,
-  "neu": 7,
-  "weg": 2
+  "ok": 142,
+  "leer": 27,
+  "fehler": 8,
+  "stellen_lissabon": 886,
+  "kandidaten": 229,
+  "neu": 40,
+  "weg": 40
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Inetum Portugal",
@@ -42,21 +42,14 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Kaizen Institute Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://kaizen.com/pt/carreiras-portugal/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "name": "Revolut",
+   "name": "Kearney",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "Revolut",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
@@ -67,7 +60,7 @@
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Browser: Error: Page.goto: net::ERR_CONNECTION_RESET at https://www.volkswagenautoeuropa.pt/carreiras/\nCall log:\n  - navigating to \"https://www.volkswagenautoeuropa.p"
+   "fehler": "Browser: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.volkswagenautoeuropa.pt/carreiras/\nCall log:\n  - navigating to \"https://www.volkswagenautoeuropa"
   },
   {
    "name": "ZEISS Portugal",
@@ -77,11 +70,11 @@
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Airbus",
+   "name": "Alvarez & Marsal Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -133,6 +126,20 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Doutor Finanças",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -168,6 +175,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -196,7 +210,28 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "SOMAÍ Pharmaceuticals",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -266,17 +301,10 @@
    "fehler": ""
   },
   {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -353,7 +381,7 @@
    "name": "Beyond Gravity",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -381,7 +409,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -402,7 +430,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -444,7 +472,7 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 74,
+   "treffer": 125,
    "fehler": ""
   },
   {
@@ -528,18 +556,11 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 141,
+   "treffer": 142,
    "fehler": ""
   },
   {
    "name": "Dott",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Doutor Finanças",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -570,14 +591,14 @@
    "name": "Efficio Consulting",
    "methode": "lever",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 28,
+   "treffer": 25,
    "fehler": ""
   },
   {
@@ -605,14 +626,14 @@
    "name": "Farfetch",
    "methode": "lever",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -675,7 +696,7 @@
    "name": "Greenvolt",
    "methode": "workable",
    "status": "ok",
-   "treffer": 16,
+   "treffer": 15,
    "fehler": ""
   },
   {
@@ -724,7 +745,7 @@
    "name": "Indie Campers",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 22,
+   "treffer": 20,
    "fehler": ""
   },
   {
@@ -742,7 +763,7 @@
    "fehler": ""
   },
   {
-   "name": "Kearney",
+   "name": "Kaizen Institute Portugal",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -777,13 +798,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -808,7 +822,7 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -875,13 +889,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 12,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -893,13 +900,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -927,7 +927,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 19,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -948,7 +948,7 @@
    "name": "PwC Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 23,
+   "treffer": 24,
    "fehler": ""
   },
   {
@@ -990,7 +990,7 @@
    "name": "Rydoo",
    "methode": "workable",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 4,
    "fehler": ""
   },
   {
@@ -1004,7 +1004,7 @@
    "name": "Salsify",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -1137,7 +1137,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1242,7 +1242,7 @@
    "name": "proSapient",
    "methode": "workable",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 8,
    "fehler": ""
   },
   {

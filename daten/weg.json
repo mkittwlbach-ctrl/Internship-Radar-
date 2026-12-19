@@ -1,31 +1,297 @@
 {
  "meta": {
-  "stand": "2026-12-18T10:54Z",
-  "datum": "2026-12-18",
+  "stand": "2026-12-19T09:33Z",
+  "datum": "2026-12-19",
   "fertig": true,
   "firmen": 177,
-  "ok": 147,
-  "leer": 21,
-  "fehler": 9,
-  "stellen_lissabon": 829,
-  "kandidaten": 206,
-  "neu": 7,
-  "weg": 2
+  "ok": 142,
+  "leer": 27,
+  "fehler": 8,
+  "stellen_lissabon": 886,
+  "kandidaten": 229,
+  "neu": 40,
+  "weg": 40
  },
  "stellen": [
   {
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Salesforce-Software-Engineer_R1050",
+   "url": "https://jobs.lever.co/emma-sleep/094aafff-9705-47f3-9b1b-e7a3136ea5ff",
    "erst": "2026-11-26",
-   "firma": "OutSystems",
-   "titel": "Lead Salesforce Software Engineer",
-   "zuletzt": "2026-12-16"
+   "firma": "Emma – The Sleep Company",
+   "titel": "Franchise Development Manager (German speaker)",
+   "zuletzt": "2026-12-18"
   },
   {
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Lead-Architect_R1840",
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8878429002",
    "erst": "2026-11-26",
-   "firma": "OutSystems",
-   "titel": "Lead Architect",
-   "zuletzt": "2026-12-16"
+   "firma": "Indie Campers",
+   "titel": "Fleet Management Specialist",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8883139002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Fleet Operations & Logistics Internship",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8883140002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Fleet Operations & Logistics Internship (French Speaker)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8883141002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Fleet Operations & Logistics Internship (German Speaker)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8883143002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Fleet Operations & Logistics Internship (Italian Speaker)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8883145002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Logistics Operations - Internship | Lisbon-Based",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8927950002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Fleet & Logistics Analyst",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8785437002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations Excellence – Intern",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8814929002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations Excellence – Intern (French Speaker) | Lisbon-Based",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8814923002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations Excellence – Intern (German Speaker) | Lisbon-Based",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8785436002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations Excellence – Intern (Italian Speaker)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8878433002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations & Performance Analyst (French Speaker) | Lisbon-Based",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8878434002",
+   "erst": "2026-11-26",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations & Performance Analyst (German Speaker) | Lisbon-Based",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://mbio.recruitee.com/o/intern-people-operations-partner-fmx",
+   "erst": "2026-11-26",
+   "firma": "Mercedes-Benz.io",
+   "titel": "Intern - People Operations Partner (f/m/x)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://apply.workable.com/j/C01E802078",
+   "erst": "2026-11-26",
+   "firma": "Greenvolt",
+   "titel": "Employee & Labour Relations Specialist",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/27b99d4e-0698-4486-b57c-98b810864619",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Talent Acquisition Partner (12 month Fixed Term Contract)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://apply.workable.com/j/5141CDA6FC",
+   "erst": "2026-11-26",
+   "firma": "Rydoo",
+   "titel": "SaaS Partner Development Manager - DACH and BENE (German Speaker)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://careers.amgen.com/en/job/lisbon/facilities-operations-and-performance-manager/87/103726673232",
+   "erst": "2026-11-26",
+   "firma": "Amgen Capability Center Portugal",
+   "titel": "Nov. 24, 2026 Facilities Operations & Performance Manager Portugal - Lisbon",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
+   "erst": "2026-11-28",
+   "firma": "Pleo",
+   "titel": "Financial Crimes Framework & Innovations Manager",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8965845002",
+   "erst": "2026-12-01",
+   "firma": "Indie Campers",
+   "titel": "Logistics Analyst",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8965848002",
+   "erst": "2026-12-01",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations Excellence",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8965847002",
+   "erst": "2026-12-01",
+   "firma": "Indie Campers",
+   "titel": "Regional Operations & Performance Analyst",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8965851002",
+   "erst": "2026-12-01",
+   "firma": "Indie Campers",
+   "titel": "Transport Operations Specialist",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://careers.amgen.com/en/job/lisbon/finance-manager-product-analytics-and-insights/87/103472823184",
+   "erst": "2026-12-04",
+   "firma": "Amgen Capability Center Portugal",
+   "titel": "Nov. 18, 2026 Finance Manager - Product Analytics and Insights Portugal - Lisbon",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff",
+   "erst": "2026-12-08",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Production Excellence Intern",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c",
+   "erst": "2026-12-09",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Global Quality Intern (Supplier & Customer Quality)",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/563471-en_GB+sap_btp",
+   "erst": "2026-12-14",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "OSS Architect Évora, VNG - Cais Gaia, Fundão, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/399414-en_GB+sap_btp",
+   "erst": "2026-12-14",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Packet Core Technical Project Manager Évora, Lisboa - Colombo, VNG - Cais Gaia, Fundão, VNG - Lake Towers + 1 Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/399068-en_GB+sap_btp",
+   "erst": "2026-12-14",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Core Network Customer Technical Project Manager - IMS/VoLTE Évora, VNG - Cais Gaia, Fundão, VNG - Lake Towers, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/577846-en_US+sap_btp",
+   "erst": "2026-12-15",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Knowledge Graph Engineer (Life Sciences) Fundão, Évora, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/562203-en_US+sap_btp",
+   "erst": "2026-12-15",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Telco Business/Technical Analyst Fundão, Évora, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/528664-en_GB+sap_btp",
+   "erst": "2026-12-15",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Test Manager Fundão, VNG - Cais Gaia, Évora, Lisboa - Expo, Lisboa - Colombo + 1 Quality Engineering & Testing Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/577818-en_US+sap_btp",
+   "erst": "2026-12-15",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Data Harmonization Engineer (Life Sciences) Fundão, Évora, VNG - Cais Gaia, Lisboa - Expo Data & AI Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/627?c=pwcportugal",
+   "erst": "2026-12-16",
+   "firma": "PwC Portugal",
+   "titel": "Business Transformation Manager",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/563060-en_GB+sap_btp",
+   "erst": "2026-12-17",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "PACO Solution Architect / Solution Designer Évora, Fundão, VNG - Cais Gaia, Lisboa - Expo Products & Systems Engineering Fixed Term Contract Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://jobs.lever.co/emma-sleep/0b987a9f-c040-4abc-a9c0-4ca205f702cf",
+   "erst": "2026-12-18",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Analytics Engineer",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/594889-en_GB+sap_btp",
+   "erst": "2026-12-18",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Analog IC Engineer - Semiconductors Lisboa - Expo, Fundão, VNG - Cais Gaia Products & Systems Engineering Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://www.capgemini.com/pt-en/jobs/463578-en_GB+sap_btp",
+   "erst": "2026-12-18",
+   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
+   "titel": "Business Development Manager - Engineering & Industry VNG - Cais Gaia, Lisboa - Expo Sales & Client Management & Solution Design Permanent Experienced Professionals",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/369?c=pwcportugal",
+   "erst": "2026-12-18",
+   "firma": "PwC Portugal",
+   "titel": "M&A Analyst",
+   "zuletzt": "2026-12-18"
   }
  ]
 }
