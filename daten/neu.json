@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-19T09:33Z",
+  "stand": "2026-12-19T10:26Z",
   "datum": "2026-12-19",
   "fertig": true,
   "firmen": 177,
-  "ok": 142,
-  "leer": 27,
-  "fehler": 8,
-  "stellen_lissabon": 886,
-  "kandidaten": 229,
-  "neu": 40,
-  "weg": 40
+  "ok": 139,
+  "leer": 24,
+  "fehler": 14,
+  "stellen_lissabon": 864,
+  "kandidaten": 223,
+  "neu": 38,
+  "weg": 0
  },
  "stellen": [
   {
@@ -240,18 +240,6 @@
    "ort": "Junior Internal Communications & Social Media Specialist Lisboa, Portugal Posted on: 18/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/628?c=pwcportugal",
    "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Salesforce Business Analyst | DCX-SFS / ABL VNG - Lake Towers, Lisboa - Colombo SaaS Solutions Permanent Experienced Professionals",
-   "ort": "Salesforce Business Analyst | DCX-SFS / ABL VNG - Lake Towers, Lisboa - Colombo SaaS Solutions Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/391394-en_US+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Business Analyst / Quality Assurance (ITSM / ITOM) Lisboa - Colombo, VNG - Lake Towers Business Analysis Permanent Experienced Professionals",
-   "ort": "Business Analyst / Quality Assurance (ITSM / ITOM) Lisboa - Colombo, VNG - Lake Towers Business Analysis Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/346767-en_US+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   }
  ]
 }

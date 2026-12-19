@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-19T09:33Z",
+  "stand": "2026-12-19T10:26Z",
   "datum": "2026-12-19",
   "fertig": true,
   "firmen": 177,
-  "ok": 142,
-  "leer": 27,
-  "fehler": 8,
-  "stellen_lissabon": 886,
-  "kandidaten": 229,
-  "neu": 40,
-  "weg": 40
+  "ok": 139,
+  "leer": 24,
+  "fehler": 14,
+  "stellen_lissabon": 864,
+  "kandidaten": 223,
+  "neu": 38,
+  "weg": 0
  },
  "stellen": [
   {
@@ -1100,30 +1100,6 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
-   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "Junior Internal Communications & Social Media Specialist",
    "ort": "Junior Internal Communications & Social Media Specialist Lisboa, Portugal Posted on: 18/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/628?c=pwcportugal",
@@ -1283,18 +1259,6 @@
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Salesforce Business Analyst | DCX-SFS / ABL VNG - Lake Towers, Lisboa - Colombo SaaS Solutions Permanent Experienced Professionals",
-   "ort": "Salesforce Business Analyst | DCX-SFS / ABL VNG - Lake Towers, Lisboa - Colombo SaaS Solutions Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/391394-en_US+sap_btp",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
-  },
-  {
-   "titel": "Business Analyst / Quality Assurance (ITSM / ITOM) Lisboa - Colombo, VNG - Lake Towers Business Analysis Permanent Experienced Professionals",
-   "ort": "Business Analyst / Quality Assurance (ITSM / ITOM) Lisboa - Colombo, VNG - Lake Towers Business Analysis Permanent Experienced Professionals",
-   "url": "https://www.capgemini.com/pt-en/jobs/346767-en_US+sap_btp",
    "firma": "Capgemini Portugal (inkl. Capgemini Invent)"
   },
   {
