@@ -1,18 +1,24 @@
 {
  "meta": {
-  "stand": "2026-12-20T09:40Z",
+  "stand": "2026-12-20T10:31Z",
   "datum": "2026-12-20",
   "fertig": true,
   "firmen": 177,
-  "ok": 147,
-  "leer": 21,
-  "fehler": 9,
-  "stellen_lissabon": 899,
-  "kandidaten": 228,
-  "neu": 2,
-  "weg": 21
+  "ok": 148,
+  "leer": 22,
+  "fehler": 7,
+  "stellen_lissabon": 893,
+  "kandidaten": 229,
+  "neu": 3,
+  "weg": 0
  },
  "stellen": [
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
   {
    "titel": "Integrated Insights Business Partner",
    "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",

@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-20T09:40Z",
+  "stand": "2026-12-20T10:31Z",
   "datum": "2026-12-20",
   "fertig": true,
   "firmen": 177,
-  "ok": 147,
-  "leer": 21,
-  "fehler": 9,
-  "stellen_lissabon": 899,
-  "kandidaten": 228,
-  "neu": 2,
-  "weg": 21
+  "ok": 148,
+  "leer": 22,
+  "fehler": 7,
+  "stellen_lissabon": 893,
+  "kandidaten": 229,
+  "neu": 3,
+  "weg": 0
  },
  "firmen": [
   {
@@ -56,25 +56,11 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
    "name": "Volkswagen Autoeuropa",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Browser: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.volkswagenautoeuropa.pt/carreiras/\nCall log:\n  - navigating to \"https://www.volkswagenautoeuropa"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Atlys",
@@ -208,6 +194,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -381,7 +374,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 13,
    "fehler": ""
   },
   {
@@ -402,7 +395,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -966,6 +959,13 @@
    "fehler": ""
   },
   {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Riskified",
    "methode": "browser",
    "status": "ok",
@@ -1137,7 +1137,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
