@@ -1,245 +1,29 @@
 {
  "meta": {
-  "stand": "2026-12-19T10:26Z",
-  "datum": "2026-12-19",
+  "stand": "2026-12-20T09:40Z",
+  "datum": "2026-12-20",
   "fertig": true,
   "firmen": 177,
-  "ok": 139,
-  "leer": 24,
-  "fehler": 14,
-  "stellen_lissabon": 864,
-  "kandidaten": 223,
-  "neu": 38,
-  "weg": 0
+  "ok": 147,
+  "leer": 21,
+  "fehler": 9,
+  "stellen_lissabon": 899,
+  "kandidaten": 228,
+  "neu": 2,
+  "weg": 21
  },
  "stellen": [
   {
-   "titel": "Global Operations Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/a19c2a44-16f1-405b-900f-1aa11dcdb6b8",
-   "firma": "Emma – The Sleep Company"
+   "titel": "Integrated Insights Business Partner",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
+   "firma": "Novartis Portugal"
   },
   {
-   "titel": "Fleet Operations & Logistics Internship",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993050002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Fleet Operations & Logistics Internship (French Speaker) / Lisbon Based",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993020002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Fleet Operations & Logistics Internship (German Speaker) / Lisbon Based",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993023002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Fleet Operations & Logistics Internship (Italian Speaker) / Lisbon Based",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993025002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Logistics Analyst",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993014002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Logistics Operations - Internship",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993030002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Fleet & Logistics Analyst",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993009002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Fleet & Logistics Analyst (French Speaker) - Lisbon Based",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993006002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Fleet & Logistics Analyst (German Speaker) - Lisbon Based",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8992995002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Operations Excellence Analyst",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8992997002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Operations Excellence – Intern",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993042002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Operations Excellence – Intern (French Speaker) | Lisbon-Based",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993043002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Operations Excellence – Intern (Italian Speaker)",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993046002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Regional Operations & Performance Analyst (French Speaker) | Lisbon-Based",
-   "ort": "Lisbon",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8993002002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "Transport Operations Specialist",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/indiecampers-linkedin/jobs/8992999002",
-   "firma": "Indie Campers"
-  },
-  {
-   "titel": "RevOps Performance Analyst",
-   "ort": "Madrid / Lisbon",
-   "url": "https://jobs.ashbyhq.com/pleo/b4e92b9e-3c46-44f8-ad28-8e430e254a44",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Digital Onboarding Associate - Lisbon / Madrid",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Sales Operations Analyst",
-   "ort": "Lisbon / London / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Call Center Sales Coach - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238827003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Chefe de Vendas (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238846003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Coach de Vendas (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238852003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Contact Center Sales Coach - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238826003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Contact Center Sales Trainer & Coach - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238828003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Contact Center Supervisor - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238824003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Coordenador Comercial (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238843003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Coordenador de Contact Center (Vendas) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238848003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Coordenador de Televendas - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238845003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Coordenador de Vendas (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238844003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Responsável Comercial (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238837003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Responsável de Apoio ao Cliente (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238853003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Responsável de Contact Center - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238849003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Responsável de Televendas - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238839003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Responsável de Vendas (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238838003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Sales Coach (Contact Center) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238830003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Supervisor de Contact Center (Vendas) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238850003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Team Leader de Contact Center (Vendas) - ComparaJá",
-   "ort": "Lisbon, Portugal",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8238851003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Junior Internal Communications & Social Media Specialist",
-   "ort": "Junior Internal Communications & Social Media Specialist Lisboa, Portugal Posted on: 18/12/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/628?c=pwcportugal",
-   "firma": "PwC Portugal"
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
   }
  ]
 }
