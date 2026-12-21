@@ -1,35 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-20T10:31Z",
-  "datum": "2026-12-20",
+  "stand": "2026-12-21T11:02Z",
+  "datum": "2026-12-21",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 893,
-  "kandidaten": 229,
-  "neu": 3,
-  "weg": 0
+  "ok": 146,
+  "leer": 26,
+  "fehler": 5,
+  "stellen_lissabon": 859,
+  "kandidaten": 219,
+  "neu": 0,
+  "weg": 42
  },
- "stellen": [
-  {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
-  }
- ]
+ "stellen": []
 }

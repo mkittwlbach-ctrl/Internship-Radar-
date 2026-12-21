@@ -1,25 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-20T10:31Z",
-  "datum": "2026-12-20",
+  "stand": "2026-12-21T11:02Z",
+  "datum": "2026-12-21",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 893,
-  "kandidaten": 229,
-  "neu": 3,
-  "weg": 0
+  "ok": 146,
+  "leer": 26,
+  "fehler": 5,
+  "stellen_lissabon": 859,
+  "kandidaten": 219,
+  "neu": 0,
+  "weg": 42
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -28,18 +21,18 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
    "name": "Glovo / Delivery Hero",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "Hovione",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Browser: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://en-careers-hovione.icims.com/jobs/intro?hashed=-625949426\nCall log:\n  - navigating to \"https://en-car"
   },
   {
    "name": "Inetum Portugal",
@@ -56,11 +49,18 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Volkswagen Autoeuropa",
+   "name": "Airbus",
    "methode": "browser",
-   "status": "fehler",
+   "status": "leer",
    "treffer": 0,
-   "fehler": "Browser: Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.volkswagenautoeuropa.pt/carreiras/\nCall log:\n  - navigating to \"https://www.volkswagenautoeuropa"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -119,6 +119,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -133,13 +140,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Hovione",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Jungle AI",
    "methode": "browser",
    "status": "leer",
@@ -147,7 +147,7 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Landing.jobs",
+   "name": "Lime",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -168,7 +168,21 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Otovo",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -259,13 +273,6 @@
    "fehler": ""
   },
   {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -290,7 +297,7 @@
    "name": "AstraZeneca (Global Hub Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -304,7 +311,7 @@
    "name": "Axians Digital Consulting Portugal",
    "methode": "teamtailor",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -374,7 +381,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -395,7 +402,7 @@
    "name": "Capgemini Portugal (inkl. Capgemini Invent)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -521,7 +528,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 142,
+   "treffer": 140,
    "fehler": ""
   },
   {
@@ -563,7 +570,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 25,
+   "treffer": 23,
    "fehler": ""
   },
   {
@@ -598,7 +605,7 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 7,
    "fehler": ""
   },
   {
@@ -668,7 +675,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -756,6 +763,13 @@
    "fehler": ""
   },
   {
+   "name": "Landing.jobs",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 4,
+   "fehler": ""
+  },
+  {
    "name": "Lighthouse",
    "methode": "greenhouse",
    "status": "ok",
@@ -763,17 +777,10 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -840,13 +847,6 @@
    "fehler": ""
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 7,
-   "fehler": ""
-  },
-  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -886,13 +886,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -941,7 +934,7 @@
    "name": "PwC Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 24,
+   "treffer": 23,
    "fehler": ""
   },
   {
@@ -1173,6 +1166,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 4,
+   "fehler": ""
+  },
+  {
+   "name": "Volkswagen Autoeuropa",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
