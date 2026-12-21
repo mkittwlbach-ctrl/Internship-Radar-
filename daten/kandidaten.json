@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-21T11:02Z",
+  "stand": "2026-12-21T12:28Z",
   "datum": "2026-12-21",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 26,
-  "fehler": 5,
-  "stellen_lissabon": 859,
-  "kandidaten": 219,
-  "neu": 0,
-  "weg": 42
+  "ok": 149,
+  "leer": 20,
+  "fehler": 8,
+  "stellen_lissabon": 879,
+  "kandidaten": 220,
+  "neu": 1,
+  "weg": 0
  },
  "stellen": [
   {
@@ -287,12 +287,6 @@
    "titel": "Procurement Analyst",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/E328463006",
-   "firma": "Greenvolt"
-  },
-  {
-   "titel": "Risk Trainee",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/B5808F824D",
    "firma": "Greenvolt"
   },
   {
@@ -1232,6 +1226,12 @@
    "firma": "Vorwerk Portugal"
   },
   {
+   "titel": "Integrated Insights Business Partner",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Marketing Assistant Oncology Regular, Full time General Management Portugal Sintra Dec 16, 2026 Data, Analytics & Platforms Manager -Temporary Temporary (Fixed",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
+   "firma": "Novartis Portugal"
+  },
+  {
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
@@ -1308,6 +1308,12 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

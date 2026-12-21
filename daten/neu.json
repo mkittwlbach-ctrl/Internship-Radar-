@@ -1,16 +1,23 @@
 {
  "meta": {
-  "stand": "2026-12-21T11:02Z",
+  "stand": "2026-12-21T12:28Z",
   "datum": "2026-12-21",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 26,
-  "fehler": 5,
-  "stellen_lissabon": 859,
-  "kandidaten": 219,
-  "neu": 0,
-  "weg": 42
+  "ok": 149,
+  "leer": 20,
+  "fehler": 8,
+  "stellen_lissabon": 879,
+  "kandidaten": 220,
+  "neu": 1,
+  "weg": 0
  },
- "stellen": []
+ "stellen": [
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
+  }
+ ]
 }
