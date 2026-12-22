@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-21T12:28Z",
-  "datum": "2026-12-21",
+  "stand": "2026-12-22T10:37Z",
+  "datum": "2026-12-22",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 20,
-  "fehler": 8,
-  "stellen_lissabon": 879,
-  "kandidaten": 220,
-  "neu": 1,
-  "weg": 0
+  "ok": 150,
+  "leer": 23,
+  "fehler": 4,
+  "stellen_lissabon": 882,
+  "kandidaten": 222,
+  "neu": 8,
+  "weg": 27
  },
  "stellen": [
   {
@@ -47,12 +47,6 @@
    "titel": "Junior Marketing Manager - France",
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/34f070e7-e652-4c92-9513-e12c38ff3eb4",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Operations Account Manager",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/771f6635-446e-4a8e-b523-b73ffcb8a308",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -176,9 +170,9 @@
    "firma": "Web Summit"
   },
   {
-   "titel": "Digital Analyst Sales (f/m/x)",
+   "titel": "Product Owner (f/m/x)",
    "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
-   "url": "https://mbio.recruitee.com/o/digital-analyst-sales-fmx",
+   "url": "https://mbio.recruitee.com/o/product-owner-fmx-1",
    "firma": "Mercedes-Benz.io"
   },
   {
@@ -281,12 +275,6 @@
    "titel": "Operational Asset Data & Reporting Analyst",
    "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
    "url": "https://apply.workable.com/j/B8977AD215",
-   "firma": "Greenvolt"
-  },
-  {
-   "titel": "Procurement Analyst",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/E328463006",
    "firma": "Greenvolt"
   },
   {
@@ -1046,6 +1034,12 @@
    "firma": "proSapient"
   },
   {
+   "titel": "Survey Associate",
+   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
+   "url": "https://apply.workable.com/j/868226FBD1",
+   "firma": "proSapient"
+  },
+  {
    "titel": "Partnerships",
    "ort": "Rua Marquês de Fronteira 8 4º Esq 1070-289 Lisboa Portugal COMPANIES Apply for funding Partnerships Corporate gift cards HELP Help centre Customer Support Contacts GOPARITY About Impact report Impact Angels Club INVESTOR",
    "url": "https://goparity.com/partnerships/sustainable-employee-benefits",
@@ -1082,6 +1076,42 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
+   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "IT Change Management Analyst",
+   "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "GRC & AI Security Consultant",
+   "ort": "GRC & AI Security Consultant Matosinhos, Portugal Posted on: 21/12/2026 – Application Deadline: 05/01/2027",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/630?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
    "titel": "Junior Internal Communications & Social Media Specialist",
    "ort": "Junior Internal Communications & Social Media Specialist Lisboa, Portugal Posted on: 18/12/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/628?c=pwcportugal",
@@ -1112,18 +1142,6 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Transaction Monitoring Consultant",
-   "ort": "Transaction Monitoring Consultant Matosinhos, Portugal Posted on: 11/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/599?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "Public Policy Analyst (Junior) - January 2027",
-   "ort": "Public Policy Analyst (Junior) - January 2027 Matosinhos, Portugal Posted on: 11/11/2026 – Application Deadline: -",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/596?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "mail_outline Contact us",
    "ort": "list_alt Submit RFP mail_outline Contact us Portugal (EN) expand_more",
    "url": "https://kpmg.com/pt/en/contact/general-contact.html",
@@ -1137,7 +1155,7 @@
   },
   {
    "titel": "Communication Trainee (F/M/X)",
-   "ort": "RPA Developer Trainee (H/M/X) Portugal - Lisbon, PT Information Technology Internship Communication Trainee (F/M/X) Portugal - Lisbon, PT Administration Internship",
+   "ort": "Communication Trainee (F/M/X) Portugal - Lisbon, PT Administration Internship",
    "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
    "firma": "Solvay"
   },
@@ -1148,8 +1166,8 @@
    "firma": "Sixt"
   },
   {
-   "titel": "Agent IT Helpdesk International Franchise",
-   "ort": "View Agent IT Helpdesk International Franchise Full-time Lisbon, Portugal",
+   "titel": "Agent IT Helpdesk International Franchise (m/f/d)",
+   "ort": "TECH & Engineering View Agent IT Helpdesk International Franchise (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/860c45d4-cfe7-4177-912b-8ef681f31c99",
    "firma": "Sixt"
   },
@@ -1190,15 +1208,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1227,7 +1245,7 @@
   },
   {
    "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Marketing Assistant Oncology Regular, Full time General Management Portugal Sintra Dec 16, 2026 Data, Analytics & Platforms Manager -Temporary Temporary (Fixed",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
    "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
    "firma": "Novartis Portugal"
   },
@@ -1308,12 +1326,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
