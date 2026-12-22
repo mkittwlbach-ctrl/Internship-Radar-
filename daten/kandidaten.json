@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-22T10:37Z",
+  "stand": "2026-12-22T12:14Z",
   "datum": "2026-12-22",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 23,
-  "fehler": 4,
-  "stellen_lissabon": 882,
-  "kandidaten": 222,
-  "neu": 8,
-  "weg": 27
+  "ok": 146,
+  "leer": 26,
+  "fehler": 5,
+  "stellen_lissabon": 864,
+  "kandidaten": 221,
+  "neu": 14,
+  "weg": 0
  },
  "stellen": [
   {
@@ -628,7 +628,7 @@
   {
    "titel": "Assistente Comercial de Energia",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793413003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241506003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -718,13 +718,13 @@
   {
    "titel": "Consultor Comercial de Energia - Contact Center",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793411003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241507003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "Consultor de Energia",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793414003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241508003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -784,7 +784,7 @@
   {
    "titel": "Energy Sales Advisor",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7793415003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241510003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -820,7 +820,7 @@
   {
    "titel": "Inside Sales | Energy",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788350003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241511003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -916,7 +916,7 @@
   {
    "titel": "Sales Assistant | Energy",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/7788351003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241512003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -1094,15 +1094,15 @@
    "firma": "Bosch Portugal"
   },
   {
-   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
-   "ort": "Estágio Extracurricular | Recursos Humanos (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "SOC L1 Analyst",
+   "ort": "SOC L1 Analyst Lisboa, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/620?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -1242,12 +1242,6 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",

@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-22T10:37Z",
+  "stand": "2026-12-22T12:14Z",
   "datum": "2026-12-22",
   "fertig": true,
   "firmen": 177,
-  "ok": 150,
-  "leer": 23,
-  "fehler": 4,
-  "stellen_lissabon": 882,
-  "kandidaten": 222,
-  "neu": 8,
-  "weg": 27
+  "ok": 146,
+  "leer": 26,
+  "fehler": 5,
+  "stellen_lissabon": 864,
+  "kandidaten": 221,
+  "neu": 14,
+  "weg": 0
  },
  "firmen": [
   {
@@ -40,6 +40,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
   },
   {
    "name": "Airbus",
@@ -140,6 +147,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -154,7 +168,21 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Otovo",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -360,7 +388,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -584,7 +612,7 @@
    "name": "Feedzai",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -756,13 +784,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -833,13 +854,6 @@
    "fehler": ""
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 6,
-   "fehler": ""
-  },
-  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -879,13 +893,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -949,13 +956,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 5,
    "fehler": ""
   },
   {
