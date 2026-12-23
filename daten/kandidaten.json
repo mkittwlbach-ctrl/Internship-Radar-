@@ -1,24 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-22T12:14Z",
-  "datum": "2026-12-22",
+  "stand": "2026-12-23T10:39Z",
+  "datum": "2026-12-23",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 26,
-  "fehler": 5,
-  "stellen_lissabon": 864,
-  "kandidaten": 221,
-  "neu": 14,
-  "weg": 0
+  "ok": 139,
+  "leer": 21,
+  "fehler": 17,
+  "stellen_lissabon": 846,
+  "kandidaten": 222,
+  "neu": 5,
+  "weg": 24
  },
  "stellen": [
-  {
-   "titel": "Partnerships, Sales Internship",
-   "ort": "Lisbon",
-   "url": "https://jobs.ashbyhq.com/Bounce/e964c39c-6006-4941-a139-22370ca945ab",
-   "firma": "Bounce"
-  },
   {
    "titel": "Market Launcher, Sales Internship",
    "ort": "Lisbon",
@@ -170,6 +164,12 @@
    "firma": "Web Summit"
   },
   {
+   "titel": "Junior People Insights Analyst (f/m/x)",
+   "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
+   "url": "https://mbio.recruitee.com/o/junior-people-insights-analyst-fmx",
+   "firma": "Mercedes-Benz.io"
+  },
+  {
    "titel": "Product Owner (f/m/x)",
    "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
    "url": "https://mbio.recruitee.com/o/product-owner-fmx-1",
@@ -180,6 +180,12 @@
    "ort": "In-Office",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008",
    "firma": "Cloudflare"
+  },
+  {
+   "titel": "Product Manager, Thrive",
+   "ort": "Remote - Portugal",
+   "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4562247009",
+   "firma": "Sword Health"
   },
   {
    "titel": "GTM Operations Coordinator",
@@ -522,6 +528,18 @@
    "ort": "Lisboa Lisboa Portugal",
    "url": "https://bearingpointportugal.teamtailor.com/jobs/8447541-microsoft-dynamics-365-technical-consultant",
    "firma": "BearingPoint Portugal"
+  },
+  {
+   "titel": "SAP FI-AR Consultant",
+   "ort": "Lisboa Portugal \n            Porto Portugal",
+   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8936264-sap-fi-ar-consultant",
+   "firma": "Axians Digital Consulting Portugal"
+  },
+  {
+   "titel": "SAP CO/PS Consultant",
+   "ort": "Lisboa Portugal \n            Porto Portugal",
+   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8935930-sap-co-ps-consultant",
+   "firma": "Axians Digital Consulting Portugal"
   },
   {
    "titel": "SAP HCM Consultant",
@@ -1076,24 +1094,6 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
-   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
@@ -1208,15 +1208,15 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-Touch Operations Expert (m/f/d) for",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -1262,14 +1262,20 @@
    "firma": "valantic Portugal (valantic BT)"
   },
   {
+   "titel": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon",
+   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
+   "url": "https://careers.celfocus.com/jobs/8937137-data-analyst",
+   "firma": "Celfocus"
+  },
+  {
    "titel": "Application Security Analyst SH Application Security · Lisbon, Porto",
-   "ort": "Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst S",
+   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
    "url": "https://careers.celfocus.com/jobs/8450993-application-security-analyst",
    "firma": "Celfocus"
   },
   {
    "titel": "Application Security | Curricular Internship SH Application Security · Lisbon, Porto",
-   "ort": "Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundations | Business Data · Lisbon, Porto Application Security Analyst S",
+   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
   },

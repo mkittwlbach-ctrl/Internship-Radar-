@@ -1,101 +1,47 @@
 {
  "meta": {
-  "stand": "2026-12-22T12:14Z",
-  "datum": "2026-12-22",
+  "stand": "2026-12-23T10:39Z",
+  "datum": "2026-12-23",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 26,
-  "fehler": 5,
-  "stellen_lissabon": 864,
-  "kandidaten": 221,
-  "neu": 14,
-  "weg": 0
+  "ok": 139,
+  "leer": 21,
+  "fehler": 17,
+  "stellen_lissabon": 846,
+  "kandidaten": 222,
+  "neu": 5,
+  "weg": 24
  },
  "stellen": [
   {
-   "titel": "Product Owner (f/m/x)",
+   "titel": "Junior People Insights Analyst (f/m/x)",
    "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
-   "url": "https://mbio.recruitee.com/o/product-owner-fmx-1",
+   "url": "https://mbio.recruitee.com/o/junior-people-insights-analyst-fmx",
    "firma": "Mercedes-Benz.io"
   },
   {
-   "titel": "Assistente Comercial de Energia",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241506003",
-   "firma": "ComparaJá (CEG)"
+   "titel": "Product Manager, Thrive",
+   "ort": "Remote - Portugal",
+   "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4562247009",
+   "firma": "Sword Health"
   },
   {
-   "titel": "Consultor Comercial de Energia - Contact Center",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241507003",
-   "firma": "ComparaJá (CEG)"
+   "titel": "SAP FI-AR Consultant",
+   "ort": "Lisboa Portugal \n            Porto Portugal",
+   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8936264-sap-fi-ar-consultant",
+   "firma": "Axians Digital Consulting Portugal"
   },
   {
-   "titel": "Consultor de Energia",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241508003",
-   "firma": "ComparaJá (CEG)"
+   "titel": "SAP CO/PS Consultant",
+   "ort": "Lisboa Portugal \n            Porto Portugal",
+   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8935930-sap-co-ps-consultant",
+   "firma": "Axians Digital Consulting Portugal"
   },
   {
-   "titel": "Energy Sales Advisor",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241510003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Inside Sales | Energy",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241511003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Sales Assistant | Energy",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8241512003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Survey Associate",
-   "ort": "Lisbon Lisbon Portugal Lisbon Portugal",
-   "url": "https://apply.workable.com/j/868226FBD1",
-   "firma": "proSapient"
-  },
-  {
-   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
-   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "IT Change Management Analyst",
-   "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "SOC L1 Analyst",
-   "ort": "SOC L1 Analyst Lisboa, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/620?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
-   "titel": "GRC & AI Security Consultant",
-   "ort": "GRC & AI Security Consultant Matosinhos, Portugal Posted on: 21/12/2026 – Application Deadline: 05/01/2027",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/630?c=pwcportugal",
-   "firma": "PwC Portugal"
+   "titel": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon",
+   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
+   "url": "https://careers.celfocus.com/jobs/8937137-data-analyst",
+   "firma": "Celfocus"
   }
  ]
 }
