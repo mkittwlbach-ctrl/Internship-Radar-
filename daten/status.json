@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-23T10:39Z",
+  "stand": "2026-12-23T11:59Z",
   "datum": "2026-12-23",
   "fertig": true,
   "firmen": 177,
-  "ok": 139,
-  "leer": 21,
-  "fehler": 17,
-  "stellen_lissabon": 846,
-  "kandidaten": 222,
+  "ok": 137,
+  "leer": 22,
+  "fehler": 18,
+  "stellen_lissabon": 841,
+  "kandidaten": 221,
   "neu": 5,
-  "weg": 24
+  "weg": 0
  },
  "firmen": [
   {
@@ -75,6 +75,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://theheinekencompany-rmk.jobs.hr.cloud.sap/Portugal/go/Sales-Portugal-%28Engli"
+  },
+  {
+   "name": "Hiscox (Lisbon)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Zeitlimit 100 s"
   },
   {
    "name": "Hovione",
@@ -245,6 +252,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "OutSystems",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
    "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
@@ -325,7 +339,7 @@
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -395,7 +409,7 @@
    "name": "Bloq.it",
    "methode": "teamtailor",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -707,13 +721,6 @@
    "fehler": ""
   },
   {
-   "name": "Hiscox (Lisbon)",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Holidu",
    "methode": "browser",
    "status": "ok",
@@ -875,13 +882,6 @@
    "fehler": ""
   },
   {
-   "name": "OutSystems",
-   "methode": "workday",
-   "status": "ok",
-   "treffer": 12,
-   "fehler": ""
-  },
-  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -920,7 +920,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 19,
    "fehler": ""
   },
   {

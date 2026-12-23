@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-23T10:39Z",
+  "stand": "2026-12-23T11:59Z",
   "datum": "2026-12-23",
   "fertig": true,
   "firmen": 177,
-  "ok": 139,
-  "leer": 21,
-  "fehler": 17,
-  "stellen_lissabon": 846,
-  "kandidaten": 222,
+  "ok": 137,
+  "leer": 22,
+  "fehler": 18,
+  "stellen_lissabon": 841,
+  "kandidaten": 221,
   "neu": 5,
-  "weg": 24
+  "weg": 0
  },
  "stellen": [
   {
@@ -506,30 +506,6 @@
    "firma": "Powerdot"
   },
   {
-   "titel": "Principal AI Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-AI-Engineer_R1765-1",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Principal Software Engineer",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-Software-Engineer_R1826",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Cloud Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer_R1641",
-   "firma": "OutSystems"
-  },
-  {
-   "titel": "Senior Security Engineer - Application Security",
-   "ort": "Portugal - Remote",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer---Application-Security_R1655",
-   "firma": "OutSystems"
-  },
-  {
    "titel": "Senior Solution Consultant",
    "ort": "Lisbon",
    "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8193682",
@@ -630,6 +606,12 @@
    "ort": "Remote job Lisbon Portugal",
    "url": "https://transperfect.com/o/webtoon-freelance-traditional-chinese-taiwan-webtoon-typesetter",
    "firma": "Unbabel"
+  },
+  {
+   "titel": "Release Manager",
+   "ort": "Lisbon, Portugal Lisbon Portugal \n           Porto, Portugal Porto Portugal",
+   "url": "https://bloqit.teamtailor.com/jobs/8939733-release-manager",
+   "firma": "Bloq.it"
   },
   {
    "titel": "Senior Electronics Engineer",
@@ -1250,12 +1232,6 @@
    "firma": "Pleo"
   },
   {
-   "titel": "Digital Onboarding Associate - Lisbon / Madrid",
-   "ort": "Lisbon / Madrid",
-   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "firma": "Pleo"
-  },
-  {
    "titel": "Staff Analytics Engineer",
    "ort": "United Kingdom / Denmark / Portugal / Spain",
    "url": "https://jobs.ashbyhq.com/pleo/f7088170-f17d-4eb1-b6e8-cb947d2bb769",
@@ -1326,12 +1302,6 @@
    "ort": "United Kingdom / Denmark / Portugal / Spain",
    "url": "https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13",
    "firma": "Pleo"
-  },
-  {
-   "titel": "Network Deployment Build Lead, DCC - GND - Infra Network Delivery",
-   "ort": "Lisbon, PRT",
-   "url": "https://www.amazon.jobs/en/jobs/10629596/network-deployment-build-lead-dcc-gnd-infra-network-delivery",
-   "firma": "Amazon / AWS Portugal"
   },
   {
    "titel": "Network Deployment Build Lead, DCC - GND - Infra Network Delivery",
@@ -3651,44 +3621,44 @@
   },
   {
    "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Risk Experience Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Performance & Reliability Spain",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
