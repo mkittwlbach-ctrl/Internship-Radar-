@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-23T11:59Z",
-  "datum": "2026-12-23",
+  "stand": "2026-12-24T10:48Z",
+  "datum": "2026-12-24",
   "fertig": true,
   "firmen": 177,
-  "ok": 137,
+  "ok": 148,
   "leer": 22,
-  "fehler": 18,
-  "stellen_lissabon": 841,
-  "kandidaten": 221,
-  "neu": 5,
-  "weg": 0
+  "fehler": 7,
+  "stellen_lissabon": 863,
+  "kandidaten": 224,
+  "neu": 2,
+  "weg": 19
  },
  "firmen": [
   {
@@ -26,62 +26,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Belfius (Technology & Operations Hub Lisbon)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.belfius.be/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "name": "Beyond Gravity",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.beyondgravity.com/search/?q=intern&locationsearch=Lisbon\", waiting u"
-  },
-  {
-   "name": "Bosch Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bosch.com/pt/?country=pt\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Glovo / Delivery Hero",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
-   "name": "Grünenthal (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.grunenthal.com/go/Location-Portugal/4707101/\", waiting until \"domcon"
-  },
-  {
-   "name": "HEINEKEN Portugal (Sociedade Central de Cervejas)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://theheinekencompany-rmk.jobs.hr.cloud.sap/Portugal/go/Sales-Portugal-%28Engli"
-  },
-  {
-   "name": "Hiscox (Lisbon)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Zeitlimit 100 s"
   },
   {
    "name": "Hovione",
@@ -105,28 +49,7 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Nestlé Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobdetails.nestle.com/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "name": "Novo Nordisk Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Browser: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.novonordisk.com/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
-   "name": "Schneider Electric Portugal",
+   "name": "Minsait (Indra) Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
@@ -138,13 +61,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -203,6 +119,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -224,7 +147,7 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
+   "name": "Landing.jobs",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -238,7 +161,7 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Novartis Portugal",
+   "name": "Nestlé Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -252,13 +175,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
-  },
-  {
    "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
@@ -267,6 +183,13 @@
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -336,6 +259,13 @@
    "fehler": ""
   },
   {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -353,7 +283,7 @@
    "name": "Amplemarket",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -406,6 +336,20 @@
    "fehler": ""
   },
   {
+   "name": "Belfius (Technology & Operations Hub Lisbon)",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Beyond Gravity",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
+   "fehler": ""
+  },
+  {
    "name": "Bloq.it",
    "methode": "teamtailor",
    "status": "ok",
@@ -424,6 +368,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Bosch Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -521,7 +472,7 @@
    "name": "DHL Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -612,7 +563,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 21,
+   "treffer": 18,
    "fehler": ""
   },
   {
@@ -693,6 +644,13 @@
    "fehler": ""
   },
   {
+   "name": "Glovo / Delivery Hero",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Goparity",
    "methode": "browser",
    "status": "ok",
@@ -714,7 +672,28 @@
    "fehler": ""
   },
   {
+   "name": "Grünenthal (Lisbon Hub)",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 10,
+   "fehler": ""
+  },
+  {
+   "name": "HEINEKEN Portugal (Sociedade Central de Cervejas)",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Henkel Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Hiscox (Lisbon)",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -731,7 +710,7 @@
    "name": "Indie Campers",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -784,17 +763,17 @@
    "fehler": ""
   },
   {
-   "name": "Landing.jobs",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 4,
-   "fehler": ""
-  },
-  {
    "name": "Lighthouse",
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -822,18 +801,11 @@
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 7,
    "fehler": ""
   },
   {
    "name": "Microsoft Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Minsait (Indra) Portugal",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -868,6 +840,20 @@
    "fehler": ""
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 7,
+   "fehler": ""
+  },
+  {
+   "name": "Novo Nordisk Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Oliver Wyman",
    "methode": "browser",
    "status": "ok",
@@ -879,6 +865,13 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -920,7 +913,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 19,
+   "treffer": 18,
    "fehler": ""
   },
   {
@@ -953,6 +946,13 @@
   },
   {
    "name": "Remote",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -997,7 +997,7 @@
    "name": "Salsify",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -1151,7 +1151,7 @@
    "name": "Valtech Portugal",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 6,
+   "treffer": 5,
    "fehler": ""
   },
   {

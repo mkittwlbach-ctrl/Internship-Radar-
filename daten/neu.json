@@ -1,47 +1,29 @@
 {
  "meta": {
-  "stand": "2026-12-23T11:59Z",
-  "datum": "2026-12-23",
+  "stand": "2026-12-24T10:48Z",
+  "datum": "2026-12-24",
   "fertig": true,
   "firmen": 177,
-  "ok": 137,
+  "ok": 148,
   "leer": 22,
-  "fehler": 18,
-  "stellen_lissabon": 841,
-  "kandidaten": 221,
-  "neu": 5,
-  "weg": 0
+  "fehler": 7,
+  "stellen_lissabon": 863,
+  "kandidaten": 224,
+  "neu": 2,
+  "weg": 19
  },
  "stellen": [
   {
-   "titel": "Junior People Insights Analyst (f/m/x)",
+   "titel": "Digital Analyst Sales (f/m/x)",
    "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
-   "url": "https://mbio.recruitee.com/o/junior-people-insights-analyst-fmx",
+   "url": "https://mbio.recruitee.com/o/digital-analyst-sales-fmx",
    "firma": "Mercedes-Benz.io"
   },
   {
-   "titel": "Product Manager, Thrive",
-   "ort": "Remote - Portugal",
-   "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4562247009",
-   "firma": "Sword Health"
-  },
-  {
-   "titel": "SAP FI-AR Consultant",
-   "ort": "Lisboa Portugal \n            Porto Portugal",
-   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8936264-sap-fi-ar-consultant",
-   "firma": "Axians Digital Consulting Portugal"
-  },
-  {
-   "titel": "SAP CO/PS Consultant",
-   "ort": "Lisboa Portugal \n            Porto Portugal",
-   "url": "https://axiansdigitalconsulting.teamtailor.com/jobs/8935930-sap-co-ps-consultant",
-   "firma": "Axians Digital Consulting Portugal"
-  },
-  {
-   "titel": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon",
-   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
-   "url": "https://careers.celfocus.com/jobs/8937137-data-analyst",
-   "firma": "Celfocus"
+   "titel": "Sales Representative",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
+   "firma": "Novartis Portugal"
   }
  ]
 }

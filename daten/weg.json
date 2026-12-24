@@ -1,16 +1,150 @@
 {
  "meta": {
-  "stand": "2026-12-23T11:59Z",
-  "datum": "2026-12-23",
+  "stand": "2026-12-24T10:48Z",
+  "datum": "2026-12-24",
   "fertig": true,
   "firmen": 177,
-  "ok": 137,
+  "ok": 148,
   "leer": 22,
-  "fehler": 18,
-  "stellen_lissabon": 841,
-  "kandidaten": 221,
-  "neu": 5,
-  "weg": 0
+  "fehler": 7,
+  "stellen_lissabon": 863,
+  "kandidaten": 224,
+  "neu": 2,
+  "weg": 19
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://jobs.lever.co/emma-sleep/74301246-a187-4f6e-8871-34130cabbecb",
+   "erst": "2026-11-26",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Training & Knowledge Manager [Franchise]",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5026175101",
+   "erst": "2026-11-26",
+   "firma": "Valtech Portugal",
+   "titel": "Senior Developer (Contentful)",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://www.salsify.com/careers/current-listings?gh_jid=8929878002",
+   "erst": "2026-11-26",
+   "firma": "Salsify",
+   "titel": "Customer Success Manager",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://www.salsify.com/careers/current-listings?gh_jid=8870117002",
+   "erst": "2026-11-26",
+   "firma": "Salsify",
+   "titel": "Managed Services Consultant",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://www.salsify.com/careers/current-listings?gh_jid=8516548002",
+   "erst": "2026-11-26",
+   "firma": "Salsify",
+   "titel": "Senior GTM Strategy & Ops Program Manager",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://job-boards.eu.greenhouse.io/amplemarket/jobs/5017308101",
+   "erst": "2026-11-26",
+   "firma": "Amplemarket",
+   "titel": "Operations Specialist",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
+   "erst": "2026-12-15",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Growth Strategy Intern",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/721a8d09-088b-4db7-b0eb-f8352ec70d58",
+   "erst": "2026-12-15",
+   "firma": "Pleo",
+   "titel": "Senior Fullstack Data Analyst (Commercial Analytics)",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV370553ENGLOBALEXTERNAL/COURIER-DHL-EXPRESS-PORTUGAL",
+   "erst": "2026-12-17",
+   "firma": "DHL Portugal",
+   "titel": "COURIER - DHL EXPRESS PORTUGAL",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000167719869",
+   "erst": "2026-12-18",
+   "firma": "Natixis in Portugal",
+   "titel": "Data Scientist - AI & Audit Transformation",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
+   "erst": "2026-12-19",
+   "firma": "Pleo",
+   "titel": "Digital Onboarding Associate - Lisbon / Madrid",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10629596/network-deployment-build-lead-dcc-gnd-infra-network-delivery",
+   "erst": "2026-12-19",
+   "firma": "Amazon / AWS Portugal",
+   "titel": "Network Deployment Build Lead, DCC - GND - Infra Network Delivery",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://jobs.lever.co/emma-sleep/bb82e582-e91b-43b6-b164-3529e22ced2e",
+   "erst": "2026-12-21",
+   "firma": "Emma – The Sleep Company",
+   "titel": "Head of Brand",
+   "zuletzt": "2026-12-23"
+  },
+  {
+   "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/",
+   "erst": "2026-12-22",
+   "firma": "Revolut",
+   "titel": "Graduate Programme 2027: Software Engineer (Android) Office: Barcelona · Dubai · Krakow · Lisbon · London · Madrid Remote: Poland · Porto · Portugal · Spain · UAE · UK",
+   "zuletzt": "2026-12-22"
+  },
+  {
+   "url": "https://www.revolut.com/careers/position/internship-programme-2027-software-engineer-i-os-bc2ddc16-c0ca-4c39-9db7-390db7f6cb3c/",
+   "erst": "2026-12-22",
+   "firma": "Revolut",
+   "titel": "Internship Programme 2027: Software Engineer (iOS) Office: Barcelona · Dubai · Krakow · Lisbon · London · Madrid Remote: Poland · Porto · Portugal · Spain · UAE · UK",
+   "zuletzt": "2026-12-22"
+  },
+  {
+   "url": "https://www.revolut.com/careers/position/compute-engineer-dee80f98-c583-4a32-952e-1690cf9ea6be/",
+   "erst": "2026-12-22",
+   "firma": "Revolut",
+   "titel": "Compute Engineer Office: Barcelona · Dubai · Lisbon · Madrid · Mumbai Remote: Cyprus · Porto · Portugal · Silesia · Spain · UAE",
+   "zuletzt": "2026-12-22"
+  },
+  {
+   "url": "https://www.revolut.com/careers/position/software-engineer-java-530d3bfd-bdca-4390-8f8a-bc88ddc1eb51/",
+   "erst": "2026-12-22",
+   "firma": "Revolut",
+   "titel": "Software Engineer (Java) Office: Dubai · Krakow · Lisbon · Madrid Remote: Cyprus · Poland · Porto · Portugal · Romania · Serbia · Spain · UAE",
+   "zuletzt": "2026-12-22"
+  },
+  {
+   "url": "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-java-3b79c804-b7e0-4b1a-9ef6-2fd69723dc7a/",
+   "erst": "2026-12-22",
+   "firma": "Revolut",
+   "titel": "Graduate Programme 2027: Software Engineer (Java) Office: Barcelona · Dubai · Krakow · Lisbon · London · Madrid Remote: Poland · Porto · Portugal · Spain · UAE · UK",
+   "zuletzt": "2026-12-22"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF302447L-estagio-extracurricular-recursos-humanos-f-m-div",
+   "erst": "2026-12-22",
+   "firma": "Bosch Portugal",
+   "titel": "Estágio Extracurricular | Recursos Humanos (f/m/div.)",
+   "zuletzt": "2026-12-22"
+  }
+ ]
 }
