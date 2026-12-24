@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-24T10:48Z",
+  "stand": "2026-12-24T12:02Z",
   "datum": "2026-12-24",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 863,
-  "kandidaten": 224,
-  "neu": 2,
-  "weg": 19
+  "ok": 143,
+  "leer": 26,
+  "fehler": 8,
+  "stellen_lissabon": 853,
+  "kandidaten": 221,
+  "neu": 1,
+  "weg": 0
  },
  "stellen": [
   {
@@ -18,12 +18,6 @@
    "ort": "Hybrid, Lisboa, Portugal Hybrid Portugal",
    "url": "https://mbio.recruitee.com/o/digital-analyst-sales-fmx",
    "firma": "Mercedes-Benz.io"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
   }
  ]
 }

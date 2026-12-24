@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-24T10:48Z",
+  "stand": "2026-12-24T12:02Z",
   "datum": "2026-12-24",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 22,
-  "fehler": 7,
-  "stellen_lissabon": 863,
-  "kandidaten": 224,
-  "neu": 2,
-  "weg": 19
+  "ok": 143,
+  "leer": 26,
+  "fehler": 8,
+  "stellen_lissabon": 853,
+  "kandidaten": 221,
+  "neu": 1,
+  "weg": 0
  },
  "stellen": [
   {
@@ -24,12 +24,6 @@
    "ort": "Portugal",
    "url": "https://jobs.ashbyhq.com/Bounce/ec50bc2e-d0ea-4444-a2ae-83b2796306ce",
    "firma": "Bounce"
-  },
-  {
-   "titel": "Global Operations Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/a19c2a44-16f1-405b-900f-1aa11dcdb6b8",
-   "firma": "Emma – The Sleep Company"
   },
   {
    "titel": "Junior Marketing Manager - France",
@@ -1242,18 +1236,6 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",
