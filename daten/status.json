@@ -1,18 +1,25 @@
 {
  "meta": {
-  "stand": "2026-12-25T10:57Z",
+  "stand": "2026-12-25T11:54Z",
   "datum": "2026-12-25",
   "fertig": true,
   "firmen": 177,
   "ok": 144,
-  "leer": 26,
-  "fehler": 7,
-  "stellen_lissabon": 860,
-  "kandidaten": 224,
-  "neu": 1,
-  "weg": 2
+  "leer": 23,
+  "fehler": 10,
+  "stellen_lissabon": 844,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 0
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -21,11 +28,11 @@
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
   },
   {
-   "name": "Glovo / Delivery Hero",
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Hovione",
@@ -63,11 +70,18 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Airbus",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
-   "status": "leer",
+   "status": "fehler",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Alvarez & Marsal Portugal",
@@ -133,13 +147,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
-  },
-  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -161,7 +168,7 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Landing.jobs",
+   "name": "Lime",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -176,6 +183,13 @@
   },
   {
    "name": "Nestlé Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Novartis Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -210,25 +224,11 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Schneider Electric Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Stratesys Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -395,7 +395,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -665,6 +665,13 @@
    "fehler": ""
   },
   {
+   "name": "Glovo / Delivery Hero",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Goparity",
    "methode": "browser",
    "status": "ok",
@@ -777,6 +784,13 @@
    "fehler": ""
   },
   {
+   "name": "Landing.jobs",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 4,
+   "fehler": ""
+  },
+  {
    "name": "Lighthouse",
    "methode": "greenhouse",
    "status": "ok",
@@ -784,17 +798,10 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -851,13 +858,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 7,
    "fehler": ""
   },
   {

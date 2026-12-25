@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-25T10:57Z",
+  "stand": "2026-12-25T11:54Z",
   "datum": "2026-12-25",
   "fertig": true,
   "firmen": 177,
   "ok": 144,
-  "leer": 26,
-  "fehler": 7,
-  "stellen_lissabon": 860,
-  "kandidaten": 224,
-  "neu": 1,
-  "weg": 2
+  "leer": 23,
+  "fehler": 10,
+  "stellen_lissabon": 844,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 0
  },
  "stellen": [
   {
@@ -1070,24 +1070,6 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
-   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
@@ -1238,18 +1220,6 @@
    "firma": "Vorwerk Portugal"
   },
   {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
-  },
-  {
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
@@ -1332,12 +1302,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

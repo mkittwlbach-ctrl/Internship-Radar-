@@ -1,31 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-25T10:57Z",
+  "stand": "2026-12-25T11:54Z",
   "datum": "2026-12-25",
   "fertig": true,
   "firmen": 177,
   "ok": 144,
-  "leer": 26,
-  "fehler": 7,
-  "stellen_lissabon": 860,
-  "kandidaten": 224,
-  "neu": 1,
-  "weg": 2
+  "leer": 23,
+  "fehler": 10,
+  "stellen_lissabon": 844,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 0
  },
- "stellen": [
-  {
-   "url": "https://jobs.lever.co/emma-sleep/a19c2a44-16f1-405b-900f-1aa11dcdb6b8",
-   "erst": "2026-12-19",
-   "firma": "Emma – The Sleep Company",
-   "titel": "Global Operations Intern",
-   "zuletzt": "2026-12-24"
-  },
-  {
-   "url": "https://www.capgemini.com/pt-en/careers/join-capgemini/job-search/?country_code=pt-en&page=1&size=11#main-content",
-   "erst": "2026-12-21",
-   "firma": "Capgemini Portugal (inkl. Capgemini Invent)",
-   "titel": "Skip to content",
-   "zuletzt": "2026-12-24"
-  }
- ]
+ "stellen": []
 }
