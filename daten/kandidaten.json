@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T10:28Z",
+  "stand": "2026-12-26T11:23Z",
   "datum": "2026-12-26",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
-  "fehler": 9,
-  "stellen_lissabon": 862,
+  "ok": 145,
+  "leer": 24,
+  "fehler": 8,
+  "stellen_lissabon": 859,
   "kandidaten": 223,
   "neu": 0,
-  "weg": 3
+  "weg": 0
  },
  "stellen": [
   {

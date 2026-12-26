@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T10:28Z",
+  "stand": "2026-12-26T11:23Z",
   "datum": "2026-12-26",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
-  "fehler": 9,
-  "stellen_lissabon": 862,
+  "ok": 145,
+  "leer": 24,
+  "fehler": 8,
+  "stellen_lissabon": 859,
   "kandidaten": 223,
   "neu": 0,
-  "weg": 3
+  "weg": 0
  },
  "firmen": [
   {
@@ -68,13 +68,6 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Seite leer oder gesperrt"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Alvarez & Marsal Portugal",
@@ -168,6 +161,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -215,6 +215,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -777,13 +784,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {

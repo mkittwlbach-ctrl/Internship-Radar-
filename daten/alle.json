@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T10:28Z",
+  "stand": "2026-12-26T11:23Z",
   "datum": "2026-12-26",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
-  "fehler": 9,
-  "stellen_lissabon": 862,
+  "ok": 145,
+  "leer": 24,
+  "fehler": 8,
+  "stellen_lissabon": 859,
   "kandidaten": 223,
   "neu": 0,
-  "weg": 3
+  "weg": 0
  },
  "stellen": [
   {
@@ -3596,45 +3596,45 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "titel": "Senior Software Engineer - Product Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Senior Software Engineer - Product Portugal View Job Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
@@ -3810,12 +3810,6 @@
    "ort": "Export Control Officer for Portugal and Spain (f/m/div.) Áreas de trabalho Outros Locais da Bosch Lisboa Híbrido Vaga publicada 12/03/2026",
    "url": "https://jobs.bosch.com/pt/job/REF302454F-export-control-officer-for-portugal-and-spain-f-m-div",
    "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Skip to main content",
-   "ort": "Skip to main content Life at Unilever Experienced Professionals Early Careers Events Locations Saved Jobs Talent Community EN Portugal A Bright, New Future In Portugal we've been helping people innovate in their fields.",
-   "url": "https://careers.unilever.com/en/portugal#content",
-   "firma": "Unilever Portugal"
   },
   {
    "titel": "Saltar para o conteúdo principal",
@@ -5154,18 +5148,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
-   "firma": "Lime"
-  },
-  {
-   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
-   "firma": "Lime"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
