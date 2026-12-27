@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T11:23Z",
-  "datum": "2026-12-26",
+  "stand": "2026-12-27T10:38Z",
+  "datum": "2026-12-27",
   "fertig": true,
   "firmen": 177,
-  "ok": 145,
-  "leer": 24,
-  "fehler": 8,
-  "stellen_lissabon": 859,
-  "kandidaten": 223,
-  "neu": 0,
-  "weg": 0
+  "ok": 148,
+  "leer": 20,
+  "fehler": 9,
+  "stellen_lissabon": 869,
+  "kandidaten": 224,
+  "neu": 1,
+  "weg": 2
  },
  "stellen": [
   {
@@ -1203,13 +1203,13 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
@@ -1332,6 +1332,12 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

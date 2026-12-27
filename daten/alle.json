@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T11:23Z",
-  "datum": "2026-12-26",
+  "stand": "2026-12-27T10:38Z",
+  "datum": "2026-12-27",
   "fertig": true,
   "firmen": 177,
-  "ok": 145,
-  "leer": 24,
-  "fehler": 8,
-  "stellen_lissabon": 859,
-  "kandidaten": 223,
-  "neu": 0,
-  "weg": 0
+  "ok": 148,
+  "leer": 20,
+  "fehler": 9,
+  "stellen_lissabon": 869,
+  "kandidaten": 224,
+  "neu": 1,
+  "weg": 2
  },
  "stellen": [
   {
@@ -3596,45 +3596,45 @@
    "firma": "Mastercard"
   },
   {
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
    "firma": "Feedzai"
   },
   {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View J",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliabi",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
@@ -4442,6 +4442,36 @@
    "firma": "Grünenthal (Lisbon Hub)"
   },
   {
+   "titel": "Director Quality Transformation & Site Excellence",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "url": "https://careers.grunenthal.com/job/Aachen%2C-Origgio%2C-Lisbon-Director-Quality-Transformation-&-Site-Excellence/1443387433/",
+   "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
+   "titel": "Global Regulatory Strategist (m/f/d)",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "url": "https://careers.grunenthal.com/job/Various-Locations-Global-Regulatory-Strategist-%28mfd%29/1458465433/",
+   "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
+   "titel": "Pharmacometrics Lead (m/f/d)",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "url": "https://careers.grunenthal.com/job/Various-Locations-Pharmacometrics-Lead-%28mfd%29/1466910133/",
+   "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
+   "titel": "Medical Writer (m/f/d) - Fixed-Term for 2 Years",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "url": "https://careers.grunenthal.com/job/Various-Locations-Medical-Writer-%28mfd%29-Fixed-Term-for-2-Years/1466804633/",
+   "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
+   "titel": "Opex Director - Global Lean & OPEX Master (f/m/d)",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "url": "https://careers.grunenthal.com/job/Aachen%2C-Origgio%2C-Lisbon-Opex-Director-Global-Lean-&-OPEX-Master-%28fmd%29/1465089033/",
+   "firma": "Grünenthal (Lisbon Hub)"
+  },
+  {
    "titel": "Your Opportunities",
    "ort": "SKIP TO MAIN CONTENT Jobs Your Opportunities Our Job Fields Our Locations Our Culture & Values Benefits we offer Your Opportunities Internship Portugal Search",
    "url": "https://www.bmwgroup.jobs/es_pt/en/opportunities.html",
@@ -4629,26 +4659,26 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Senior-Infrastructure-Operations-Expert-%28mfd%29-for-Vantage-Towers/1465065433/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
+   "titel": "Integration Architect (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Integration-Architect-%28mfd%29-for-Vantage-Towers/1464752333/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Integration Architect (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Perfor",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Integration-Architect-%28mfd%29-for-Vantage-Towers/1464752333/",
+   "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -5148,6 +5178,36 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
+   "firma": "Lime"
+  },
+  {
+   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
+   "firma": "Lime"
+  },
+  {
+   "titel": "Product Owner, Asset Management",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
+   "firma": "Luma Financial Technologies"
+  },
+  {
+   "titel": "Senior Software Development Engineer",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/2a3757d9-6762-4c89-af2a-490ae60d0988",
+   "firma": "Luma Financial Technologies"
+  },
+  {
+   "titel": "Senior Software Development Engineer",
+   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
+   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/140707de-cba9-417d-8518-fd3aeea252fc",
+   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

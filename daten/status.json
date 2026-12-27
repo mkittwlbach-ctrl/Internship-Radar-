@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-26T11:23Z",
-  "datum": "2026-12-26",
+  "stand": "2026-12-27T10:38Z",
+  "datum": "2026-12-27",
   "fertig": true,
   "firmen": 177,
-  "ok": 145,
-  "leer": 24,
-  "fehler": 8,
-  "stellen_lissabon": 859,
-  "kandidaten": 223,
-  "neu": 0,
-  "weg": 0
+  "ok": 148,
+  "leer": 20,
+  "fehler": 9,
+  "stellen_lissabon": 869,
+  "kandidaten": 224,
+  "neu": 1,
+  "weg": 2
  },
  "firmen": [
   {
@@ -70,11 +70,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Alvarez & Marsal Portugal",
+   "name": "ZEISS Portugal",
    "methode": "browser",
-   "status": "leer",
+   "status": "fehler",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Atlys",
@@ -161,13 +161,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -183,13 +176,6 @@
   },
   {
    "name": "Otovo",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -215,13 +201,6 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -277,6 +256,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -689,7 +675,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 15,
    "fehler": ""
   },
   {
@@ -784,10 +770,17 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 3,
    "fehler": ""
   },
   {
@@ -893,6 +886,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
