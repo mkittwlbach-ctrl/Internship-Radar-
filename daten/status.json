@@ -1,25 +1,18 @@
 {
  "meta": {
-  "stand": "2026-12-27T10:38Z",
+  "stand": "2026-12-27T11:32Z",
   "datum": "2026-12-27",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 20,
-  "fehler": 9,
-  "stellen_lissabon": 869,
-  "kandidaten": 224,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 854,
+  "kandidaten": 219,
   "neu": 1,
-  "weg": 2
+  "weg": 0
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
@@ -75,6 +68,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Atlys",
@@ -175,7 +175,21 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Otovo",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -374,7 +388,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 10,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -840,13 +854,6 @@
    "fehler": ""
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 7,
-   "fehler": ""
-  },
-  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -886,13 +893,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
-   "fehler": ""
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {

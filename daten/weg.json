@@ -1,31 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-27T10:38Z",
+  "stand": "2026-12-27T11:32Z",
   "datum": "2026-12-27",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 20,
-  "fehler": 9,
-  "stellen_lissabon": 869,
-  "kandidaten": 224,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 854,
+  "kandidaten": 219,
   "neu": 1,
-  "weg": 2
+  "weg": 0
  },
- "stellen": [
-  {
-   "url": "https://www.pfizer.com/about/careers/job/4968742?langcode=en",
-   "erst": "2026-12-07",
-   "firma": "Pfizer Portugal",
-   "titel": "Director, Real-World Evidence Scientist / Epidemiologist for MED Oncology",
-   "zuletzt": "2026-12-22"
-  },
-  {
-   "url": "https://careers.unilever.com/en/portugal#content",
-   "erst": "2026-12-26",
-   "firma": "Unilever Portugal",
-   "titel": "Skip to main content",
-   "zuletzt": "2026-12-26"
-  }
- ]
+ "stellen": []
 }
