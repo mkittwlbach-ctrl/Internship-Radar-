@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-27T11:32Z",
-  "datum": "2026-12-27",
+  "stand": "2026-12-28T12:03Z",
+  "datum": "2026-12-28",
   "fertig": true,
   "firmen": 177,
   "ok": 146,
-  "leer": 23,
-  "fehler": 8,
-  "stellen_lissabon": 854,
-  "kandidaten": 219,
-  "neu": 1,
-  "weg": 0
+  "leer": 24,
+  "fehler": 7,
+  "stellen_lissabon": 863,
+  "kandidaten": 221,
+  "neu": 2,
+  "weg": 9
  },
  "stellen": [
   {
@@ -32,15 +32,15 @@
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Production Process Intern",
+   "titel": "Marketing Intern",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400",
+   "url": "https://jobs.lever.co/emma-sleep/6e865874-3230-4153-be26-e29b9d1b37ba",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "UX Design Intern",
+   "titel": "Production Process Intern",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123",
+   "url": "https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400",
    "firma": "Emma – The Sleep Company"
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "titel": "Product Owner & Data Scientist",
-   "ort": "Lisbon/Porto / Lisbon/Porto",
+   "ort": "Lisbon / Lisbon",
    "url": "https://jobs.eu.lever.co/vwgds/8436d175-2e6f-44c4-93b5-f4d3270b0005",
    "firma": "Volkswagen Digital Solutions"
   },
@@ -1070,6 +1070,24 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
+   "ort": "Estagio profissional Digital Academy / IT & IA (f/m/div.) Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
@@ -1185,21 +1203,15 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) fo",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
-  },
-  {
-   "titel": "Coordenação Operações (M/F)",
-   "ort": "Coordenação Operações (M/F) Location Azambuja, Lisboa, Portugal Full-time Objetivo Principal da Função: Assegurar uma gestão eficiente da equipa de trabalho de modo a garantir que o plano de trabalho previsto é rigorosam",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394086ENGLOBALEXTERNAL/Coordena%C3%A7%C3%A3o-Opera%C3%A7%C3%B5es-M-F",
-   "firma": "DHL Portugal"
   },
   {
    "titel": "COORDENAÇÃO OPERAÇÕES (M/F)",
@@ -1238,20 +1250,26 @@
    "firma": "valantic Portugal (valantic BT)"
   },
   {
+   "titel": "RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon",
+   "ort": "Senior RPA Consultant (Technical Lead) BL Financial Services | Generali · Lisbon RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon Data Analyst BL D&A | Data Foundations | Business Data · Lis",
+   "url": "https://careers.celfocus.com/jobs/8947908-rpa-consultant-application-support",
+   "firma": "Celfocus"
+  },
+  {
    "titel": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon",
-   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
+   "ort": "Senior RPA Consultant (Technical Lead) BL Financial Services | Generali · Lisbon RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon Data Analyst BL D&A | Data Foundations | Business Data · Lis",
    "url": "https://careers.celfocus.com/jobs/8937137-data-analyst",
    "firma": "Celfocus"
   },
   {
    "titel": "Application Security Analyst SH Application Security · Lisbon, Porto",
-   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
+   "ort": "Senior RPA Consultant (Technical Lead) BL Financial Services | Generali · Lisbon RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon Data Analyst BL D&A | Data Foundations | Business Data · Lis",
    "url": "https://careers.celfocus.com/jobs/8450993-application-security-analyst",
    "firma": "Celfocus"
   },
   {
    "titel": "Application Security | Curricular Internship SH Application Security · Lisbon, Porto",
-   "ort": "Data Analyst BL D&A | Data Foundations | Business Data · Lisbon Curricular Internship | Analytics Engineer BL D&A | Data Knowledge | Analytics Engineering · Lisbon, Porto Data Architect Data & Analytics | Data Foundation",
+   "ort": "Senior RPA Consultant (Technical Lead) BL Financial Services | Generali · Lisbon RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon Data Analyst BL D&A | Data Foundations | Business Data · Lis",
    "url": "https://careers.celfocus.com/jobs/8126039-application-security-curricular-internship",
    "firma": "Celfocus"
   },
@@ -1302,12 +1320,6 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
-  },
-  {
-   "titel": "Product Owner, Asset Management",
-   "ort": "Engineering Product Owner, Asset Management Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job Senior Software Development Engineer Engineering Cin",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/3c5728b1-9398-485a-b955-8455fca552ba",
-   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
