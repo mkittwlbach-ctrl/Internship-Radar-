@@ -2781,7 +2781,7 @@
   "erst": "2026-11-26",
   "firma": "Novartis Portugal",
   "titel": "Clear All",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://www.capgemini.com/pt-en/contact-us": {
   "erst": "2026-11-26",
@@ -3351,19 +3351,19 @@
   "erst": "2026-12-04",
   "firma": "Novartis Portugal",
   "titel": "Job Title Sort ascending",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Business": {
   "erst": "2026-12-04",
   "firma": "Novartis Portugal",
   "titel": "Business",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Date%20Posted": {
   "erst": "2026-12-04",
   "firma": "Novartis Portugal",
   "titel": "Date Posted",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://jobs.lever.co/emma-sleep/f8ad4792-d592-4ffe-b79d-9b77b19f8c5b": {
   "erst": "2026-12-05",
@@ -4197,7 +4197,7 @@
   "erst": "2026-12-16",
   "firma": "Novartis Portugal",
   "titel": "Marketing Assistant Oncology",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://job-boards.greenhouse.io/pagerduty/jobs/6288920004": {
   "erst": "2026-12-16",
@@ -4839,7 +4839,7 @@
   "erst": "2026-12-20",
   "firma": "Novartis Portugal",
   "titel": "Integrated Insights Business Partner",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/629?c=pwcportugal": {
   "erst": "2026-12-21",
@@ -5163,7 +5163,7 @@
   "erst": "2026-12-24",
   "firma": "Novartis Portugal",
   "titel": "Sales Representative",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  "https://www.revolut.com/careers/position/graduate-programme-2027-software-engineer-android-dc268c11-5ef2-4398-8fe7-6e89dc8aebee/": {
   "erst": "2026-12-24",
@@ -5235,6 +5235,42 @@
   "erst": "2026-12-28",
   "firma": "Celfocus",
   "titel": "RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon",
+  "zuletzt": "2026-12-28"
+ },
+ "https://www.sixt.jobs/pt/jobs/000afda3-4bae-46f2-858d-bad164d2a4a0": {
+  "erst": "2026-12-28",
+  "firma": "Sixt",
+  "titel": "Senior Accounts Receivable Agent - French speaker (m/f/d)",
+  "zuletzt": "2026-12-28"
+ },
+ "https://www.sixt.jobs/pt/jobs/4aefb2a7-61a9-4fe6-8311-a076243fe2de": {
+  "erst": "2026-12-28",
+  "firma": "Sixt",
+  "titel": "Coordinator Replacement (m/f/d) - French Speaker",
+  "zuletzt": "2026-12-28"
+ },
+ "https://www.sixt.jobs/pt/jobs/065b421c-53a3-4e17-9377-6c208a01cae1": {
+  "erst": "2026-12-28",
+  "firma": "Sixt",
+  "titel": "Staff Data Scientist – Offer Intelligence (m/f/d)",
+  "zuletzt": "2026-12-28"
+ },
+ "https://www.sixt.jobs/pt/jobs/9c7cdac5-888d-4e07-bb0c-b5ea99f663d2": {
+  "erst": "2026-12-28",
+  "firma": "Sixt",
+  "titel": "Senior HR Controlling Analyst (m/f/d)",
+  "zuletzt": "2026-12-28"
+ },
+ "https://www.sixt.jobs/pt/jobs/397e59c7-f1d8-4ae1-90dd-f0fe7eb74072": {
+  "erst": "2026-12-28",
+  "firma": "Sixt",
+  "titel": "Senior SAP FI Consultant (m/f/d)",
+  "zuletzt": "2026-12-28"
+ },
+ "https://careers.amgen.com/en/search-jobs/Lisbon#": {
+  "erst": "2026-12-28",
+  "firma": "Amgen Capability Center Portugal",
+  "titel": "Show All",
   "zuletzt": "2026-12-28"
  }
 }
