@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-29T11:28Z",
+  "stand": "2026-12-29T13:13Z",
   "datum": "2026-12-29",
   "fertig": true,
   "firmen": 177,
   "ok": 146,
   "leer": 25,
   "fehler": 6,
-  "stellen_lissabon": 861,
-  "kandidaten": 222,
+  "stellen_lissabon": 859,
+  "kandidaten": 220,
   "neu": 2,
-  "weg": 14
+  "weg": 0
  },
  "firmen": [
   {
@@ -61,6 +61,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -168,21 +175,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Otovo",
+   "name": "Novartis Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
-  },
-  {
-   "name": "Pfizer Portugal",
+   "name": "Otovo",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -270,13 +270,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
-   "fehler": ""
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -507,7 +500,7 @@
    "name": "Dashlane",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 3,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -535,7 +528,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 137,
+   "treffer": 139,
    "fehler": ""
   },
   {
@@ -808,7 +801,7 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 5,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -854,13 +847,6 @@
    "fehler": ""
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 7,
-   "fehler": ""
-  },
-  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -882,6 +868,13 @@
    "fehler": ""
   },
   {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 12,
+   "fehler": ""
+  },
+  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -893,6 +886,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {

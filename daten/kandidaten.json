@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-29T11:28Z",
+  "stand": "2026-12-29T13:13Z",
   "datum": "2026-12-29",
   "fertig": true,
   "firmen": 177,
   "ok": 146,
   "leer": 25,
   "fehler": 6,
-  "stellen_lissabon": 861,
-  "kandidaten": 222,
+  "stellen_lissabon": 859,
+  "kandidaten": 220,
   "neu": 2,
-  "weg": 14
+  "weg": 0
  },
  "stellen": [
   {
@@ -1224,18 +1224,6 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Integrated Insights Business Partner Regular, Full time General Management Portugal Sintra Dec 17, 2026 Marketing Assistant Oncology Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",
