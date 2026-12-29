@@ -1,16 +1,115 @@
 {
  "meta": {
-  "stand": "2026-12-28T13:48Z",
-  "datum": "2026-12-28",
+  "stand": "2026-12-29T11:28Z",
+  "datum": "2026-12-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 867,
+  "ok": 146,
+  "leer": 25,
+  "fehler": 6,
+  "stellen_lissabon": 861,
   "kandidaten": 222,
   "neu": 2,
-  "weg": 0
+  "weg": 14
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8193682",
+   "erst": "2026-11-26",
+   "firma": "Talkdesk",
+   "titel": "Senior Solution Consultant",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Sales Development Representative - UK & I",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/Devoteam/744000101670025",
+   "erst": "2026-11-26",
+   "firma": "Devoteam Portugal",
+   "titel": "Banking Sector | Manual Tester | French",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://careers.solvay.com/job/Portugal-Lisbon-Communication-Trainee-%28FMX%29/1378829257/",
+   "erst": "2026-11-30",
+   "firma": "Solvay",
+   "titel": "Communication Trainee (F/M/X)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://mbio.recruitee.com/o/backend-engineer-fmx",
+   "erst": "2026-12-04",
+   "firma": "Mercedes-Benz.io",
+   "titel": "Backend Engineer (f/m/x)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://jobs.smartrecruiters.com/NatixisInPortugal/744000166701970",
+   "erst": "2026-12-11",
+   "firma": "Natixis in Portugal",
+   "titel": "Senior Market Risk Analyst | Risk",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF302845J-estagio-profissional-digital-academy-it-ia-f-m-div",
+   "erst": "2026-12-22",
+   "firma": "Bosch Portugal",
+   "titel": "Estagio profissional Digital Academy / IT & IA (f/m/div.)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://jobs.bosch.com/pt/job/REF302454F-export-control-officer-for-portugal-and-spain-f-m-div",
+   "erst": "2026-12-22",
+   "firma": "Bosch Portugal",
+   "titel": "Export Control Officer for Portugal and Spain (f/m/div.)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/000afda3-4bae-46f2-858d-bad164d2a4a0",
+   "erst": "2026-12-28",
+   "firma": "Sixt",
+   "titel": "Senior Accounts Receivable Agent - French speaker (m/f/d)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/4aefb2a7-61a9-4fe6-8311-a076243fe2de",
+   "erst": "2026-12-28",
+   "firma": "Sixt",
+   "titel": "Coordinator Replacement (m/f/d) - French Speaker",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/065b421c-53a3-4e17-9377-6c208a01cae1",
+   "erst": "2026-12-28",
+   "firma": "Sixt",
+   "titel": "Staff Data Scientist – Offer Intelligence (m/f/d)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/9c7cdac5-888d-4e07-bb0c-b5ea99f663d2",
+   "erst": "2026-12-28",
+   "firma": "Sixt",
+   "titel": "Senior HR Controlling Analyst (m/f/d)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/397e59c7-f1d8-4ae1-90dd-f0fe7eb74072",
+   "erst": "2026-12-28",
+   "firma": "Sixt",
+   "titel": "Senior SAP FI Consultant (m/f/d)",
+   "zuletzt": "2026-12-28"
+  },
+  {
+   "url": "https://careers.amgen.com/en/search-jobs/Lisbon#",
+   "erst": "2026-12-28",
+   "firma": "Amgen Capability Center Portugal",
+   "titel": "Show All",
+   "zuletzt": "2026-12-28"
+  }
+ ]
 }

@@ -1,38 +1,24 @@
 {
  "meta": {
-  "stand": "2026-12-28T13:48Z",
-  "datum": "2026-12-28",
+  "stand": "2026-12-29T11:28Z",
+  "datum": "2026-12-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 867,
+  "ok": 146,
+  "leer": 25,
+  "fehler": 6,
+  "stellen_lissabon": 861,
   "kandidaten": 222,
   "neu": 2,
-  "weg": 0
+  "weg": 14
  },
  "firmen": [
-  {
-   "name": "Airbus",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
-  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Hovione",
@@ -68,6 +54,13 @@
    "status": "fehler",
    "treffer": 0,
    "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
   },
   {
    "name": "Atlys",
@@ -119,6 +112,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
+  },
+  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -141,6 +141,13 @@
   },
   {
    "name": "Landing.jobs",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Lime",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -173,6 +180,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "SOMAÍ Pharmaceuticals",
@@ -276,7 +290,7 @@
    "name": "Amgen Capability Center Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 12,
    "fehler": ""
   },
   {
@@ -311,7 +325,7 @@
    "name": "BAT Portugal (British American Tobacco)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -374,7 +388,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 9,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -521,7 +535,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 136,
+   "treffer": 137,
    "fehler": ""
   },
   {
@@ -570,7 +584,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 17,
+   "treffer": 20,
    "fehler": ""
   },
   {
@@ -777,13 +791,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -801,14 +808,14 @@
    "name": "Mastercard",
    "methode": "browser",
    "status": "ok",
-   "treffer": 4,
+   "treffer": 5,
    "fehler": ""
   },
   {
    "name": "Mercedes-Benz.io",
    "methode": "recruitee",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 6,
    "fehler": ""
   },
   {
@@ -836,7 +843,7 @@
    "name": "Natixis in Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 39,
+   "treffer": 38,
    "fehler": ""
   },
   {
@@ -889,13 +896,6 @@
    "fehler": ""
   },
   {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Philip Morris International (Tabaqueira GBS)",
    "methode": "browser",
    "status": "ok",
@@ -920,7 +920,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 18,
+   "treffer": 17,
    "fehler": ""
   },
   {
@@ -1039,14 +1039,14 @@
    "name": "Sixt",
    "methode": "browser",
    "status": "ok",
-   "treffer": 25,
+   "treffer": 20,
    "fehler": ""
   },
   {
    "name": "Solvay",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1074,7 +1074,7 @@
    "name": "Talkdesk",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1235,7 +1235,7 @@
    "name": "iCapital",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 12,
    "fehler": ""
   },
   {

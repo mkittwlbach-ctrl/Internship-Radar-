@@ -1,29 +1,29 @@
 {
  "meta": {
-  "stand": "2026-12-28T13:48Z",
-  "datum": "2026-12-28",
+  "stand": "2026-12-29T11:28Z",
+  "datum": "2026-12-29",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 21,
-  "fehler": 8,
-  "stellen_lissabon": 867,
+  "ok": 146,
+  "leer": 25,
+  "fehler": 6,
+  "stellen_lissabon": 861,
   "kandidaten": 222,
   "neu": 2,
-  "weg": 0
+  "weg": 14
  },
  "stellen": [
   {
-   "titel": "Marketing Intern",
+   "titel": "Junior Logistics Manager - South Europe",
    "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/6e865874-3230-4153-be26-e29b9d1b37ba",
+   "url": "https://jobs.lever.co/emma-sleep/31ad0e4f-db8c-4f04-855f-776ac9b6370a",
    "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon",
-   "ort": "Senior RPA Consultant (Technical Lead) BL Financial Services | Generali · Lisbon RPA Consultant (Application Support) BL Financial Services | Generali · Lisbon Data Analyst BL D&A | Data Foundations | Business Data · Lis",
-   "url": "https://careers.celfocus.com/jobs/8947908-rpa-consultant-application-support",
-   "firma": "Celfocus"
+   "titel": "Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
+   "ort": "Save job Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
+   "url": "https://careers.bat.com/en/job/rio-negro/estagiario-a-nivel-superior-melhoramento-genetico-vegetal-em-mafra-santa-catarina/1045/48169647360",
+   "firma": "BAT Portugal (British American Tobacco)"
   }
  ]
 }
