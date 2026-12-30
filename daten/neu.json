@@ -1,29 +1,23 @@
 {
  "meta": {
-  "stand": "2026-12-29T13:13Z",
-  "datum": "2026-12-29",
+  "stand": "2026-12-30T11:03Z",
+  "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 25,
-  "fehler": 6,
-  "stellen_lissabon": 859,
-  "kandidaten": 220,
-  "neu": 2,
-  "weg": 0
+  "ok": 149,
+  "leer": 23,
+  "fehler": 5,
+  "stellen_lissabon": 861,
+  "kandidaten": 221,
+  "neu": 1,
+  "weg": 30
  },
  "stellen": [
   {
-   "titel": "Junior Logistics Manager - South Europe",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/31ad0e4f-db8c-4f04-855f-776ac9b6370a",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
-   "ort": "Save job Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
-   "url": "https://careers.bat.com/en/job/rio-negro/estagiario-a-nivel-superior-melhoramento-genetico-vegetal-em-mafra-santa-catarina/1045/48169647360",
-   "firma": "BAT Portugal (British American Tobacco)"
+   "titel": "Fraud Analyst",
+   "ort": "United Kingdom / Denmark / Portugal / Spain",
+   "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
+   "firma": "Pleo"
   }
  ]
 }

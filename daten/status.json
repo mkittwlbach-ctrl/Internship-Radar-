@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-29T13:13Z",
-  "datum": "2026-12-29",
+  "stand": "2026-12-30T11:03Z",
+  "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 25,
-  "fehler": 6,
-  "stellen_lissabon": 859,
-  "kandidaten": 220,
-  "neu": 2,
-  "weg": 0
+  "ok": 149,
+  "leer": 23,
+  "fehler": 5,
+  "stellen_lissabon": 861,
+  "kandidaten": 221,
+  "neu": 1,
+  "weg": 30
  },
  "firmen": [
   {
@@ -49,25 +49,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Revolut",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Seite leer oder gesperrt"
-  },
-  {
    "name": "Airbus",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -119,6 +105,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Critical TechWorks (BMW)",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Ferring Pharmaceuticals (Lisbon Hub)",
    "methode": "browser",
    "status": "leer",
@@ -154,13 +147,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -175,14 +161,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Novartis Portugal",
+   "name": "Otovo",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Otovo",
+   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -218,13 +204,6 @@
   },
   {
    "name": "Zeoos",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -273,6 +252,13 @@
    "fehler": ""
   },
   {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
    "name": "Amazon / AWS Portugal",
    "methode": "amazon",
    "status": "ok",
@@ -318,7 +304,7 @@
    "name": "BAT Portugal (British American Tobacco)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -381,7 +367,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -458,14 +444,7 @@
    "name": "Coverflex",
    "methode": "browser",
    "status": "ok",
-   "treffer": 6,
-   "fehler": ""
-  },
-  {
-   "name": "Critical TechWorks (BMW)",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
+   "treffer": 5,
    "fehler": ""
   },
   {
@@ -486,7 +465,7 @@
    "name": "DSV Portugal (inkl. DB Schenker)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -528,7 +507,7 @@
    "name": "Devoteam Portugal",
    "methode": "smartrecruiters",
    "status": "ok",
-   "treffer": 139,
+   "treffer": 137,
    "fehler": ""
   },
   {
@@ -784,10 +763,17 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -847,6 +833,13 @@
    "fehler": ""
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 6,
+   "fehler": ""
+  },
+  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -889,13 +882,6 @@
    "fehler": ""
   },
   {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
    "name": "Philip Morris International (Tabaqueira GBS)",
    "methode": "browser",
    "status": "ok",
@@ -920,7 +906,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 17,
+   "treffer": 19,
    "fehler": ""
   },
   {
@@ -953,6 +939,13 @@
   },
   {
    "name": "Remote",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -1130,7 +1123,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1236,6 +1229,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 12,
+   "fehler": ""
+  },
+  {
+   "name": "idealista",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
    "fehler": ""
   },
   {

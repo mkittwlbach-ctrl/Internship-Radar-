@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-29T13:13Z",
-  "datum": "2026-12-29",
+  "stand": "2026-12-30T11:03Z",
+  "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 25,
-  "fehler": 6,
-  "stellen_lissabon": 859,
-  "kandidaten": 220,
-  "neu": 2,
-  "weg": 0
+  "ok": 149,
+  "leer": 23,
+  "fehler": 5,
+  "stellen_lissabon": 861,
+  "kandidaten": 221,
+  "neu": 1,
+  "weg": 30
  },
  "stellen": [
   {
@@ -371,6 +371,12 @@
    "titel": "Sales Development Representative - Dutch Speaking",
    "ort": "Amsterdam / Lisbon / London / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
+   "firma": "Pleo"
+  },
+  {
+   "titel": "Fraud Analyst",
+   "ort": "United Kingdom / Denmark / Portugal / Spain",
+   "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
    "firma": "Pleo"
   },
   {
@@ -1070,18 +1076,6 @@
    "firma": "Mollie"
   },
   {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
@@ -1142,12 +1136,6 @@
    "firma": "Defined.ai"
   },
   {
-   "titel": "Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
-   "ort": "Save job Estagiário(a) Nível Superior Melhoramento Genético Vegetal em Mafra Santa Catarina Location: Rio Negro, Paraná",
-   "url": "https://careers.bat.com/en/job/rio-negro/estagiario-a-nivel-superior-melhoramento-genetico-vegetal-em-mafra-santa-catarina/1045/48169647360",
-   "firma": "BAT Portugal (British American Tobacco)"
-  },
-  {
    "titel": "Cloud, Application & AI Security Analyst (m/f/d)",
    "ort": "TECH & Engineering View Cloud, Application & AI Security Analyst (m/f/d) Fixed-term contract Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/872a8cb5-9201-4821-9d11-1fcd7a2bdacf",
@@ -1157,12 +1145,6 @@
    "titel": "Agent IT Helpdesk International Franchise (m/f/d)",
    "ort": "TECH & Engineering View Agent IT Helpdesk International Franchise (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/860c45d4-cfe7-4177-912b-8ef681f31c99",
-   "firma": "Sixt"
-  },
-  {
-   "titel": "Account Executive - French Speaking (m/f/d)",
-   "ort": "Sales View Account Executive - French Speaking (m/f/d) Full-time Lisbon, Portugal",
-   "url": "https://www.sixt.jobs/pt/jobs/6be2fa8c-eaa1-4577-a6a8-aca1c00fa28e",
    "firma": "Sixt"
   },
   {
@@ -1197,13 +1179,13 @@
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "ort": "Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
@@ -1224,6 +1206,18 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
+  },
+  {
+   "titel": "Sales Representative",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
+   "firma": "Novartis Portugal"
+  },
+  {
+   "titel": "Integrated Insights Business Partner",
+   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
+   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",
@@ -1314,6 +1308,18 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Casas à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/properties-for-sale-in-portugal",
+   "firma": "idealista"
+  },
+  {
+   "titel": "Apartamentos e casas de luxo à venda em Portugal",
+   "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
+   "url": "https://www.idealista.pt/luxury-homes-portugal",
+   "firma": "idealista"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
