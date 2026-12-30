@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-30T11:03Z",
+  "stand": "2026-12-30T12:25Z",
   "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 861,
-  "kandidaten": 221,
-  "neu": 1,
-  "weg": 30
+  "stellen_lissabon": 842,
+  "kandidaten": 219,
+  "neu": 2,
+  "weg": 0
  },
  "stellen": [
   {
@@ -1289,12 +1289,6 @@
    "titel": "Lifecycle Marketing Manager",
    "ort": "London / Berlin / Lisbon / Madrid",
    "url": "https://jobs.ashbyhq.com/pleo/5beda9a3-0466-43e5-a201-883eaa3a28a9",
-   "firma": "Pleo"
-  },
-  {
-   "titel": "Senior Data Engineer (Growth Intelligence)",
-   "ort": "United Kingdom / Denmark / Portugal / Spain",
-   "url": "https://jobs.ashbyhq.com/pleo/90e057f2-4f78-4050-94c5-5a3adc18ba29",
    "firma": "Pleo"
   },
   {
@@ -2758,7 +2752,7 @@
   {
    "titel": "Assessor/a de Crédito",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233682003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246537003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -2884,7 +2878,7 @@
   {
    "titel": "Comercial de Crédito",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233681003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246538003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -2896,7 +2890,7 @@
   {
    "titel": "ComparaJá | Intermediação de Crédito",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233680003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246539003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3016,37 +3010,19 @@
   {
    "titel": "Credit Advisory",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233679003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246540003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "Credit Experience Advisor",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233678003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Credit Success Representative",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233677003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Credit Success Representative",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233671003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246541003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "CTO - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8239233003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Customer Credit",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233672003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3086,27 +3062,9 @@
    "firma": "ComparaJá (CEG)"
   },
   {
-   "titel": "Especialista em Gestão de Clientes e Soluções Financeiras",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233673003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Especialista em Intermediação",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233675003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
    "titel": "Founder's Associate - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233759003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Gestor/a de Crédito",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233676003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3119,18 +3077,6 @@
    "titel": "Gestor Comercial de Crédito Habitação",
    "ort": "Lisboa",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233806003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Gestor de Clientes e Crédito",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8223404003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Gestor de Clientes | Intermediação de Crédito",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233670003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3311,12 +3257,6 @@
    "titel": "Operations Specialist - ComparaJá",
    "ort": "Lisbon, Portugal",
    "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233752003",
-   "firma": "ComparaJá (CEG)"
-  },
-  {
-   "titel": "Personal Finance Advisor",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233674003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3596,9 +3536,9 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Lead Data Scientist, NBM Program Performance",
-   "ort": "Lead Data Scientist, NBM Program Performance Location Portugal, P-1269-046 Category AI & Data Job Type Full time Job Id R-293921 We are looking for a Lead Data Scientist to drive the NBM Program Performance team, develop",
-   "url": "https://careers.mastercard.com/us/en/job/R-293921/Lead-Data-Scientist-NBM-Program-Performance",
+   "titel": "Manager Security Evaluation Expert",
+   "ort": "Manager Security Evaluation Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295153 Become part of our team as a Manager Security Evaluation Expert, ensuring payment products and platform",
+   "url": "https://careers.mastercard.com/us/en/job/R-295153/Manager-Security-Evaluation-Expert",
    "firma": "Mastercard"
   },
   {
@@ -3608,45 +3548,45 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "titel": "Software Engineer - Customer Success Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
-   "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability UK Remote View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Advanced Security Engineer Port",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
+   "titel": "Engineering Manager - Risk Experience Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Pr",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
@@ -4160,12 +4100,6 @@
    "firma": "Sixt"
   },
   {
-   "titel": "Agentic AI Engineer (m/f/d)",
-   "ort": "TECH & Engineering View Agentic AI Engineer (m/f/d) Full-time Lisbon, Portugal",
-   "url": "https://www.sixt.jobs/pt/jobs/e38cf2cd-09b3-4056-b93c-799357db2705",
-   "firma": "Sixt"
-  },
-  {
    "titel": "Software Engineer - Backend Java (m/f/d)",
    "ort": "TECH & Engineering View Software Engineer - Backend Java (m/f/d) Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/21fc8ddf-d0f7-403f-b86e-e150fe17e649",
@@ -4247,6 +4181,12 @@
    "titel": "Coordinator Replacement (m/f/d) - French Speaker",
    "ort": "Customer Service View Coordinator Replacement (m/f/d) - French Speaker Full-time Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/4aefb2a7-61a9-4fe6-8311-a076243fe2de",
+   "firma": "Sixt"
+  },
+  {
+   "titel": "Staff Data Scientist – Offer Intelligence (m/f/d)",
+   "ort": "TECH & Engineering View Staff Data Scientist – Offer Intelligence (m/f/d) Full-time Lisbon, Portugal",
+   "url": "https://www.sixt.jobs/pt/jobs/065b421c-53a3-4e17-9377-6c208a01cae1",
    "firma": "Sixt"
   },
   {
@@ -4526,12 +4466,6 @@
    "firma": "BMW Portugal"
   },
   {
-   "titel": "Influencer and Community Brand Manager",
-   "ort": "Influencer and Community Brand Manager Location PACO DE ARCOS, LISBON, Portugal Category Brand Management/Marketing Job Id R000158967 Job Type Full time Experienced Professionals Job LocationLISBON GENERAL OFFICEJob Desc",
-   "url": "https://www.pgcareers.com/eu/en/job/R000158967/Influencer-and-Community-Brand-Manager",
-   "firma": "Procter & Gamble Portugal"
-  },
-  {
    "titel": "Contacts",
    "ort": "Headquarters - EDP S.A. Avenida 24 de julho, 12 1249-300 Lisboa PORTUGAL Contacts Follow EDP",
    "url": "https://edp.com/node/104461/",
@@ -4722,42 +4656,6 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
-  },
-  {
-   "titel": "Clear All",
-   "ort": "Function Location (1) Division Date Posted PortugalX Clear All Showing 2 results Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sin",
-   "url": "https://www.novartis.com/careers/career-search",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Job Title Sort ascending",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Job%20Title",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Business",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Business",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Date Posted",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Date%20Posted",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",
@@ -5148,18 +5046,6 @@
    "ort": "Estás à procura de casa? Motor de pesquisa principal Pesquisa mais rapidamente com a nossa app Apartamentos de bancos Casas à venda em Portugal Arrendamento de casas em Portugal Casas e apartamentos em arrendamento Apart",
    "url": "https://www.idealista.pt/luxury-homes-portugal",
    "firma": "idealista"
-  },
-  {
-   "titel": "Senior Software Development Engineer",
-   "ort": "Engineering Senior Software Development Engineer Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/140707de-cba9-417d-8518-fd3aeea252fc",
-   "firma": "Luma Financial Technologies"
-  },
-  {
-   "titel": "Senior Software Development Engineer",
-   "ort": "Engineering Senior Software Development Engineer Engineering Cincinnati, OH New York, NY View job Senior Software Development Engineer Engineering Lisbon, Portugal View job",
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/2a3757d9-6762-4c89-af2a-490ae60d0988",
-   "firma": "Luma Financial Technologies"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

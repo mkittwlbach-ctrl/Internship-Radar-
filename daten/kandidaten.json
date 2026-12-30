@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-30T11:03Z",
+  "stand": "2026-12-30T12:25Z",
   "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 861,
-  "kandidaten": 221,
-  "neu": 1,
-  "weg": 30
+  "stellen_lissabon": 842,
+  "kandidaten": 219,
+  "neu": 2,
+  "weg": 0
  },
  "stellen": [
   {
@@ -712,7 +712,7 @@
   {
    "titel": "Comercial de Crédito",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233681003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246538003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -1206,18 +1206,6 @@
    "ort": "Entre em contacto connosco Podemos ajudá-lo? Apoio ao Cliente: 210 11 76 76 bimbyapoioaocliente@vorwerk.pt kobold.apoioaocliente@vorwerk.pt Chamada para a rede fixa nacional Horário de funcionamento: 2ª a 6ª das 9h00 às",
    "url": "https://support-portugal.vorwerk.com/hc/pt/requests/new?ticket_form_id=17426194304796",
    "firma": "Vorwerk Portugal"
-  },
-  {
-   "titel": "Sales Representative",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
-   "firma": "Novartis Portugal"
-  },
-  {
-   "titel": "Integrated Insights Business Partner",
-   "ort": "Job Title Sort ascending Business Location Site Date Posted Sales Representative Regular (Sales), Full time General Management Portugal Sintra Dec 22, 2026 Integrated Insights Business Partner Regular, Full time General",
-   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
-   "firma": "Novartis Portugal"
   },
   {
    "titel": "Contact us",

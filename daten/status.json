@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-30T11:03Z",
+  "stand": "2026-12-30T12:25Z",
   "datum": "2026-12-30",
   "fertig": true,
   "firmen": 177,
-  "ok": 149,
-  "leer": 23,
+  "ok": 148,
+  "leer": 24,
   "fehler": 5,
-  "stellen_lissabon": 861,
-  "kandidaten": 221,
-  "neu": 1,
-  "weg": 30
+  "stellen_lissabon": 842,
+  "kandidaten": 219,
+  "neu": 2,
+  "weg": 0
  },
  "firmen": [
   {
@@ -155,6 +155,13 @@
   },
   {
    "name": "Nestlé Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Novartis Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -430,7 +437,7 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 125,
+   "treffer": 116,
    "fehler": ""
   },
   {
@@ -773,7 +780,7 @@
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -830,13 +837,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 6,
    "fehler": ""
   },
   {
@@ -906,7 +906,7 @@
    "name": "Pleo",
    "methode": "ashbyhq",
    "status": "ok",
-   "treffer": 19,
+   "treffer": 18,
    "fehler": ""
   },
   {
@@ -920,7 +920,7 @@
    "name": "Procter & Gamble Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
