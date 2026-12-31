@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-31T11:25Z",
+  "stand": "2026-12-31T12:49Z",
   "datum": "2026-12-31",
   "fertig": true,
   "firmen": 177,
   "ok": 146,
   "leer": 22,
   "fehler": 9,
-  "stellen_lissabon": 861,
+  "stellen_lissabon": 855,
   "kandidaten": 219,
   "neu": 4,
-  "weg": 26
+  "weg": 0
  },
  "stellen": [
   {
@@ -198,12 +198,6 @@
    "ort": "lisbon",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4965321101",
    "firma": "Powerdot"
-  },
-  {
-   "titel": "CW Deal Desk Analyst (Contractor)",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Deal-Desk-Analyst--Contractor-_R1862",
-   "firma": "OutSystems"
   },
   {
    "titel": "International Accounting Manager | Lisbon",
@@ -1308,6 +1302,12 @@
    "ort": "Start and elevate your business in Portugal All it takes to succeed, in one platform: global business payments, certified invoicing*, online accounting, and more. Business account Accounting *Certified invoicing is manda",
    "url": "https://rauva.com/accounting",
    "firma": "Rauva"
+  },
+  {
+   "titel": "Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra?",
+   "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
+   "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
+   "firma": "Doutor Finanças"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

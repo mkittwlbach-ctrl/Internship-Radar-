@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-31T11:25Z",
+  "stand": "2026-12-31T12:49Z",
   "datum": "2026-12-31",
   "fertig": true,
   "firmen": 177,
   "ok": 146,
   "leer": 22,
   "fehler": 9,
-  "stellen_lissabon": 861,
+  "stellen_lissabon": 855,
   "kandidaten": 219,
   "neu": 4,
-  "weg": 26
+  "weg": 0
  },
  "stellen": [
   {
@@ -18,12 +18,6 @@
    "ort": "Lisbon / Lisbon",
    "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
    "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "CW Deal Desk Analyst (Contractor)",
-   "ort": "Portugal - Lisbon",
-   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Deal-Desk-Analyst--Contractor-_R1862",
-   "firma": "OutSystems"
   },
   {
    "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
@@ -36,6 +30,12 @@
    "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
    "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
    "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra?",
+   "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
+   "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
+   "firma": "Doutor Finanças"
   }
  ]
 }
