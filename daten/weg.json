@@ -1,16 +1,199 @@
 {
  "meta": {
-  "stand": "2026-12-30T12:25Z",
-  "datum": "2026-12-30",
+  "stand": "2026-12-31T11:25Z",
+  "datum": "2026-12-31",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
-  "fehler": 5,
-  "stellen_lissabon": 842,
+  "ok": 146,
+  "leer": 22,
+  "fehler": 9,
+  "stellen_lissabon": 861,
   "kandidaten": 219,
-  "neu": 2,
-  "weg": 0
+  "neu": 4,
+  "weg": 26
  },
- "stellen": []
+ "stellen": [
+  {
+   "url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
+   "erst": "2026-11-26",
+   "firma": "Pleo",
+   "titel": "Technical Program Manager, Customer Experience",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/480ea813-afd9-4faa-a6aa-c26d064022c4",
+   "erst": "2026-11-26",
+   "firma": "Sixt",
+   "titel": "Working Student Accounts Receivable (m/f/d) - French speaker",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.pgcareers.com/eu/en/job/R000158967/Influencer-and-Community-Brand-Manager",
+   "erst": "2026-11-26",
+   "firma": "Procter & Gamble Portugal",
+   "titel": "Influencer and Community Brand Manager",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Job%20Title",
+   "erst": "2026-12-04",
+   "firma": "Novartis Portugal",
+   "titel": "Job Title Sort ascending",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Business",
+   "erst": "2026-12-04",
+   "firma": "Novartis Portugal",
+   "titel": "Business",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search?country%5B0%5D=LOC_PT&sort=asc&order=Date%20Posted",
+   "erst": "2026-12-04",
+   "firma": "Novartis Portugal",
+   "titel": "Date Posted",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/522?c=pwcportugal",
+   "erst": "2026-12-10",
+   "firma": "PwC Portugal",
+   "titel": "Audit Assistant Associate - February 2027",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233682003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Assessor/a de Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233681003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Comercial de Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233680003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "ComparaJá | Intermediação de Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233679003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Advisory",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233678003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Experience Advisor",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233677003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Success Representative",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233671003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Credit Success Representative",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233672003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Customer Credit",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233673003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Especialista em Gestão de Clientes e Soluções Financeiras",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233675003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Especialista em Intermediação",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233676003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Gestor/a de Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233670003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Gestor de Clientes | Intermediação de Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8233674003",
+   "erst": "2026-12-13",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Personal Finance Advisor",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8223404003",
+   "erst": "2026-12-16",
+   "firma": "ComparaJá (CEG)",
+   "titel": "Gestor de Clientes e Crédito",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/860c45d4-cfe7-4177-912b-8ef681f31c99",
+   "erst": "2026-12-18",
+   "firma": "Sixt",
+   "titel": "Agent IT Helpdesk International Franchise",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10095336-integrated-insights-business-partner",
+   "erst": "2026-12-20",
+   "firma": "Novartis Portugal",
+   "titel": "Integrated Insights Business Partner",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://careers.mastercard.com/us/en/job/R-287376/Specialist-Product-Management",
+   "erst": "2026-12-23",
+   "firma": "Mastercard",
+   "titel": "Specialist, Product Management",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.novartis.com/careers/career-search/job/details/req-10094493-sales-representative",
+   "erst": "2026-12-24",
+   "firma": "Novartis Portugal",
+   "titel": "Sales Representative",
+   "zuletzt": "2026-12-30"
+  },
+  {
+   "url": "https://www.sixt.jobs/pt/jobs/4aefb2a7-61a9-4fe6-8311-a076243fe2de",
+   "erst": "2026-12-30",
+   "firma": "Sixt",
+   "titel": "Coordinator Replacement (m/f/d) - French Speaker",
+   "zuletzt": "2026-12-30"
+  }
+ ]
 }

@@ -1,24 +1,38 @@
 {
  "meta": {
-  "stand": "2026-12-30T12:25Z",
-  "datum": "2026-12-30",
+  "stand": "2026-12-31T11:25Z",
+  "datum": "2026-12-31",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
-  "fehler": 5,
-  "stellen_lissabon": 842,
+  "ok": 146,
+  "leer": 22,
+  "fehler": 9,
+  "stellen_lissabon": 861,
   "kandidaten": 219,
-  "neu": 2,
-  "weg": 0
+  "neu": 4,
+  "weg": 26
  },
  "firmen": [
+  {
+   "name": "Airbus",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: Seite leer oder gesperrt"
+  },
   {
    "name": "Amenitiz",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Schnittstelle: greenhouse: RuntimeError: Greenhouse-Board nicht gefunden (Name falsch?) | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: Seite leer oder gesperrt"
   },
   {
    "name": "Hovione",
@@ -49,11 +63,25 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Airbus",
+   "name": "Revolut",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Seite leer oder gesperrt"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "fehler",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs | Browser: ok"
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -112,13 +140,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Ferring Pharmaceuticals (Lisbon Hub)",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://ferring.wd3.myworkdayjobs.com/wday/cxs/ferring/Ferring/jobs | Browser: ok"
-  },
-  {
    "name": "Finastra",
    "methode": "browser",
    "status": "leer",
@@ -161,13 +182,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Otovo",
    "methode": "browser",
    "status": "leer",
@@ -203,14 +217,14 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "ZEISS Portugal",
+   "name": "Zeoos",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Zeoos",
+   "name": "idealista",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -256,13 +270,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
-   "fehler": ""
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -374,7 +381,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 2,
+   "treffer": 8,
    "fehler": ""
   },
   {
@@ -437,7 +444,7 @@
    "name": "ComparaJá (CEG)",
    "methode": "greenhouse",
    "status": "ok",
-   "treffer": 116,
+   "treffer": 125,
    "fehler": ""
   },
   {
@@ -563,7 +570,7 @@
    "name": "Emma – The Sleep Company",
    "methode": "lever",
    "status": "ok",
-   "treffer": 20,
+   "treffer": 21,
    "fehler": ""
   },
   {
@@ -661,7 +668,7 @@
    "name": "Greenvolt",
    "methode": "workable",
    "status": "ok",
-   "treffer": 13,
+   "treffer": 14,
    "fehler": ""
   },
   {
@@ -780,7 +787,7 @@
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -840,6 +847,13 @@
    "fehler": ""
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
+   "fehler": ""
+  },
+  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -864,7 +878,7 @@
    "name": "OutSystems",
    "methode": "workday",
    "status": "ok",
-   "treffer": 12,
+   "treffer": 15,
    "fehler": ""
   },
   {
@@ -939,13 +953,6 @@
   },
   {
    "name": "Remote",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -1229,13 +1236,6 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 12,
-   "fehler": ""
-  },
-  {
-   "name": "idealista",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
    "fehler": ""
   },
   {

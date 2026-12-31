@@ -1,29 +1,41 @@
 {
  "meta": {
-  "stand": "2026-12-30T12:25Z",
-  "datum": "2026-12-30",
+  "stand": "2026-12-31T11:25Z",
+  "datum": "2026-12-31",
   "fertig": true,
   "firmen": 177,
-  "ok": 148,
-  "leer": 24,
-  "fehler": 5,
-  "stellen_lissabon": 842,
+  "ok": 146,
+  "leer": 22,
+  "fehler": 9,
+  "stellen_lissabon": 861,
   "kandidaten": 219,
-  "neu": 2,
-  "weg": 0
+  "neu": 4,
+  "weg": 26
  },
  "stellen": [
   {
-   "titel": "Fraud Analyst",
-   "ort": "United Kingdom / Denmark / Portugal / Spain",
-   "url": "https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f",
-   "firma": "Pleo"
+   "titel": "Growth Strategy Intern",
+   "ort": "Lisbon / Lisbon",
+   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
+   "firma": "Emma – The Sleep Company"
   },
   {
-   "titel": "Comercial de Crédito",
-   "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246538003",
-   "firma": "ComparaJá (CEG)"
+   "titel": "CW Deal Desk Analyst (Contractor)",
+   "ort": "Portugal - Lisbon",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Deal-Desk-Analyst--Contractor-_R1862",
+   "firma": "OutSystems"
+  },
+  {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
   }
  ]
 }
