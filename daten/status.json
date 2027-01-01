@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2027-01-01T11:37Z",
+  "stand": "2027-01-01T13:19Z",
   "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 144,
-  "leer": 24,
-  "fehler": 9,
-  "stellen_lissabon": 848,
-  "kandidaten": 218,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 849,
+  "kandidaten": 217,
   "neu": 0,
-  "weg": 13
+  "weg": 0
  },
  "firmen": [
   {
@@ -70,11 +70,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "ZEISS Portugal",
+   "name": "Alvarez & Marsal Portugal",
    "methode": "browser",
-   "status": "fehler",
+   "status": "leer",
    "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -161,13 +161,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -196,20 +189,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "OutSystems",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://outsystems.wd503.myworkdayjobs.com/wday/cxs/outsystems/OutSystems/j | Browser: ok"
-  },
-  {
-   "name": "Pfizer Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "SOMAÍ Pharmaceuticals",
    "methode": "browser",
    "status": "leer",
@@ -229,6 +208,13 @@
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "ZEISS Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -284,13 +270,6 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
-   "fehler": ""
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 0,
    "fehler": ""
   },
   {
@@ -402,7 +381,7 @@
    "name": "Bosch Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 8,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -798,6 +777,13 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -882,6 +868,13 @@
    "fehler": ""
   },
   {
+   "name": "OutSystems",
+   "methode": "workday",
+   "status": "ok",
+   "treffer": 15,
+   "fehler": ""
+  },
+  {
    "name": "PNO Consultants Portugal",
    "methode": "browser",
    "status": "ok",
@@ -893,6 +886,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {

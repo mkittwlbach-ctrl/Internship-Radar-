@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2027-01-01T11:37Z",
+  "stand": "2027-01-01T13:19Z",
   "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 144,
-  "leer": 24,
-  "fehler": 9,
-  "stellen_lissabon": 848,
-  "kandidaten": 218,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 849,
+  "kandidaten": 217,
   "neu": 0,
-  "weg": 13
+  "weg": 0
  },
  "stellen": [
   {
@@ -504,6 +504,36 @@
    "ort": "Portugal",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4964267101",
    "firma": "Powerdot"
+  },
+  {
+   "titel": "Principal AI Engineer",
+   "ort": "Portugal - Lisbon",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-AI-Engineer_R1765-1",
+   "firma": "OutSystems"
+  },
+  {
+   "titel": "Principal Software Engineer",
+   "ort": "Portugal - Lisbon",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/Principal-Software-Engineer_R1826",
+   "firma": "OutSystems"
+  },
+  {
+   "titel": "CW Deal Desk Analyst (Contractor)",
+   "ort": "Portugal - Lisbon",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Deal-Desk-Analyst--Contractor-_R1862",
+   "firma": "OutSystems"
+  },
+  {
+   "titel": "Senior Security Engineer - Cloud Security",
+   "ort": "Portugal - Remote",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer_R1641",
+   "firma": "OutSystems"
+  },
+  {
+   "titel": "Senior Security Engineer - Application Security",
+   "ort": "Portugal - Remote",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Remote/Senior-Security-Engineer---Application-Security_R1655",
+   "firma": "OutSystems"
   },
   {
    "titel": "SOC Engineer / Detection Engineer",
@@ -3016,13 +3046,13 @@
   {
    "titel": "Credit Success Representative",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246543003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246542003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "Credit Success Representative",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246542003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246543003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3566,12 +3596,6 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Director Security Research & Investigations Expert",
-   "ort": "Director Security Research & Investigations Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295154 We are currently hiring a Director Security Research & Investigations Expert to drive r",
-   "url": "https://careers.mastercard.com/us/en/job/R-295154/Director-Security-Research-Investigations-Expert",
-   "firma": "Mastercard"
-  },
-  {
    "titel": "Manager Security Evaluation Expert",
    "ort": "Manager Security Evaluation Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295153 We are recruiting a Manager Security Evaluation Expert to coordinate security evaluations of payment pr",
    "url": "https://careers.mastercard.com/us/en/job/R-295153/Manager-Security-Evaluation-Expert",
@@ -3581,6 +3605,12 @@
    "titel": "Specialist, Product Management",
    "ort": "Specialist, Product Management Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-296199 We are recruiting a Specialist, Product Management to support the planning and execution of projects within",
    "url": "https://careers.mastercard.com/us/en/job/R-296199/Specialist-Product-Management",
+   "firma": "Mastercard"
+  },
+  {
+   "titel": "Director Security Research & Investigations Expert",
+   "ort": "Director Security Research & Investigations Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295154 We are currently hiring a Director Security Research & Investigations Expert to drive r",
+   "url": "https://careers.mastercard.com/us/en/job/R-295154/Director-Security-Research-Investigations-Expert",
    "firma": "Mastercard"
   },
   {
@@ -3596,45 +3626,45 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "titel": "Engineering Manager - Risk Experience Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
    "firma": "Feedzai"
   },
   {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
+   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
    "firma": "Feedzai"
   },
   {
@@ -3743,42 +3773,6 @@
    "titel": "Remote | Front Office French Speaker | Maternity Leave Cover (f/m/div.)",
    "ort": "Remote | Front Office French Speaker | Maternity Leave Cover (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa remoto Vaga publicada 12/21/2026",
    "url": "https://jobs.bosch.com/pt/job/REF213988G-remote-front-office-french-speaker-maternity-leave-cover-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "AI Forward Deployed Engineer (f/m/div.)",
-   "ort": "AI Forward Deployed Engineer (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF299329H-ai-forward-deployed-engineer-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "AI Engineering Manager (f/m/div.)",
-   "ort": "AI Engineering Manager (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF299331B-ai-engineering-manager-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Automotive Helpdesk Support | Spanish Speaker",
-   "ort": "Automotive Helpdesk Support | Spanish Speaker Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Presencial Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF267982A-automotive-helpdesk-support-spanish-speaker",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Production Manager (f/m/div.)",
-   "ort": "Production Manager (f/m/div.) Áreas de trabalho Marketing Locais da Bosch Lisboa Híbrido Vaga publicada 12/04/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF292161D-production-manager-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -5082,6 +5076,18 @@
    "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
    "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
    "firma": "Doutor Finanças"
+  },
+  {
+   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
+   "firma": "Lime"
+  },
+  {
+   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
+   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
+   "firma": "Lime"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

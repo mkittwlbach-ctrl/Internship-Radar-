@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2027-01-01T11:37Z",
+  "stand": "2027-01-01T13:19Z",
   "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 144,
-  "leer": 24,
-  "fehler": 9,
-  "stellen_lissabon": 848,
-  "kandidaten": 218,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 849,
+  "kandidaten": 217,
   "neu": 0,
-  "weg": 13
+  "weg": 0
  },
  "stellen": [
   {
@@ -198,6 +198,12 @@
    "ort": "lisbon",
    "url": "https://job-boards.eu.greenhouse.io/powerdot/jobs/4965321101",
    "firma": "Powerdot"
+  },
+  {
+   "titel": "CW Deal Desk Analyst (Contractor)",
+   "ort": "Portugal - Lisbon",
+   "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems/job/Portugal---Lisbon/CW-Deal-Desk-Analyst--Contractor-_R1862",
+   "firma": "OutSystems"
   },
   {
    "titel": "International Accounting Manager | Lisbon",
@@ -1080,18 +1086,6 @@
    "ort": "In Lisbon, our product and engineering teams are building the future of payments. It’s where innovation meets collaboration, all against the backdrop of stunning ocean views 🌊 and plenty of sunshine ☀️. Here, solving co",
    "url": "https://jobs.mollie.com/articles/from-rio-to-lisbon-and-back-to-mollie-alicia-zavalis-journey-of-courage-and-career-growth",
    "firma": "Mollie"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
   },
   {
    "titel": "IT Change Management Analyst",

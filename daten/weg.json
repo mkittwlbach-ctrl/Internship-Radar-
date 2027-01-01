@@ -1,108 +1,16 @@
 {
  "meta": {
-  "stand": "2027-01-01T11:37Z",
+  "stand": "2027-01-01T13:19Z",
   "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 144,
-  "leer": 24,
-  "fehler": 9,
-  "stellen_lissabon": 848,
-  "kandidaten": 218,
+  "ok": 146,
+  "leer": 23,
+  "fehler": 8,
+  "stellen_lissabon": 849,
+  "kandidaten": 217,
   "neu": 0,
-  "weg": 13
+  "weg": 0
  },
- "stellen": [
-  {
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/613?c=pwcportugal",
-   "erst": "2026-11-26",
-   "firma": "PwC Portugal",
-   "titel": "Cegid Primavera Developer",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.1global.com/vacancy/C7CFC977C1",
-   "erst": "2026-11-26",
-   "firma": "1GLOBAL",
-   "titel": "View & Apply >",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://jobs.swisslife-am.com/offene-stellen/business-office-specialist/96a19b52-43e4-46f9-ac4c-6db8774a9349",
-   "erst": "2026-11-26",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)",
-   "titel": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-English/1705-en_US",
-   "erst": "2026-11-26",
-   "firma": "Fujitsu Global Delivery Centre Portugal",
-   "titel": "IT Support with English",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-Italian-&amp;-English/848-en_US",
-   "erst": "2026-11-26",
-   "firma": "Fujitsu Global Delivery Centre Portugal",
-   "titel": "IT Support with Italian & English",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-German-&amp;-English/845-en_US",
-   "erst": "2026-11-26",
-   "firma": "Fujitsu Global Delivery Centre Portugal",
-   "titel": "IT Support with German & English",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-French-&amp;-English/3088-en_US",
-   "erst": "2026-11-26",
-   "firma": "Fujitsu Global Delivery Centre Portugal",
-   "titel": "IT Support with French & English",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://jobs.valantic.com/job/Lisbon-SAP-MM-Consultant-%28all-genders%29/1373584755/",
-   "erst": "2026-11-26",
-   "firma": "valantic Portugal (valantic BT)",
-   "titel": "SAP MM Consultant (all genders)",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://jobs.valantic.com/job/Lisbon-Machine-Learning-Engineer-%28all-genders%29/1329670755/",
-   "erst": "2026-11-26",
-   "firma": "valantic Portugal (valantic BT)",
-   "titel": "Machine Learning Engineer (all genders)",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-Spanish-&amp;-English/1707-en_US",
-   "erst": "2026-11-27",
-   "firma": "Fujitsu Global Delivery Centre Portugal",
-   "titel": "IT Support with Spanish & English",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://careers.grunenthal.com/job/Various-Locations-Global-Regulatory-Strategist-%28mfd%29/1458465433/",
-   "erst": "2026-12-27",
-   "firma": "Grünenthal (Lisbon Hub)",
-   "titel": "Global Regulatory Strategist (m/f/d)",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/140707de-cba9-417d-8518-fd3aeea252fc",
-   "erst": "2026-12-30",
-   "firma": "Luma Financial Technologies",
-   "titel": "Senior Software Development Engineer",
-   "zuletzt": "2026-12-31"
-  },
-  {
-   "url": "https://ats.rippling.com/en-US/luma-financial-technologies/jobs/2a3757d9-6762-4c89-af2a-490ae60d0988",
-   "erst": "2026-12-30",
-   "firma": "Luma Financial Technologies",
-   "titel": "Senior Software Development Engineer",
-   "zuletzt": "2026-12-31"
-  }
- ]
+ "stellen": []
 }
