@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-31T12:49Z",
-  "datum": "2026-12-31",
+  "stand": "2027-01-01T11:37Z",
+  "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
+  "ok": 144,
+  "leer": 24,
   "fehler": 9,
-  "stellen_lissabon": 855,
-  "kandidaten": 219,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 848,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 13
  },
  "stellen": [
   {
@@ -3566,6 +3566,12 @@
    "firma": "Mastercard"
   },
   {
+   "titel": "Director Security Research & Investigations Expert",
+   "ort": "Director Security Research & Investigations Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295154 We are currently hiring a Director Security Research & Investigations Expert to drive r",
+   "url": "https://careers.mastercard.com/us/en/job/R-295154/Director-Security-Research-Investigations-Expert",
+   "firma": "Mastercard"
+  },
+  {
    "titel": "Manager Security Evaluation Expert",
    "ort": "Manager Security Evaluation Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295153 We are recruiting a Manager Security Evaluation Expert to coordinate security evaluations of payment pr",
    "url": "https://careers.mastercard.com/us/en/job/R-295153/Manager-Security-Evaluation-Expert",
@@ -3575,12 +3581,6 @@
    "titel": "Specialist, Product Management",
    "ort": "Specialist, Product Management Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-296199 We are recruiting a Specialist, Product Management to support the planning and execution of projects within",
    "url": "https://careers.mastercard.com/us/en/job/R-296199/Specialist-Product-Management",
-   "firma": "Mastercard"
-  },
-  {
-   "titel": "Director Security Research & Investigations Expert",
-   "ort": "Director Security Research & Investigations Expert Location Portugal, P-1269-046 Category Product Job Type Full time Job Id R-295154 We are currently hiring a Director Security Research & Investigations Expert to drive r",
-   "url": "https://careers.mastercard.com/us/en/job/R-295154/Director-Security-Research-Investigations-Expert",
    "firma": "Mastercard"
   },
   {
@@ -3596,45 +3596,45 @@
    "firma": "Mastercard"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
    "firma": "Feedzai"
   },
   {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Engineering Manager - Performance & Reliability Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability UK Remote View Job Software Engineer - Customer Su",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
+   "firma": "Feedzai"
+  },
+  {
+   "titel": "Engineering Manager - Risk Experience Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Performance & Reliability Po",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
@@ -3782,6 +3782,12 @@
    "firma": "Bosch Portugal"
   },
   {
+   "titel": "Skip to main content",
+   "ort": "Skip to main content Life at Unilever Experienced Professionals Early Careers Events Locations Saved Jobs Talent Community EN Portugal A Bright, New Future In Portugal we've been helping people innovate in their fields.",
+   "url": "https://careers.unilever.com/en/portugal#content",
+   "firma": "Unilever Portugal"
+  },
+  {
    "titel": "Saltar para o conteúdo principal",
    "ort": "A tua carreira na Deloitte Portugal Procurar por área Procurar por nível de experiência Todas as oportunidades Idioma A minha conta",
    "url": "https://jobs.deloitte.pt/go/Trainees/4608455/#content",
@@ -3908,12 +3914,6 @@
    "firma": "PwC Portugal"
   },
   {
-   "titel": "Cegid Primavera Developer",
-   "ort": "Cegid Primavera Developer Lisboa, Portugal Posted on: 26/11/2026 – Application Deadline: 31/12/2026",
-   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/613?c=pwcportugal",
-   "firma": "PwC Portugal"
-  },
-  {
    "titel": "SAP SD Senior Associate",
    "ort": "SAP SD Senior Associate Portugal Posted on: 26/11/2026 – Application Deadline: 31/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/608?c=pwcportugal",
@@ -3953,6 +3953,12 @@
    "titel": "HR Administrative Specialist",
    "ort": "HR Administrative Specialist Lisboa, Portugal Posted on: 12/11/2026 – Application Deadline: -",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/601?c=pwcportugal",
+   "firma": "PwC Portugal"
+  },
+  {
+   "titel": "Accountant",
+   "ort": "Accountant Lisboa, Portugal Posted on: 12/11/2026 – Application Deadline: -",
+   "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/600?c=pwcportugal",
    "firma": "PwC Portugal"
   },
   {
@@ -4043,12 +4049,6 @@
    "titel": "View & Apply >",
    "ort": "SALES Pre-Sales Intern Lisbon, Portugal View & Apply >",
    "url": "https://www.1global.com/vacancy/A7C9544076",
-   "firma": "1GLOBAL"
-  },
-  {
-   "titel": "View & Apply >",
-   "ort": "TECHNOLOGY Software Team Lead - Payments Gateway Lisbon, Portugal View & Apply >",
-   "url": "https://www.1global.com/vacancy/C7CFC977C1",
    "firma": "1GLOBAL"
   },
   {
@@ -4407,31 +4407,25 @@
   },
   {
    "titel": "Director Quality Transformation & Site Excellence",
-   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Pharmacometrics Lead (m/f/d) Various Locations, AT, BE, DE, DK, ES, FR, GB, I",
    "url": "https://careers.grunenthal.com/job/Aachen%2C-Origgio%2C-Lisbon-Director-Quality-Transformation-&-Site-Excellence/1443387433/",
    "firma": "Grünenthal (Lisbon Hub)"
   },
   {
-   "titel": "Global Regulatory Strategist (m/f/d)",
-   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
-   "url": "https://careers.grunenthal.com/job/Various-Locations-Global-Regulatory-Strategist-%28mfd%29/1458465433/",
-   "firma": "Grünenthal (Lisbon Hub)"
-  },
-  {
    "titel": "Pharmacometrics Lead (m/f/d)",
-   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Pharmacometrics Lead (m/f/d) Various Locations, AT, BE, DE, DK, ES, FR, GB, I",
    "url": "https://careers.grunenthal.com/job/Various-Locations-Pharmacometrics-Lead-%28mfd%29/1466910133/",
    "firma": "Grünenthal (Lisbon Hub)"
   },
   {
    "titel": "Medical Writer (m/f/d) - Fixed-Term for 2 Years",
-   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Pharmacometrics Lead (m/f/d) Various Locations, AT, BE, DE, DK, ES, FR, GB, I",
    "url": "https://careers.grunenthal.com/job/Various-Locations-Medical-Writer-%28mfd%29-Fixed-Term-for-2-Years/1466804633/",
    "firma": "Grünenthal (Lisbon Hub)"
   },
   {
    "titel": "Opex Director - Global Lean & OPEX Master (f/m/d)",
-   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Global Regulatory Strategist (m/f/d) Various Locations, AT, BE, DE, DK, ES, F",
+   "ort": "Director Quality Transformation & Site Excellence Aachen, Origgio, Lisbon, Germany, Italy, Portugal Global Operations & Production 27 Dec 2026 Pharmacometrics Lead (m/f/d) Various Locations, AT, BE, DE, DK, ES, FR, GB, I",
    "url": "https://careers.grunenthal.com/job/Aachen%2C-Origgio%2C-Lisbon-Opex-Director-Global-Lean-&-OPEX-Master-%28fmd%29/1465089033/",
    "firma": "Grünenthal (Lisbon Hub)"
   },
@@ -4610,32 +4604,26 @@
    "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
   },
   {
-   "titel": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
-   "ort": "Business & Office Specialist Lissabon, Portugal Mehr erfahren",
-   "url": "https://jobs.swisslife-am.com/offene-stellen/business-office-specialist/96a19b52-43e4-46f9-ac4c-6db8774a9349",
-   "firma": "Swiss Life Asset Managers (Competence Centre Lisbon)"
+   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
+   "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Senior-Infrastructure-Operations-Expert-%28mfd%29-for-Vantage-Towers/1465065433/",
    "firma": "Vodafone Portugal"
   },
   {
-   "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
-   "firma": "Vodafone Portugal"
-  },
-  {
    "titel": "Integration Architect (m/f/d) for Vantage Towers",
-   "ort": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Automation, AI and Zero-To",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Integration-Architect-%28mfd%29-for-Vantage-Towers/1464752333/",
    "firma": "Vodafone Portugal"
   },
@@ -4670,39 +4658,39 @@
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
-   "titel": "IT Support with English",
-   "ort": "IT Support with English Multiple Locations Portugal Posting Start Date2/23/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-English/1705-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "IT Support with Italian & English",
-   "ort": "IT Support with Italian & English Multiple Locations Portugal Posting Start Date1/9/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-Italian-&amp;-English/848-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "IT Support with German & English",
-   "ort": "IT Support with German & English Multiple Locations Portugal Posting Start Date12/31/25",
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-German-&amp;-English/845-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "IT Support with French & English",
-   "ort": "IT Support with French & English Multiple Locations Portugal Posting Start Date1/29/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-French-&amp;-English/3088-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
-   "titel": "IT Support with Spanish & English",
-   "ort": "IT Support with Spanish & English Multiple Locations Portugal Posting Start Date2/23/26",
-   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-Spanish-&amp;-English/1707-en_US",
-   "firma": "Fujitsu Global Delivery Centre Portugal"
-  },
-  {
    "titel": "IT Support with French & Spanish & English",
    "ort": "IT Support with French & Spanish & English Multiple Locations Portugal Posting Start Date10/19/26",
    "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-French-&amp;-Spanish-&amp;-English/2823-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
+   "titel": "IT Support with Dutch & English",
+   "ort": "IT Support with Dutch & English Multiple Locations Portugal Posting Start Date10/26/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/IT-Support-with-Dutch-&amp;-English/3048-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
+   "titel": "SAP MM Senior Consultant",
+   "ort": "SAP MM Senior Consultant Multiple Locations Global Delivery Business Group Portugal Posting Start Date9/23/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/SAP-MM-Senior-Consultant/12587-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
+   "titel": "AI & Automation Solutions Developer",
+   "ort": "AI & Automation Solutions Developer Multiple Locations Global Delivery Business Group India, Poland, Portugal Posting Start Date11/12/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/AI-&amp;-Automation-Solutions-Developer/14579-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
+   "titel": "Strategic HR Business Partner- Global",
+   "ort": "Strategic HR Business Partner- Global Multiple Locations Costa Rica, Germany, India, Malaysia, Philippines, Poland, Portugal Posting Start Date11/27/26",
+   "url": "https://www.jobs.global.fujitsu.com/job/Strategic-HR-Business-Partner-Global/13477-en_US",
+   "firma": "Fujitsu Global Delivery Centre Portugal"
+  },
+  {
+   "titel": "Head of Workplace Portfolio - Europe",
+   "ort": "Head of Workplace Portfolio - Europe Multiple Locations Corporate Functions Australia, Austria, Belgium, Finland, France, Germany, Luxembourg, Netherlands, Poland, Portugal, Spain, Sweden, Switzerland Posting Start Date1",
+   "url": "https://www.jobs.global.fujitsu.com/job/Head-of-Workplace-Portfolio-Europe/15577-en_US",
    "firma": "Fujitsu Global Delivery Centre Portugal"
   },
   {
@@ -4736,12 +4724,6 @@
    "firma": "Vorwerk Portugal"
   },
   {
-   "titel": "Clear All",
-   "ort": "Function Location (1) Division Date Posted PortugalX Clear All Showing 0 results Job Title Sort ascending Business Location Site Date Posted No content has been found.",
-   "url": "https://www.novartis.com/careers/career-search",
-   "firma": "Novartis Portugal"
-  },
-  {
    "titel": "Contact us",
    "ort": "Contact us Investors Portugal | EN",
    "url": "https://www.capgemini.com/pt-en/contact-us",
@@ -4772,12 +4754,6 @@
    "firma": "valantic Portugal (valantic BT)"
   },
   {
-   "titel": "SAP MM Consultant (all genders)",
-   "ort": "SAP MM Consultant (all genders) Lisbon, PT +1 more… Dec 18, 2026",
-   "url": "https://jobs.valantic.com/job/Lisbon-SAP-MM-Consultant-%28all-genders%29/1373584755/",
-   "firma": "valantic Portugal (valantic BT)"
-  },
-  {
    "titel": "PMO SuccessFactors (all genders)",
    "ort": "PMO SuccessFactors (all genders) Lisbon, PT +1 more… Dec 20, 2026",
    "url": "https://jobs.valantic.com/job/Lisbon-PMO-SuccessFactors-%28all-genders%29/1344242855/",
@@ -4787,12 +4763,6 @@
    "titel": "SAP Cloud LOG Senior Consultant (all genders)",
    "ort": "SAP Cloud LOG Senior Consultant (all genders) Lisbon, PT +1 more… Dec 22, 2026",
    "url": "https://jobs.valantic.com/job/Lisbon-SAP-Cloud-LOG-Senior-Consultant-%28all-genders%29/1332648655/",
-   "firma": "valantic Portugal (valantic BT)"
-  },
-  {
-   "titel": "Machine Learning Engineer (all genders)",
-   "ort": "Machine Learning Engineer (all genders) Lisbon, PT +1 more… Dec 19, 2026",
-   "url": "https://jobs.valantic.com/job/Lisbon-Machine-Learning-Engineer-%28all-genders%29/1329670755/",
    "firma": "valantic Portugal (valantic BT)"
   },
   {
@@ -5112,18 +5082,6 @@
    "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
    "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
    "firma": "Doutor Finanças"
-  },
-  {
-   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
-   "firma": "Lime"
-  },
-  {
-   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
-   "firma": "Lime"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",

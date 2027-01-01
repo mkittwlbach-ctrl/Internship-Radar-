@@ -1,16 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-31T12:49Z",
-  "datum": "2026-12-31",
+  "stand": "2027-01-01T11:37Z",
+  "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
+  "ok": 144,
+  "leer": 24,
   "fehler": 9,
-  "stellen_lissabon": 855,
-  "kandidaten": 219,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 848,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 13
  },
  "firmen": [
   {
@@ -161,6 +161,13 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -169,6 +176,13 @@
   },
   {
    "name": "Nestlé Portugal",
+   "methode": "browser",
+   "status": "leer",
+   "treffer": 0,
+   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+  },
+  {
+   "name": "Novartis Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -234,7 +248,7 @@
    "name": "1GLOBAL",
    "methode": "browser",
    "status": "ok",
-   "treffer": 24,
+   "treffer": 23,
    "fehler": ""
   },
   {
@@ -689,7 +703,7 @@
    "name": "Grünenthal (Lisbon Hub)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 15,
+   "treffer": 14,
    "fehler": ""
   },
   {
@@ -784,13 +798,6 @@
    "fehler": ""
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 2,
-   "fehler": ""
-  },
-  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
@@ -851,13 +858,6 @@
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
-   "fehler": ""
-  },
-  {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "ok",
-   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1060,7 +1060,7 @@
    "name": "Swiss Life Asset Managers (Competence Centre Lisbon)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 11,
+   "treffer": 10,
    "fehler": ""
   },
   {
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 1,
    "fehler": ""
   },
   {
@@ -1249,7 +1249,7 @@
    "name": "valantic Portugal (valantic BT)",
    "methode": "browser",
    "status": "ok",
-   "treffer": 7,
+   "treffer": 5,
    "fehler": ""
   }
  ],

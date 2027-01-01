@@ -1,41 +1,16 @@
 {
  "meta": {
-  "stand": "2026-12-31T12:49Z",
-  "datum": "2026-12-31",
+  "stand": "2027-01-01T11:37Z",
+  "datum": "2027-01-01",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 22,
+  "ok": 144,
+  "leer": 24,
   "fehler": 9,
-  "stellen_lissabon": 855,
-  "kandidaten": 219,
-  "neu": 4,
-  "weg": 0
+  "stellen_lissabon": 848,
+  "kandidaten": 218,
+  "neu": 0,
+  "weg": 13
  },
- "stellen": [
-  {
-   "titel": "Growth Strategy Intern",
-   "ort": "Lisbon / Lisbon",
-   "url": "https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174",
-   "firma": "Emma – The Sleep Company"
-  },
-  {
-   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
-   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
-   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
-   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
-   "firma": "Bosch Portugal"
-  },
-  {
-   "titel": "Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra?",
-   "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
-   "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
-   "firma": "Doutor Finanças"
-  }
- ]
+ "stellen": []
 }
