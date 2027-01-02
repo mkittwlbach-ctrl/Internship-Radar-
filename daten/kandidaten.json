@@ -1,15 +1,15 @@
 {
  "meta": {
-  "stand": "2027-01-01T13:19Z",
-  "datum": "2027-01-01",
+  "stand": "2027-01-02T10:43Z",
+  "datum": "2027-01-02",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 23,
-  "fehler": 8,
-  "stellen_lissabon": 849,
-  "kandidaten": 217,
-  "neu": 0,
+  "ok": 144,
+  "leer": 24,
+  "fehler": 9,
+  "stellen_lissabon": 858,
+  "kandidaten": 220,
+  "neu": 1,
   "weg": 0
  },
  "stellen": [
@@ -1088,6 +1088,18 @@
    "firma": "Mollie"
   },
   {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
    "titel": "IT Change Management Analyst",
    "ort": "IT Change Management Analyst Matosinhos, Portugal Posted on: 22/12/2026 – Application Deadline: 05/01/2027",
    "url": "https://pwcportugal.csod.com/ux/ats/careersite/4/home/requisition/632?c=pwcportugal",
@@ -1142,6 +1154,12 @@
    "firma": "Defined.ai"
   },
   {
+   "titel": "IT Business Analyst Production & Maintenance (H/M/X)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/Portugal-Lisbon-IT-Business-Analyst-Production-&-Maintenance-%28HMX%29/1379194057/",
+   "firma": "Solvay"
+  },
+  {
    "titel": "Cloud, Application & AI Security Analyst (m/f/d)",
    "ort": "TECH & Engineering View Cloud, Application & AI Security Analyst (m/f/d) Fixed-term contract Lisbon, Portugal",
    "url": "https://www.sixt.jobs/pt/jobs/872a8cb5-9201-4821-9d11-1fcd7a2bdacf",
@@ -1179,13 +1197,13 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },

@@ -1,15 +1,15 @@
 {
  "meta": {
-  "stand": "2027-01-01T13:19Z",
-  "datum": "2027-01-01",
+  "stand": "2027-01-02T10:43Z",
+  "datum": "2027-01-02",
   "fertig": true,
   "firmen": 177,
-  "ok": 146,
-  "leer": 23,
-  "fehler": 8,
-  "stellen_lissabon": 849,
-  "kandidaten": 217,
-  "neu": 0,
+  "ok": 144,
+  "leer": 24,
+  "fehler": 9,
+  "stellen_lissabon": 858,
+  "kandidaten": 220,
+  "neu": 1,
   "weg": 0
  },
  "stellen": [
@@ -3046,13 +3046,13 @@
   {
    "titel": "Credit Success Representative",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246542003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246543003",
    "firma": "ComparaJá (CEG)"
   },
   {
    "titel": "Credit Success Representative",
    "ort": "Lisboa",
-   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246543003",
+   "url": "https://job-boards.greenhouse.io/comparaja/jobs/8246542003",
    "firma": "ComparaJá (CEG)"
   },
   {
@@ -3626,45 +3626,45 @@
    "firma": "Mastercard"
   },
   {
+   "titel": "Advanced Security Engineer Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Software Engineer - Customer Success Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=7412899",
    "firma": "Feedzai"
   },
   {
+   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "firma": "Feedzai"
+  },
+  {
    "titel": "Engineering Manager - Risk Experience Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8400549",
    "firma": "Feedzai"
   },
   {
-   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
-   "firma": "Feedzai"
-  },
-  {
    "titel": "Senior Software Engineer - Product Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8124467",
    "firma": "Feedzai"
   },
   {
    "titel": "Engineering Manager - Performance & Reliability UK Remote View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
    "url": "https://careers.feedzai.com/job_description?gh_jid=8494502",
    "firma": "Feedzai"
   },
   {
-   "titel": "Advanced Security Engineer Portugal View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8469608",
-   "firma": "Feedzai"
-  },
-  {
-   "titel": "Engineering Manager - Performance & Reliability Spain Remote View Job",
-   "ort": "Software Engineer - Customer Success Portugal View Job Engineering Manager - Risk Experience Portugal View Job Engineering Manager - Performance & Reliability Portugal View Job Senior Software Engineer - Product Portugal",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "titel": "Engineering Manager - Performance & Reliability Portugal View Job",
+   "ort": "Advanced Security Engineer Portugal View Job Software Engineer - Customer Success Portugal View Job Engineering Manager - Performance & Reliability Spain Remote View Job Engineering Manager - Risk Experience Portugal Vie",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=7745616",
    "firma": "Feedzai"
   },
   {
@@ -3773,6 +3773,42 @@
    "titel": "Remote | Front Office French Speaker | Maternity Leave Cover (f/m/div.)",
    "ort": "Remote | Front Office French Speaker | Maternity Leave Cover (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa remoto Vaga publicada 12/21/2026",
    "url": "https://jobs.bosch.com/pt/job/REF213988G-remote-front-office-french-speaker-maternity-leave-cover-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "AI Forward Deployed Engineer (f/m/div.)",
+   "ort": "AI Forward Deployed Engineer (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF299329H-ai-forward-deployed-engineer-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "AI Engineering Manager (f/m/div.)",
+   "ort": "AI Engineering Manager (f/m/div.) Áreas de trabalho Engenharia Locais da Bosch Lisboa Híbrido Vaga publicada 12/17/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF299331B-ai-engineering-manager-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Automotive Helpdesk Support | Spanish Speaker",
+   "ort": "Automotive Helpdesk Support | Spanish Speaker Áreas de trabalho Tecnologia de Informação Locais da Bosch Lisboa Presencial Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF267982A-automotive-helpdesk-support-spanish-speaker",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship: Sales Operations Support (f/m/div.)",
+   "ort": "Extracurricular Internship: Sales Operations Support (f/m/div.) Áreas de trabalho Vendas Locais da Bosch Lisboa Híbrido Vaga publicada 12/16/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF284405D-extracurricular-internship-sales-operations-support-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.)",
+   "ort": "Extracurricular Internship | Learning Services – Course Administration & Event Management (f/m/div.) Áreas de trabalho Recursos Humanos Locais da Bosch Lisboa Híbrido Vaga publicada 12/15/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF303368X-extracurricular-internship-learning-services-course-administration-event-management-f-m-div",
+   "firma": "Bosch Portugal"
+  },
+  {
+   "titel": "Production Manager (f/m/div.)",
+   "ort": "Production Manager (f/m/div.) Áreas de trabalho Marketing Locais da Bosch Lisboa Híbrido Vaga publicada 12/04/2026",
+   "url": "https://jobs.bosch.com/pt/job/REF292161D-production-manager-f-m-div",
    "firma": "Bosch Portugal"
   },
   {
@@ -4133,6 +4169,36 @@
    "titel": "Português (Portugal)",
    "ort": "Português (Portugal)",
    "url": "https://careers.solvay.com/search/?q=trainee&locationsearch=Lisbon&locale=pt_PT",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Technicien mécanique (F/H/X)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/France-La-Rochelle-Technicien-m%C3%A9canique-%28FHX%29/1376658857/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "IT Business Analyst Production & Maintenance (H/M/X)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/Portugal-Lisbon-IT-Business-Analyst-Production-&-Maintenance-%28HMX%29/1379194057/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Ausbildung 2027 Industriemechaniker (W/M/D)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/Germany-Bernburg-Ausbildung-2027-Industriemechaniker-%28WMD%29/1374100857/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Ausbildung 2027 Chemikant (W/M/D)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/Germany-Bernburg-Ausbildung-2027-Chemikant-%28WMD%29/1374102157/",
+   "firma": "Solvay"
+  },
+  {
+   "titel": "Ausbildung 2027 Elektroniker für Automatisierungstechnik (W/M/D)",
+   "ort": "Technicien mécanique (F/H/X) France - La Rochelle, FR Industriel Durée indéterminée IT Business Analyst Production & Maintenance (H/M/X) Portugal - Lisbon, PT Information Technology Permanent Ausbildung 2027 Industriemec",
+   "url": "https://careers.solvay.com/job/Germany-Bernburg-Ausbildung-2027-Elektroniker-f%C3%BCr-Automatisierungstechnik-%28WMD%29/1374101457/",
    "firma": "Solvay"
   },
   {
@@ -4599,26 +4665,26 @@
   },
   {
    "titel": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Automation%2C-AI-and-Zero-Touch-Operations-Expert-%28mfd%29-for-Vantage-Towers/1446602833/",
    "firma": "Vodafone Portugal"
   },
   {
+   "titel": "Integration Architect (m/f/d) for Vantage Towers",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
+   "url": "https://opportunities.vodafone.com/job/Lisbon-Integration-Architect-%28mfd%29-for-Vantage-Towers/1464752333/",
+   "firma": "Vodafone Portugal"
+  },
+  {
    "titel": "Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Operations-Intelligence-&-Performance-Insights-Expert-%28mfd%29-for-Vantage-Towers/1446603033/",
    "firma": "Vodafone Portugal"
   },
   {
    "titel": "Senior Infrastructure Operations Expert (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
+   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Integration Architect (m/f/d) for Vantage Towers Lisbon, PT 9 Dec 2026 Operations Intelligence & Performance Insights Expe",
    "url": "https://opportunities.vodafone.com/job/Lisbon-Senior-Infrastructure-Operations-Expert-%28mfd%29-for-Vantage-Towers/1465065433/",
-   "firma": "Vodafone Portugal"
-  },
-  {
-   "titel": "Integration Architect (m/f/d) for Vantage Towers",
-   "ort": "Automation, AI and Zero-Touch Operations Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Operations Intelligence & Performance Insights Expert (m/f/d) for Vantage Towers Lisbon, PT 10 Dec 2026 Senior Infrastruct",
-   "url": "https://opportunities.vodafone.com/job/Lisbon-Integration-Architect-%28mfd%29-for-Vantage-Towers/1464752333/",
    "firma": "Vodafone Portugal"
   },
   {
@@ -5076,18 +5142,6 @@
    "ort": "Imobiliário Mais-valias imobiliárias no OE 2027: Vendo a casa, mas fico dependente de quem a compra? Artigo por: Miguel Ramos Ascensão, sócio da Grant Thornton Legal (Portugal)",
    "url": "https://www.doutorfinancas.pt/imobiliario/mais-valias-imobiliarias-no-oe-2027-vendo-a-casa-mas-fico-dependente-de-quem-a-compra/",
    "firma": "Doutor Finanças"
-  },
-  {
-   "titel": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "ort": "NetSuite SCM Engineer - Inventory, WMS & Fulfillment Corporate Technology • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=1ba01f11-1abf-4e27-9f6a-14a1bf85c91f",
-   "firma": "Lime"
-  },
-  {
-   "titel": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "ort": "Recruiter (High Volume) FTC 6M Recruiting • Remote, Portugal • Full time • Remote",
-   "url": "https://www.li.me/about/careers?ashby_jid=cb3779fa-3db7-4c81-8ced-03cf49f6fdd3",
-   "firma": "Lime"
   },
   {
    "titel": "Sama Eliminates Repetitive Work in AI Data Labeling with Launch of Bulk Annotation",
