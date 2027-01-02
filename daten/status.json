@@ -1,13 +1,13 @@
 {
  "meta": {
-  "stand": "2027-01-02T10:43Z",
+  "stand": "2027-01-02T11:52Z",
   "datum": "2027-01-02",
   "fertig": true,
   "firmen": 177,
-  "ok": 144,
-  "leer": 24,
-  "fehler": 9,
-  "stellen_lissabon": 858,
+  "ok": 149,
+  "leer": 20,
+  "fehler": 8,
+  "stellen_lissabon": 862,
   "kandidaten": 220,
   "neu": 1,
   "weg": 0
@@ -63,25 +63,11 @@
    "fehler": "Seite leer oder gesperrt"
   },
   {
-   "name": "Revolut",
+   "name": "Schneider Electric Portugal",
    "methode": "browser",
    "status": "fehler",
    "treffer": 0,
    "fehler": "Seite leer oder gesperrt"
-  },
-  {
-   "name": "ZEISS Portugal",
-   "methode": "browser",
-   "status": "fehler",
-   "treffer": 0,
-   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: Seite leer oder gesperrt"
-  },
-  {
-   "name": "Alvarez & Marsal Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
    "name": "Atlys",
@@ -168,13 +154,6 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Lime",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Mercadão",
    "methode": "browser",
    "status": "leer",
@@ -189,21 +168,7 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Novartis Portugal",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
    "name": "Otovo",
-   "methode": "browser",
-   "status": "leer",
-   "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
-  },
-  {
-   "name": "Pfizer Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
@@ -217,18 +182,18 @@
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Schneider Electric Portugal",
+   "name": "Stratesys Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
    "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
   },
   {
-   "name": "Stratesys Portugal",
+   "name": "ZEISS Portugal",
    "methode": "browser",
    "status": "leer",
    "treffer": 0,
-   "fehler": "keine Stellenliste erkannt (Startseite, Sperre oder falsche URL?)"
+   "fehler": "Schnittstelle: workday: HTTPError: 429 Client Error: Too Many Requests for url: https://zeissgroup.wd3.myworkdayjobs.com/wday/cxs/zeissgroup/External/jobs | Browser: ok"
   },
   {
    "name": "Zeoos",
@@ -284,6 +249,13 @@
    "methode": "smartrecruiters",
    "status": "ok",
    "treffer": 54,
+   "fehler": ""
+  },
+  {
+   "name": "Alvarez & Marsal Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -791,10 +763,17 @@
    "fehler": ""
   },
   {
+   "name": "Lime",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 2,
+   "fehler": ""
+  },
+  {
    "name": "Luma Financial Technologies",
    "methode": "browser",
    "status": "ok",
-   "treffer": 0,
+   "treffer": 2,
    "fehler": ""
   },
   {
@@ -854,6 +833,13 @@
    "fehler": ""
   },
   {
+   "name": "Novartis Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 1,
+   "fehler": ""
+  },
+  {
    "name": "Novo Nordisk Portugal",
    "methode": "browser",
    "status": "ok",
@@ -893,6 +879,13 @@
    "methode": "greenhouse",
    "status": "ok",
    "treffer": 6,
+   "fehler": ""
+  },
+  {
+   "name": "Pfizer Portugal",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
    "fehler": ""
   },
   {
@@ -953,6 +946,13 @@
   },
   {
    "name": "Remote",
+   "methode": "browser",
+   "status": "ok",
+   "treffer": 0,
+   "fehler": ""
+  },
+  {
+   "name": "Revolut",
    "methode": "browser",
    "status": "ok",
    "treffer": 0,
@@ -1130,7 +1130,7 @@
    "name": "Unilever Portugal",
    "methode": "browser",
    "status": "ok",
-   "treffer": 1,
+   "treffer": 0,
    "fehler": ""
   },
   {
